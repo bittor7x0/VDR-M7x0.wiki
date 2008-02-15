@@ -1,3 +1,4 @@
+<p style="text-align: center;"><span style="background-color: rgb(51, 102, 255);"><span style="font-size: larger;"><b>Gigaset M740/M750 box</b></span></span></p>
 <p>VDR-M7x0 is a project for port VDR to Siemens Gigaset M740/M750 box.<br />
 This space is a fork of open7x0.org with any nice patches.</p>
 <p>This space has a <a href="http://trac2.assembla.com/VDR-M7x0">Trac Tool</a></p>
