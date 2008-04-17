@@ -11,7 +11,7 @@ pic_tool_flags=&quot;-s time pictosys reset-boot led middle off&quot;<br />
 Copiar los archivos a /etc/plugins-lib<br />
 Puede hacerse con el plugin FileBrowse.</p>
 <p><b><u>Evitar el apagado autom&aacute;tico del VDR</u></b><br />
-Por defecto el VDR se apaga a los 120 minutos inactividad (ning&uacute;n evento, grabaci&oacute;n programada o&nbsp; bot&oacute;n del mando pulsado). Para poder evitar el apagado autom&aacute;tico del VDR, mediante el men&uacute; en pantalla (OSD), seleccionamos -&gt; Configuraci&oacute;n -&gt; Varios -&gt; Tiempo min. de inactividad (m) y establecemos el valor a 0.</p>
+Por defecto el VDR se apaga a los 120 minutos inactividad sitema, es decir cuando no existe ning&uacute;n evento, grabaci&oacute;n programada o&nbsp; bot&oacute;n del mando pulsado durante 120 minutos seguidos. Para poder evitar esta situaci&oacute;n vamos a Menu&nbsp; -&gt; Configuraci&oacute;n -&gt; Varios -&gt; Tiempo min. de inactividad (m) y establecemos el valor a 0.</p>
 <p><br />
 <b><u>Activaci&oacute;n del syslog en la versi&oacute;n Lite del firmware</u></b></p>
 <p>&nbsp;</p>
