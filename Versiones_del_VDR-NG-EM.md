@@ -1,3 +1,8 @@
-<b><u>RootFS:</u></b><br>
-<b><u>Firmware Lite:</u></b><br>
-<b><u>Firmware Pro:</u></b><br>
+<p><b>Firmware Pro:</b> Firmware basado en el VDR-NG alemán, al que se le han añadido algunas funcionalidades como un servidor SSH, shell bash, busybox con muchos más comandos, apagado de discos por inactividad, activación y desactivación de particiones swap, plugin setup adaptado al VDR-NG y un VDR con muchas más funcionalidades.<br />
+<br />
+<b>Firmware Lite:</b> Es la versión del firmware optimizada y diseñada especialmente para usuarios que no usan la red y quieren un sistema lo más ligero posible.<br />
+La red solamente está levantada para permitir <a href="http://es.wikipedia.org/wiki/Loopback">loopback</a>, ya que algunos plugins como el EPGSearch lo necesitan al usar  <a href="http://www.linuxtv.org/vdrwiki/index.php/Svdrp">SVDRP</a>, pero literalmente es imposible conectarse a él por red, al estar desactivado este soporte en el kernel y en los scripts del firmware.<br />
+<br />
+Además se han quitado algunas funcionalidades como el menú de inicio (bootmenu), interfaz web, servidor FTP, telnet, se usa un busybox más reducido y a pesar de la cantidad de plugins que incluye por defecto, es el firmware M7x0 con el sistema de archivos (RootFS) y kernel más pequeños que existe, lo que entre otras cosas permite encenderse hasta 3 segundos más rápido y apagarse 1 segundo antes que la versión Pro (pruebas realizadas con las instalaciones por defecto).<br />
+<br />
+<b>RootFS</b>: Se mantiene la versión clásica del VDR en un binario suelto para que los usuarios del firmware Lemmi o del anterior firmware VDR puedan ejecutarlo externamente.</p>
