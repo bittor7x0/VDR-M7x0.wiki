@@ -1,4 +1,4 @@
-<p><b>Versi&oacute;n RootFS</b>: <a href="http://www.todopvr.com/foro/viewtopic.php?f=54&amp;t=5106">Manual realizado por GenaroL que sigue siendo v&aacute;lido para &eacute;sta versi&oacute;n</a>.</p>
+<p><b>Versi&oacute;n RootFS</b>: <a href="http://www.todopvr.com/foro/viewtopic.php?f=54&amp;t=5106">Manual realizado por GenaroL que sigue siendo v&aacute;lido para &eacute;sta versi&oacute;n</a> (requiere registro).</p>
 <p><b><br />
 Versi&oacute;n Firmware</b>: El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
 <p><u>Windows</u>: Simplemente hay que ejecutar el bat incluido en el zip y contestar varias preguntas para configurar el firmware y al final tendremos un firmware listo para instalar.<br />
