@@ -2,6 +2,7 @@
 
 * [[Home]]
   * [[Funcionalidades_del_VDR]]
+  * [[Mejoras_del_VDR-NG-EM]]
   * [[Versiones_del_VDR-NG-EM]]
   * [[Plugins_para_el_VDR-NG-EM]]
 * [[Instalacin_del_VDR-NG-EM]]
