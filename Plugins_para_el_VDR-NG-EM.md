@@ -15,25 +15,27 @@ Tiene una infinidad de posibilidades como listas negras, listas de canales, avis
 <b>filebrowser 0.0.6</b><br />
 Navegador de archivos que permite ejecutar los comandos definidos por el usuario (copiar, mover, borrar, ...) en los archivos y directorios.  <br />
 <br />
-<b>skinenigmang 0.0.5</b> - <a target="_blank" href="http://andreas.vdr-developer.org/enigmang">HomePage</a>  <br />
+<b>skinenigmang 0.0.6</b> - <a target="_blank" href="http://andreas.vdr-developer.org/enigmang/">HomePage</a>  <br />
 Skin basado en &quot;Enigma&quot; del a&ntilde;adido text2skin.  <br />
 <br />
 <b>  blink  </b><br />
 <br />
 <b>reelchannelscan 0.4.3</b> - <a target="_blank" href="http://reel-multimedia.com/german/entwickler/d-plugins.html">HomePage</a>  <br />
 Buscador de canales sobre el OSD, tambi&eacute;n permite actualizar los nuevos datos de los canales que ya tengamos en el lista.  <br />
-osdteletext  <br />
-<br />
-<b>setup 0.0.2</b> - (exclusivo para la versi&oacute;n firmware) <a target="_blank" href="http://www.vdrtools.de">HomePage</a>  <br />
-Permite configurar todos los par&aacute;metros del firmware VDR.  <br />
-<br />
+&nbsp;</p>
+<p><b>osdteletext 0.5.2 (M7x0) </b>- <a href="http://www.wiesweg-online.de/linux/linux.html">Homepage</a><br />
+Muestra el teletexto <span style="">&nbsp;</span>en la pantalla (OSD). May&uacute;sculas acentuadas (Por zjuanma).&nbsp;</p>
+<p><b>setup 0.0.2</b> - (exclusivo para la versi&oacute;n firmware) <a target="_blank" href="http://www.vdrtools.de">HomePage</a></p>
+<p>Permite configurar todos los par&aacute;metros del firmware VDR.&nbsp;</p>
+<p><br />
 <b>aide 0.0.3</b> - <a target="_blank" href="ftp://ftp.altlinux.ru/pub/people/slava">HomePage</a> <a target="_blank" href="http://www.linuxtv.org/vdrwiki/index.php/Aide-plugin">Wiki</a>  <br />
-Un completo manual de ayuda sobre las funcionalidades del VDR.  <br />
+Un completo manual de ayuda sobre las funcionalidades del VDR en pantalla.<br />
 <br />
-<b>cinebars 0.0.3a</b> - <a target="_blank" href="http://home.pages.at/brougs78">HomePage</a>  <br />
+<b>cinebars 0.0.5</b> - Homepage<br />
 Superpone las &quot;bandas de cine&quot; sobre la imagen en directo o grabada, es &uacute;til para quitar la mosca en las pel&iacute;culas con bandas horizontales.  <br />
 <br />
 <b>  streamdev-server</b> (no incluido en la versi&oacute;n Lite al no disponer de red)</p>
+<p>&nbsp;</p>
 <p><b> channellists&nbsp;  0.0.4 </b>- <a href="http://www.zulu-entertainment.de/content.php?f=VDR-Plugins&amp;sub=channellists">HomePage</a><br />
 Gesti&oacute;n de ficheros de configuraci&oacute;n de los canales.<br />
 Permite recargar, renombrar, guardar o borrar diferentes ficheros de configuraci&oacute;n &quot;channels.conf&quot;.<br />
@@ -43,11 +45,12 @@ El formato de nombre de los ficheros debe ser: channels.conf.Barcelona channels.
 <b>cridplayer 0.0.1</b><br />
 Reproductor de las grabaciones CRID usadas en firmwares con wavebox.  <br />
 <br />
-<b>  osdadjust</b><br />
-<br />
+<b>  osdadjust</b> <b>0.0.1 -&nbsp;</b><a href="http://www.zulu-entertainment.de/content.php?f=VDR-Plugins&amp;sub=osdadjust">HomePage</a> <br />
+Permite ajustar de una forma gr&aacute;fica el tama&ntilde;o y la posici&oacute;n de la pantalla OSD.</p>
+<p><br />
 <b>  scheduler<br />
 </b><br />
-<b>extrecmenu 0.13</b> - <a target="_blank" href="http://martins-kabuff.de/extrecmenu_en.html">HomePage</a>  <br />
+<b>extrecmenu 1.1</b> - <a target="_blank" href="http://martins-kabuff.de/extrecmenu_en.html">HomePage</a>  <br />
 A&ntilde;ade diversas funcionalidades al men&uacute; de grabaciones (renombrar, mover, ordenar, etc.)   <br />
 <br />
 <u><b>    </b><span style="color: rgb(255, 0, 0);"><b>Plugins que tienen que ser cargados externamente:</b></span></u><br />
