@@ -1,6 +1,6 @@
 <p><b><u>Instalación del firmware en un M750 T EPG</u></b> <br />
 Para poder seguir instalando posteriormente versiones para este equipo es necesario editar el archivo <br />
-temp/rootfs_dir_m740_<versión>/etc/rc.conf<br />
+temp/rootfs_dir_m740_versión/etc/rc.conf<br />
 y eliminar el texto <i>check-flash</i>.<br />
 Un ejemplo de cómo está por defecto:<br />
 pic_tool_flags="-s time pictosys reset-boot <i>check-flash</i> led middle off"<br />
