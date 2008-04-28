@@ -7,6 +7,9 @@ jrabade y bittor<br>
 <b><u>Traductores del plugin EPGSearch</u></b><br>
 agusmir, dragondefuego, GenaroL, lopezm, nachofr y bittor<br>
 <br>
+<b><u>Traductores del plugin de ayuda</u></b><br>
+krako y tackle<br>
+<br>
 <b><u>Traductor del plugin rssreader</u></b><br>
 zjuanma<br>
 <br>
