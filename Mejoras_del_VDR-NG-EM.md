@@ -1,8 +1,8 @@
 <p><b>Introducci&oacute;n</b>   <br />
-El <a target="_blank" href="http://es.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el c&oacute;digo fuente y podemos modificarlo y distribuirlo siempre que publiquemos tambi&eacute;n las modificaciones que hemos realizado. <br />
+El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el c&oacute;digo fuente y podemos modificarlo y distribuirlo siempre que publiquemos tambi&eacute;n las modificaciones que hemos realizado. <br />
 Tiene una base muy s&oacute;lida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el c&oacute;digo fuente que mejoran y a&ntilde;aden ciertas funcionalidades y en los que est&aacute; basado (gracias a sus respectivos autores) esta versi&oacute;n denominada VDR-NG Edici&oacute;n Mejorada o VDR-NG-EM. <br />
 <br />
-<b>Mejoras implementadas en la versi&oacute;n <u>VDR-NG-EM 0.3 BETA</u></b><br />
+<b>Mejoras implementadas en la versi&oacute;n <a href="http://www.assembla.com/wiki/show/VDR-M7x0/Mejoras_del_VDR-NG-EM"><u>VDR-NG-EM 0.3 BETA</u></a></b><br />
 <em>Las funcionalidades que hacen referencia directamente al VDR, tambi&eacute;n est&aacute;n implementadas en la versi&oacute;n RootFS.</em></p>
 <center>   <strong><br />
 <br />
@@ -28,7 +28,7 @@ Bot&oacute;n 0: Ordenar canales <br />
 <span style="color: red;">*</span> El escaneo forzado de disco cada x tiempo se hace al desmontar el disco en lugar de al montarlo para evitar que lo haga al encenderse en una programaci&oacute;n.<br />
 <span style="color: red;">*</span> El firmware (red, directorios, etc.) y los plugins cargados pueden configurarse desde el mando con el plugin setup.<br />
 <span style="color: red;">*</span> El plugin de teletexto ahora cachea en segundo plano los &iacute;ndices de p&aacute;gina mientras se est&aacute; viendo un canal para tener un acceso m&aacute;s r&aacute;pido.<br />
-<span style="color: red;">*</span> Se pueden pasar opciones al VDR como desactivar su registro y cambiar el puerto del SVDRP (<a target="_blank" href="http://www.linuxtv.org/vdrwiki/index.php/VDR_options">posibles par&aacute;metros</a>).<br />
+<span style="color: red;">*</span> Se pueden pasar opciones al VDR como desactivar su registro y cambiar el puerto del SVDRP (<a href="http://www.linuxtv.org/vdrwiki/index.php/VDR_options" target="_blank">posibles par&aacute;metros</a>).<br />
 <span style="color: red;">*</span> Desactivado del kernel el soporte para el puerto serie porque s&oacute;lo es usado en casos muy extremos o por desarrolladores.<br />
 <span style="color: red;">*</span> Solucionado problema que impide ver un aparato conectado al scart-in del M7x0 en la tele cuando el M7x0 est&aacute; apagado.<br />
 <span style="color: red;">*</span> Se pueden cambiar los tiempos de repetici&oacute;n del LIRC (<em>no cambiar si no sabes para qu&eacute; sirve</em>).<br />
@@ -105,13 +105,13 @@ Frames a saltar (repetici&oacute;n)</span> <br />
 <br />
 <u>Bloqueo parental de contenido</u> <br />
 <span style="color: red;">*</span> A&ntilde;adido un completo sistema de seguridad para ni&ntilde;os, que permite controlar el acceso a grabaciones, canales, programas de TV, opciones del men&uacute;, plugins y scripts shells, pudiendo establecer horarios no permitidos. <br />
-Dispone de un PIN num&eacute;rico de hasta 5 d&iacute;gitos (por defecto es 1984) que puede cambiarse desde la configuraci&oacute;n del plugin. <br />
+Dispone de un PIN num&eacute;rico de hasta 5 d&iacute;gitos (por defecto es 1984) que puede cambiarse desde la configuraci&oacute;n del plugin. </p>
+<p><br />
 El bloqueo puede activarse en cualquier momento accediendo a la opci&oacute;n del men&uacute; &quot;Bloqueo para ni&ntilde;os&quot; o tambi&eacute;n autom&aacute;ticamente despu&eacute;s de un tiempo ajustable. <br />
 <br />
 Una grabaci&oacute;n protegida es la que tiene el archivo 'protection.fsk', esta protecci&oacute;n puede a&ntilde;adirse desde el men&uacute; Grabaciones -&gt; &Oacute;rdenes -&gt; FSK A&ntilde;adir protecci&oacute;n, del mismo modo puede eliminarse usando FSK Borrar protecci&oacute;n. <br />
 <br />
-Para la protecci&oacute;n de scripts shells se incluye la utilidad fskcheck, que representa un interface shell para el plugin PIN. <br />
-De esta manera podemos consultar desde un script si est&aacute; activado el bloqueo para ni&ntilde;os. <br />
+Para la protecci&oacute;n de scripts shells se incluye la utilidad fskcheck, que representa un interface shell para el plugin PIN.&nbsp; De esta manera podemos consultar desde un script si est&aacute; activado el bloqueo para ni&ntilde;os. <br />
 Tambi&eacute;n se pueden mostrar los mensajes OSD de fskcheck. <br />
 <br />
 <span style="color: midnightblue;">Configurable en Men&uacute; -&gt; Bloqueo para ni&ntilde;os <br />
@@ -123,10 +123,9 @@ Otras opciones hay que configurarlas desde la configuraci&oacute;n del plugin PI
 <p><span style="color: red;"><strong><center>Comunes entre las versiones Lite y Pro</center></strong></span></p>
 <p><span style="color: red;">*</span> Servidor SSH DropBear 0.50.<br />
 <span style="color: red;">*</span> El shell por defecto es bash en lugar de ash.<br />
-<span style="color: red;">*</span> No registrar por defecto en el syslog la informaci&oacute;n de depuraci&oacute;n generada por el VDR.<br />
-</p>
+<span style="color: red;">*</span> No registrar por defecto en el syslog la informaci&oacute;n de depuraci&oacute;n generada por el VDR.</p>
 <p><span style="color: red;"><strong><center>S&oacute;lo en la versi&oacute;n Lite</center></strong></span></p>
-<p><span style="color: red;">*</span> Desactivado en el kernel el soporte para NFS, CIFS y red (s&oacute;lo se permite <a target="_blank" href="http://es.wikipedia.org/wiki/Loopback">loopback</a>).<br />
+<p><span style="color: red;">*</span> Desactivado en el kernel el soporte para los protocolos de red : NFS y CIFS (s&oacute;lo se permite <a href="http://es.wikipedia.org/wiki/Loopback" target="_blank">loopback</a>).<br />
 <span style="color: red;">*</span> Por defecto se ha desactivado el registro del VDR y del sistema (syslog).<br />
 <span style="color: red;">*</span> No incluye entre otras cosas el men&uacute; de inicio (bootmenu), interfaz web, servidor FTP, telnet y se usa un busybox m&aacute;s peque&ntilde;o.</p>
 <p>&nbsp;</p>
