@@ -19,6 +19,6 @@
 &middot; Edici&oacute;n de grabaciones (con una exactitud I-frame: ~1/2 segundo) <br />
 &middot; Ejecutar comandos al iniciar y acabar una grabaci&oacute;n y tambi&eacute;n al editarlas <br />
 <br />
-&middot; Posibilidad de ampliar funcionalidades con plugins<br />
+&middot; Posibilidad de ampliar funcionalidades con <a href="http://www.assembla.com/wiki/show/VDR-M7x0/Plugins_para_el_VDR-NG-EM">plugins</a><br />
 &middot; Soporte de red (SVDRP) para administrar programaciones y grabaciones por telnet <br />
 &middot; Los plugins pueden dar &quot;servicios&quot; a otros plugins e implementar sus propios comandos SVDRP</p>
