@@ -8,7 +8,7 @@
 &middot; Ejecutar comandos del sistema y mostrarlos por pantalla <br />
 &middot; La apariencia del OSD se puede modificar con &quot;skins&quot; y &quot;temas&quot; <br />
 <br />
-&middot; Mostrar <a href="http://es.wikipedia.org/wiki/EPG">EPG</a> por canal o por tiempo <br />
+&middot; Mostrar <a href="http://www.vdrwiki.com/index.php/EPG">EPG</a> por canal o por tiempo <br />
 &middot; Las programaciones (con soporte VPS &quot;Video Programming System&quot;) usan un modelo de prioridad y tiempo de vida, pudiendo ser manuales, mediante la EPG una o repetidas veces (series) y se puede usar como t&iacute;tulo de la grabaci&oacute;n el t&iacute;tulo y subt&iacute;tulo de la EPG (p.e.: &quot;Programa: Cap&iacute;tulo&quot; =&gt; &quot;A&iacute;da: El Luisma es tonto&quot;) <br />
 &middot; Modo de reproducci&oacute;n normal, pausa, avance y rebobinado con varias velocidades, saltar al momento especificado y salto de 60 segundos <br />
 <br />
