@@ -1,3 +1,4 @@
+<p style="text-align: left;"><a target="_blank" href="http://www.picoodle.com/view.php?img=/4/4/29/f_BanderaInglm_5107613.gif&amp;srv=img30"><img border="0" alt="Image Hosting by Picoodle.com" src="http://img30.picoodle.com/img/img30/4/4/29/f_BanderaInglm_5107613.gif" /></a></p>
 <p style="text-align: left;">VDR-M7x0 is a project for port <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
 <p>This space has a <a href="http://trac2.assembla.com/VDR-M7x0">Trac Tool</a></p>
 <ul>
