@@ -12,4 +12,4 @@
     <li>stable: stable branch and tested</li>
     <li>unstable: developers branch</li>
 </ul>
-<p>The contents in this wiki are in spanish language (Sorry for the inconvenient...).</p>
+<p>The contents in this wiki are in spanish language (Sorry for the inconvenient).</p>
