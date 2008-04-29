@@ -7,9 +7,29 @@
     <li><a href="http://trac2.assembla.com/VDR-M7x0/timeline">Timeline</a></li>
 </ul>
 <p>The Subversion URL for this space is: <a href="http://svn2.assembla.com/svn/VDR-M7x0">http://svn2.assembla.com/svn/VDR-M7x0</a></p>
+<p>Branchs available :</p>
 <ul>
     <li>release: files compiled for fw-builder</li>
     <li>stable: stable branch and tested</li>
     <li>unstable: developers branch</li>
 </ul>
 <p>The contents in this wiki are in spanish language (Sorry for the inconvenient).</p>
+<hr />
+<p>El VDR-M7x0 es un proyecto para portar el VDR sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del open7x0.org&nbsp; que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
+<br />
+En este site contiene una herramienta de seguimiento para:</p>
+<ul>
+    <li>&nbsp;&nbsp;&nbsp; Downloads</li>
+    <li>&nbsp;&nbsp;&nbsp; Ticket list</li>
+    <li>&nbsp;&nbsp;&nbsp; Alerts</li>
+    <li>&nbsp;&nbsp;&nbsp; Timeline</li>
+</ul>
+<p>La URL del Subversion es: http://svn2.assembla.com/svn/VDR-M7x0</p>
+<p>Ramas disponibles :</p>
+<ul>
+    <li>&nbsp;&nbsp;&nbsp; release: archivos compilados para fw-Builder</li>
+    <li>&nbsp;&nbsp;&nbsp; stable: la rama estable y probada</li>
+    <li>&nbsp;&nbsp;&nbsp; unestable: En desarrollo</li>
+</ul>
+<p>El contenido de este wiki esta en idioma espa&ntilde;ol (Perd&oacute;n por el inconveniente).<br />
+&nbsp;</p>
