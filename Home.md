@@ -15,7 +15,7 @@
 </ul>
 <p>The contents in this wiki are in spanish language (Sorry for the inconvenient).</p>
 <hr />
-<p>El VDR-M7x0 es un proyecto para portar el VDR sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del open7x0.org&nbsp; que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
+<p>El VDR-M7x0 es un proyecto para portar el VDR sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del open7x0.org que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
 <br />
 En este site contiene una herramienta de seguimiento para:</p>
 <ul>
