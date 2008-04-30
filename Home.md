@@ -1,4 +1,4 @@
-<p style="text-align: left;"><a href="http://www.picoodle.com/view.php?img=/4/4/29/f_BanderaInglm_5107613.gif&amp;srv=img30" target="_blank"><img border="0" src="http://img30.picoodle.com/img/img30/4/4/29/f_BanderaInglm_5107613.gif" alt="Image Hosting by Picoodle.com" /></a> VDR-M7x0 is a project for port <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
+<p style="text-align: left;"><a target="_blank" href="http://www.picoodle.com/view.php?img=/4/4/29/f_BanderaInglm_5107613.gif&amp;srv=img30"><img border="0" alt="Image Hosting by Picoodle.com" src="http://img30.picoodle.com/img/img30/4/4/29/f_BanderaInglm_5107613.gif" /></a> VDR-M7x0 is a project for port <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
 <p>This space has a <a href="http://trac2.assembla.com/VDR-M7x0">Trac Tool</a></p>
 <ul>
     <li><a href="http://www.assembla.com/spaces/files/VDR-M7x0">Downloads</a></li>
@@ -15,7 +15,7 @@
 </ul>
 <p>The contents in this wiki are in spanish language (Sorry for the inconvenient).</p>
 <hr />
-<p><a href="http://www.picoodle.com/view.php?img=/4/4/29/f_BanderaEspam_6912623.gif&amp;srv=img28" target="_blank"><img border="0" src="http://www.assembla.com/thumb/duJCj4MTur3kiaabIlDkbG/1_BanderaEspa%C3%B1ola.gif/" alt="Espa&ntilde;ol" /></a> El VDR-M7x0 es un proyecto para portar el <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del <a href="http://www.open7x0.org">open7x0.org</a> que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
+<p><a target="_blank" href="http://www.assembla.com/thumb/duJCj4MTur3kiaabIlDkbG/1_BanderaEspa%C3%B1ola.gif/"><img border="0" alt="Espa&ntilde;ol" src="http://www.assembla.com/thumb/duJCj4MTur3kiaabIlDkbG/1_BanderaEspa%C3%B1ola.gif/" /></a> El VDR-M7x0 es un proyecto para portar el <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del <a href="http://www.open7x0.org">open7x0.org</a> que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
 <br />
 En este site contiene una herramienta de <a href="http://trac2.assembla.com/VDR-M7x0">seguimiento</a> para:</p>
 <ul>
