@@ -55,7 +55,7 @@ Aqu&iacute; s&oacute;lo se muestran las novedades, pero se puede <a href="http:/
 * Por defecto se ha desactivado el registro del VDR y del sistema (syslog).<br />
 * No incluye entre otras cosas el men&uacute; de inicio (bootmenu), interfaz web, servidor FTP, telnet y se usa un busybox m&aacute;s peque&ntilde;o.<br />
 <br />
-<a href="http://www.assembla.com/wiki/show/VDR-M7x0/Instalaci&oacute;n_del_VDR-NG-EM"><span style="color: rgb(255, 0, 0);"> <b>Instalaci&oacute;n</b></span></a><br />
+<a href="http://www.assembla.com/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM"><span style="color: rgb(255, 0, 0);"> <b>Instalaci&oacute;n</b></span></a><br />
 <br />
 <span style="color: rgb(255, 0, 0);"> <b>Formatos del firmware</b></span><br />
 Existen dos formatos disponibles:<br />
