@@ -1,4 +1,4 @@
-<p style="text-align: left;"><img border="0" src="http://img30.picoodle.com/img/img30/4/4/29/f_BanderaInglm_5107613.gif" alt="Image Hosting by Picoodle.com" /> VDR-M7x0 is a project for port <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
+<p style="text-align: left;"><img alt="" border="0" src="http://bittor7x0.googlepages.com/eng.png" /> VDR-M7x0 is a project for port <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
 <p>This space has a <a href="http://trac2.assembla.com/VDR-M7x0">Trac Tool</a></p>
 <ul>
     <li><a href="http://www.assembla.com/spaces/files/VDR-M7x0">Downloads</a></li>
@@ -15,21 +15,21 @@
 </ul>
 <p>The contents in this wiki are in spanish language (Sorry for the inconvenient).</p>
 <hr />
-<p><img border="0" src="http://www.assembla.com/thumb/duJCj4MTur3kiaabIlDkbG/1_BanderaEspa%C3%B1ola.gif/" alt="" /> El VDR-M7x0 es un proyecto para portar el <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> sobre el Siemens Gigaset M740/M750. Est&aacute; basado en el actual&nbsp; proyecto del <a href="http://www.open7x0.org">open7x0.org</a> que a&ntilde;ade nuevas mejoras a nivel de parches y plug-ins. <br />
+<p><img border="0" alt="" src="http://bittor7x0.googlepages.com/esl.png" /> El VDR-M7x0 es un proyecto para portar el <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> sobre el Siemens Gigaset M740/M750. Está basado en el actual  proyecto del <a href="http://www.open7x0.org">open7x0.org</a> que añade nuevas mejoras a nivel de parches y plug-ins. <br />
 <br />
 En este site contiene una herramienta de <a href="http://trac2.assembla.com/VDR-M7x0">seguimiento</a> para:</p>
 <ul>
-    <li>&nbsp;&nbsp;&nbsp; <a href="http://www.assembla.com/spaces/files/VDR-M7x0">Downloads</a></li>
-    <li>&nbsp;&nbsp;&nbsp; <a href="http://www.assembla.com/spaces/VDR-M7x0/tickets">Ticket list</a></li>
-    <li>&nbsp;&nbsp;&nbsp; <a href="http://www.assembla.com/spaces/new_items/VDR-M7x0">Alerts</a></li>
-    <li>&nbsp;&nbsp;&nbsp; <a href="http://trac2.assembla.com/VDR-M7x0/timeline">Timeline</a></li>
+    <li>    <a href="http://www.assembla.com/spaces/files/VDR-M7x0">Downloads</a></li>
+    <li>    <a href="http://www.assembla.com/spaces/VDR-M7x0/tickets">Ticket list</a></li>
+    <li>    <a href="http://www.assembla.com/spaces/new_items/VDR-M7x0">Alerts</a></li>
+    <li>    <a href="http://trac2.assembla.com/VDR-M7x0/timeline">Timeline</a></li>
 </ul>
 <p>La URL del Subversion es: <a href="http://svn2.assembla.com/svn/VDR-M7x0">http://svn2.assembla.com/svn/VDR-M7x0</a></p>
 <p>Ramas disponibles :</p>
 <ul>
-    <li>&nbsp;&nbsp;&nbsp; release: archivos compilados para fw-Builder</li>
-    <li>&nbsp;&nbsp;&nbsp; stable: la rama estable y probada</li>
-    <li>&nbsp;&nbsp;&nbsp; unestable: En desarrollo</li>
+    <li>    release: archivos compilados para fw-Builder</li>
+    <li>    stable: la rama estable y probada</li>
+    <li>    unestable: En desarrollo</li>
 </ul>
-<p>El contenido de este wiki esta en idioma espa&ntilde;ol (Perd&oacute;n por el inconveniente).<br />
-&nbsp;</p>
+<p>El contenido de este wiki esta en idioma español (Perdón por el inconveniente).<br />
+ </p>
