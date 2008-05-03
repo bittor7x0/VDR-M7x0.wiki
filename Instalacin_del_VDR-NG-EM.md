@@ -1,7 +1,7 @@
 <p><b>Versi&oacute;n RootFS</b>: <a href="http://www.todopvr.com/foro/viewtopic.php?f=54&amp;t=5106">Manual realizado por GenaroL que sigue siendo v&aacute;lido para &eacute;sta versi&oacute;n</a> (requiere registro).</p>
 <p><b><br />
 Versi&oacute;n Firmware</b>: El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
-<p><u>Windows</u>: Antes de nada, dar las gracias a gambler del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ICS</a>.<br />
+<p><u>Windows</u>: Antes de nada, dar las gracias a gambler del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ISC</a>.<br />
 <br />
 Simplemente hay que ejecutar el bat incluido en el zip del builder y contestar varias preguntas para configurar el firmware y al final tendremos un firmware listo para instalar.<br />
 <br />
