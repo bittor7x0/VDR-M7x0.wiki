@@ -9,5 +9,6 @@
 * [[Instalacin_del_VDR-NG-EM]]
   * [[Instalacin_del_VDR-RootFS]]
   * [[Recomendaciones_y_trucos]]
+  * [[Crear_logotipos_de_TV_y_Radio_]]
 * [[Colaboradores_del_VDR-NG-EM]]
 * [[Indice_General]]
