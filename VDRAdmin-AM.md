@@ -1,4 +1,4 @@
-<p>El VDRAdmin es una colecci&oacute;n de scripts realizado en lenguaje Perl que nos permite gestionar y administrar remotamente el VDR mediante una interfaz web.</p>
+<p>El VDRAdmin-AM es una colecci&oacute;n de scripts realizado en lenguaje Perl que nos permite gestionar y administrar remotamente el VDR mediante una interfaz web.</p>
 <p><img src="/spaces/VDR-M7x0/documents/aMKEeIRqmr3y0wab7jnrAJ/download/VDRAdmin1.jpg" border="0" alt="VDRAdmin-AM" /></p>
 <p>La comunicaci&oacute;n entre el PC y el VDR se realiza mediante el protocolo SVDRP.</p>
 <p><strong>VDRAdmin-AM sobre Windows</strong></p>
