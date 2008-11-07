@@ -55,9 +55,11 @@
 <p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deveremos editar los ficheros <em>/etc/vdr/svdrphost.conf</em> y <em>/etc/vdr/plugins/streamdevhosts.conf</em> para permir las ips y/o redes que queramos&nbsp;que se conecten contra nuestro VDR.</p>
 <p><strong>4.0&nbsp; Ejecutar el programa</strong></p>
 <p>Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong><em>vdradmind.pl</em></p>
-<p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrara una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
+<p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrara una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado, ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
 <p style="padding-left: 30px;"><strong>4.1 Para instalar el VDRAdmin-AM como servicio de Windows </strong></p>
 <p style="padding-left: 30px;">Opcionalmente, podemos&nbsp;disponer&nbsp;automaticamente el VDRAdmi-AM activo al encender nuestro PC si lo&nbsp;instalamos como servicio de windows.</p>
 <p style="padding-left: 30px;"><em>chmod 777 /tmp/usr/share/vdradmin/template/default<br />chmod 666 /tmp/usr/share/vdradmin/template/default/*</em></p>
 <p style="padding-left: 30px;"><em>cygrunsrv --install VDRAdmin-AM --path /usr/bin/vdradmind.pl --args --nofork</em><em><br />cygrunsrv --start VDRAdmin-AM&nbsp;</em></p>
 <p>&nbsp;<img src="/spaces/VDR-M7x0/documents/cMIGUYRrSr3ALwab7jnrAJ/download/VDRAdmin4.jpg" border="0" alt="VDRAdmin4" /></p>
+<p>&nbsp;</p>
+<p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
