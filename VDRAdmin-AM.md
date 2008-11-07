@@ -39,4 +39,36 @@
 <p style="padding-left: 30px;"><em>tar xjvf vdradmin-am-3.6.2.tar.bz2<br />cd vdradmin-am-3.6.2<br />./make.sh install</em></p>
 <p style="padding-left: 30px;"><img src="/spaces/VDR-M7x0/documents/bwLNoIRqWr3yfzab7jnrAJ/download/VDRAdmin3.jpg" border="0" alt="VDRAdmin-AM3" /></p>
 <p style="padding-left: 30px;">Si todo ha ido, bien nos preguntar&aacute; si queremos habilitar  dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
-<p style="padding-left: 30px;">Si ya se ha instalado alguna vez  nos dar&aacute; el siguiente error, "<em>/usr/share/vdradmin exists. Please remove it before calling install.sh! Aborting...</em>" En este caso es tan sencillo como eliminar el directorio  <em>/usr/share/vdradmin</em> y volver a ejecutar el comando "<em>make.sh install</em>"</p>
+<p style="padding-left: 30px;">Si ya se ha instalado alguna vez  el programa, nos dar&aacute; el siguiente error, "<em>/usr/share/vdradmin exists. Please remove it before calling install.sh! Aborting...</em>" En este caso es tan sencillo como eliminar el directorio  <em>/usr/share/vdradmin</em> y volver a ejecutar el comando "<em>make.sh install</em>".</p>
+<p style="padding-left: 30px;"><strong>3.1 Configuraci&oacute;n VDRAdmin-AM</strong></p>
+<ul>
+<li>"<em>What's your VDR hostname (e.g video.intra.net)?</em>" Nombre o direcci&oacute;n Ip del gigaset.</li>
+<li>"<em>On which port does VDR listen to SVDRP queries? [2001]:</em>" Puerto del SVRDP, por defecto es el 2001 (enter)</li>
+<li>"<em>On which address should VDRAdmin-AM listen (0.0.0.0 for any)</em>" Direcciones IP de red que est&aacute;n permitidas para accede al servidor web, si no sabemos por defecto todas (enter)</li>
+<li>"<em>On which port should VDRAdmin-AM listen? [8001]:</em>" Puerto que trabaja el servidor web (por defecto el 8001)</li>
+<li>"<em>Username? [linvdr]:</em>" Nombre de usuario (linvdr) por defecto.</li>
+<li>"<em>Password? [linvdr]:</em>" password (linvdr) por defecto.</li>
+<li>"<em>Where are your recordings stored?</em>" Ruta donde est&aacute;n las grabaciones del VDR...(Samba/NFS) </li>
+<li>"<em>Where are your VDR's configuration files located? [/etc/vdr]:</em>" Ruta a los ficheros de configuraci&oacute;n del VDR, en nuestro caso (Gigaset) est&aacute;n ubicados en /etc/vdr.</li>
+</ul>
+<p style="padding-left: 30px;">Nota : Si deseamos volver cambiar en alg&uacute;n momento alguno de los par&aacute;metros de  configuraci&oacute;n,  podemos volver a ejecutar las mismas preguntas con el commnado <em>vdradmind.pl -config</em>.</p>
+<p style="padding-left: 30px;"><strong>3.2 Ficheros svdrphost.conf y streamdevhost.conf</strong></p>
+<p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deveremos editar los ficheros /etc/vdr/svdrphost.conf y /etc/vdr/plugins/streamdevhosts.conf para permir las ips y/o redes que desemos que se conecten contra nuestro VDR.</p>
+<p style="padding-left: 30px;"><strong>4.0&nbsp; Ejecutar el programa</strong></p>
+<p style="padding-left: 30px;">Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong></p>
+<p style="padding-left: 30px;"><em>vdradmind.pl</em></p>
+<p style="padding-left: 30px;">Abrimos nuestro navegador web y escribimos http://localhost:8001. Autom&aacute;ticamente nos mostrara una ventana preguntando por el nombre de usuario y contrase&ntilde;a de acceso. Si no los hemos cambiado ser&aacute; linvdr en ambos casos.</p>
+<p style="padding-left: 30px;"><strong>4.1 Para instalar el VDRAdmin-AM como servicio de Windows <br /></strong></p>
+<p style="padding-left: 30px;">Opcionalmente poedemos disponer VDRAdmi-AM activo al encender nuestro PC, instalandolo como servicio de windows.</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;"><strong><br /></strong></p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p>&nbsp;</p>
