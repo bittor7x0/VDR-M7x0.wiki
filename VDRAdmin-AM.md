@@ -30,11 +30,11 @@
 <p>Una vez terminado de bajar los" packages", nos preguntara si deseamos crear iconos en el escritorio y/o el Men&uacute; de inicio.</p>
 <p><strong>2. M&oacute;dulo Locate::Messages</strong></p>
 <p>Adicionalmente para poder ejecutar el VDRAdmin, es necesario disponer de un modulo especial en Perl, el "<em>libintl-perl-1.16</em>. Este no se encuentra disponible en el cygwin y hay que instalarlo aparte.</p>
-<p>Download : <a href=" Download :// http//search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz">http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz</a></p>
+<p>Download : <a href="http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz">http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz</a></p>
 <p>Copiamos el fichero <em>libintl-perl-1.16.tar.gz</em> a la carpeta .<em>.. /cygwin /lib/perl5/5.10</em>. En este punto debemos iniciar una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos los sig&uuml;ientes commandos.</p>
 <p><em>tar xzvf libintl-perl-1.16.tar.gz<br />cd libintl-perl-1.16<br />perl Makefile.PL <br />make<br />make install</em></p>
 <p><strong>3.Instalaci&oacute;n del VDRAdmin-AM</strong></p>
-<p>Download : <a href="Download :// http//andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2">http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz.</a> Copiamos el fichero vdradmin-am-3.6.2.tar a la carpeta "home" del usuario actual y ejecutamos los sig&uuml;ientes commandos.</p>
+<p>Versi&oacute;n actual&nbsp;: <a href="http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2">http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2</a> Copiamos el fichero vdradmin-am-3.6.2.tar a la carpeta "home" del usuario actual y ejecutamos los sig&uuml;ientes commandos.</p>
 <p><em>tar xjvf vdradmin-am-3.6.2.tar.bz2<br />cd vdradmin-am-3.6.2<br />./make.sh install</em></p>
 <p><img src="/spaces/VDR-M7x0/documents/bwLNoIRqWr3yfzab7jnrAJ/download/VDRAdmin3.jpg" border="0" alt="VDRAdmin-AM3" /></p>
 <p>Si todo ha ido, bien nos preguntar&aacute; si queremos habilitar dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
@@ -52,12 +52,12 @@
 </ul>
 <p style="padding-left: 30px;">Nota : Si deseamos volver cambiar en alg&uacute;n momento alguno de los par&aacute;metros de configuraci&oacute;n, podemos volver a ejecutar las mismas preguntas con el commnado <em>vdradmind.pl -config</em>.</p>
 <p style="padding-left: 30px;"><strong>3.2 Ficheros svdrphost.conf y streamdevhost.conf</strong></p>
-<p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deveremos editar los ficheros /etc/vdr/svdrphost.conf y /etc/vdr/plugins/streamdevhosts.conf para permir las ips y/o redes que desemos que se conecten contra nuestro VDR.</p>
+<p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deveremos editar los ficheros <em>/etc/vdr/svdrphost.conf</em> y <em>/etc/vdr/plugins/streamdevhosts.conf</em> para permir las ips y/o redes que queramos&nbsp;que se conecten contra nuestro VDR.</p>
 <p><strong>4.0&nbsp; Ejecutar el programa</strong></p>
 <p>Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong><em>vdradmind.pl</em></p>
-<p>Abrimos nuestro navegador web y escribimos http://localhost:8001. Autom&aacute;ticamente nos mostrara una ventana preguntando por el nombre de usuario y contrase&ntilde;a de acceso. Si no los hemos cambiado ser&aacute; linvdr&nbsp;en ambos casos.</p>
+<p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrara una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
 <p style="padding-left: 30px;"><strong>4.1 Para instalar el VDRAdmin-AM como servicio de Windows </strong></p>
-<p style="padding-left: 30px;">Opcionalmente poedemos disponer VDRAdmi-AM activo al encender nuestro PC, instalandolo como servicio de windows.</p>
+<p style="padding-left: 30px;">Opcionalmente, podemos&nbsp;disponer&nbsp;automaticamente el VDRAdmi-AM activo al encender nuestro PC si lo&nbsp;instalamos como servicio de windows.</p>
 <p style="padding-left: 30px;"><em>chmod 777 /tmp/usr/share/vdradmin/template/default<br />chmod 666 /tmp/usr/share/vdradmin/template/default/*</em></p>
 <p style="padding-left: 30px;"><em>cygrunsrv --install VDRAdmin-AM --path /usr/bin/vdradmind.pl --args --nofork</em><em><br />cygrunsrv --start VDRAdmin-AM&nbsp;</em></p>
 <p>&nbsp;<img src="/spaces/VDR-M7x0/documents/cMIGUYRrSr3ALwab7jnrAJ/download/VDRAdmin4.jpg" border="0" alt="VDRAdmin4" /></p>
