@@ -120,14 +120,16 @@
 <h1>Ordenar las grabaciones en carpetas</h1>
 <h1>Activar/Desactivar plugins<a name="activacion_plugins" title="activacion_plugins"></a></h1>
 <p>Configurar firmware m7x0 -&gt; Gestionar plugins -&gt; alternar entre s&iacute; (activar) y no (desactivar) en la lista de plugins&nbsp;</p>
+<p>Reiniciar para aplicar los cambios.</p>
 <h1>Apagado r&aacute;pido y completo</h1>
 <p>Configuraci&oacute;n -&gt; DVB -&gt; Apagado r&aacute;pido -&gt; s&iacute; | no&nbsp;</p>
 <h1>Configurar la red</h1>
 <p>Configurar firmware m7x0 -&gt; Configuraci&oacute;n de red</p>
 <h1>Utilizar la web para acceder al giga</h1>
-<p>Existen dos opciones. Una es el servidor web embebido en el m740, pensado para dar la m&aacute;xima funcionalidad en el m&iacute;nimo espacio y consumiendo los m&iacute;nimos recursos. Lo puedes activar as&iacute; en la versi&oacute;n Pro:</p>
+<p>Existen dos opciones. Una es el servidor web embebido en el m7x0, pensado para dar la m&aacute;xima funcionalidad en el m&iacute;nimo espacio y consumiendo los m&iacute;nimos recursos. Lo puedes activar as&iacute; en la versi&oacute;n Pro:</p>
 <p>Configurar firmware m7x0 -&gt; Servicios -&gt; Iniciar interfaz web</p>
-<p>&nbsp;La otra opci&oacute;n, mucho m&aacute;s potente, es el VDRAdmin (o el <a href="http://andreas.vdr-developer.org/vdradmin-am/index.html" target="_blank">VDRAdmin-AM</a>) que se ejecuta en un PC y se conecta al Gigaset por red.</p>
+<p>Para acceder dirige un navegador a http://IP_del_m7x0</p>
+<p>&nbsp;La otra opci&oacute;n, mucho m&aacute;s potente, es el VDRAdmin (o el <a href="http://andreas.vdr-developer.org/vdradmin-am/index.html" target="_blank">VDRAdmin-AM</a>) que se ejecuta en un PC y se conecta al Gigaset por red. Para saber m&aacute;s visita nuestra p&aacute;gina <a href="/wiki/edit/VDR-M7x0/VDRAdmin-AM">VDRAdmin-AM</a>.</p>
 <h1>Acceso por telnet</h1>
 <p>Para acceder por telnet al giga, basta con ejecutar "telnet IP_giga" desde el s&iacute;mbolo del sistema en Windows, o desde una terminal en Linux, siendo IP_giga la direcci&oacute;n IP que le hemos asignado al giga en el proceso de instalaci&oacute;n. Como nombre de usuario debemos de poner "root" y como password "l1nux" (ojo, linux cambiando la "i" por un "1").</p>
 <p>Una vez hemos accedido por Telnet, podemos ejecutar cualquier comando del sistema.</p>
