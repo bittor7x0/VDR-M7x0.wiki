@@ -9,7 +9,7 @@
 <li><a href="/wiki/show/VDR-M7x0/Plugins_para_el_VDR-NG-EM">Plugins para el VDR-NG-EM</a> </li>
 <li><a href="/wiki/show/VDR-M7x0/Recomendaciones_y_trucos">Recomendaciones y trucos</a></li>
 <li><a href="/wiki/show/VDR-M7x0/Crear_logotipos_de_TV_y_Radio_" target="_blank">Crear logotipos de TV y Radio</a> </li>
-<li><a href="/wiki/show/VDR-M7x0/VDRAmin-AM">VDRAdmin-AM</a></li>
+<li><a href="/wiki/show/VDR-M7x0/VDRAdmin-AM">VDRAdmin-AM</a></li>
 <li><a href="/wiki/show/VDR-M7x0/Colaboradores_del_VDR-NG-EM">Colaboradores</a></li>
 <li><a href="/wiki/show/VDR-M7x0/FAQ" target="_blank">FAQ</a> </li>
 </ul>
