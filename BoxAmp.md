@@ -40,5 +40,8 @@
 <p style="padding-left: 30px;"><strong>4.Opciones de arranque adicionales </strong><br /> - a Auto arranque <br />- d Activa la depuraci&oacute;n, para el seguimiento de errores. <br /> - e Establece la codificaci&oacute;n del fichero basado en la ISO-8859-1 <br /> - h Muestra la Ayuda. <br />- f&nbsp; Ruta a los ficheros boxamp.ttf &amp; click.pcm<br /> - o El tiempo en minutos que se muestran las caratulas de las canciones (por defecto es 15). <br /> - p Ruta del los ficheros MP3 / M3U <br /> - q Desactiva el sonido (click) al pulsar una tecla. <br /> - s Activa el modo aleatorio <br />- v Modo de video (tv-fbas|tv-svideo) : (vdr-fbas|vcr-svideo) : (4-3|16-9)</p>
 <p style="padding-left: 30px;"><strong>5.DNS </strong><br />Para poder escuchar la radio por internet que apunten a URL's con nombres, debemos de disponer de la resoluci&oacute;n de nombres activada correctamente.  Editamos el fichero resolv.conf  y ponemos "nameserver 80.58.0.33"  por ejemplo.</p>
 <p style="padding-left: 30px;"><strong>6.Ejecuci&oacute;n del programa </strong><br />Arrancamos el firmware y una vez accedamos al Bootmenu seleccionamos la opci&oacute;n del Boxamp. Llegado a este punto, si no nos funciona, podemos revisar el fichero de log del propio boxamp (boxamp.log) que est&aacute; en la misma ubicaci&oacute;n donde hemos copiado el fichero binario.</p>
+<p style="padding-left: 30px;">......... falta un trozo .......</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
 <p style="padding-left: 30px;">&nbsp;</p>
 <p style="padding-left: 30px;">&nbsp;</p>
