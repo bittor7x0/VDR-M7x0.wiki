@@ -7,10 +7,10 @@
 <ul>
 <li>Reproducci&oacute;n de ficheros en formato MP3</li>
 </ul>
-<p style="padding-left: 30px;">- Formato CBR (Constant bit Recording) <br />- Formato VDR (variable bits Recording)</p>
+<p style="padding-left: 30px;">- Formato CBR (Constant Bit Recording) <br />- Formato VBR (Variable Bit Recording)</p>
 <ul>
-<li>Escuchar radios por Internet (Shoutcast en formato MP3) </li>
-<li>Muestra los tags (http://es.wikipedia.org/wiki/ID3) m&aacute;s importantes que est&aacute;n incluidos en los ficheros MP3 (Bit Rate, Artista, A&ntilde;o, Genero, etc...) </li>
+<li>Escuchar radios por Internet (Shoutcast en formato MP3). </li>
+<li>Muestra los <a href="http://es.wikipedia.org/wiki/ID">tags</a> m&aacute;s importantes que est&aacute;n incluidos en los ficheros MP3 (Bit Rate, Artista, A&ntilde;o, Genero, etc...). </li>
 <li>Muestra la caratula de la canci&oacute;n </li>
 <li>Reproducci&oacute;n de ficheros m3U playlist </li>
 <li>Diferentes modos de reproducci&oacute;n:</li>
@@ -20,7 +20,7 @@
 <li>Se integra con el !BootMenu de los firmwares : Lemmi / FW-VDR / FW-VDR-NG </li>
 </ul>
 <p><strong>2.Instalaci&oacute;n:</strong></p>
-<p>Debemos bajar e instalar el !BoxAmp que sea compatible con el tipo de Firmware que tengamos instalado en nuestro equipo.</p>
+<p>Debemos bajar e instalar la versi&oacute;n del !BoxAmp que sea compatible con el tipo de Firmware que tengamos instalado en nuestro equipo.</p>
 <ul>
 <li><a href="http://familie-wagner.name/m7x0/boxamp_0.4.zip" target="_blank">BoxAmp 0.4 para firmware VDR-NG unstable (gcc 4.x)</a></li>
 <li><a href="http://familie-wagner.name/m7x0/boxamp_0.3.zip">BoxAmp 0.3 para firmware VDR-NG stable</a></li>
