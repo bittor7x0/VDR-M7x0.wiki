@@ -11,7 +11,7 @@
 <ul>
 <li>Existen algunos plugins para los cuales es necesario disponer de ficheros adicionales para su correcto funcionamiento. En este caso es aconsejable consultar el directorio README para m&aacute;s informaci&oacute;n.</li>
 <li>Se aconseja no tener todos los plugins activos a la vez, dado que ralentiza el rendimiento del Gigaset.</li>
-<li>Tambi&eacute;n se pueden copiar utilizando el plugin FileBrowser.</li>
+<li>Tambi&eacute;n se pueden copiar utilizando el plugin <a href="/wiki/show/VDR-M7x0/FileBrowser">FileBrowser</a>.</li>
 </ul>
 <p><br /><strong><span style="text-decoration: underline;">Evitar el apagado autom&aacute;tico del VDR</span></strong><a name="apagado_automatico" title="apagado_automatico"></a><br /> Por defecto, el VDR se apaga a los 180 minutos de inactividad del sistema, es decir, cuando no existe ning&uacute;n evento, grabaci&oacute;n programada o&nbsp; bot&oacute;n del mando pulsado durante 180 minutos seguidos. Podemos cambiar este comportamiento yendo a Men&uacute;&nbsp; -&gt; Configuraci&oacute;n -&gt; Varios -&gt; Tiempo min. de inactividad (m) y establecemos el valor a 0.<br /><em>Hay que tener en cuenta que si hay un corte de luz y no tenemos configurado que tome la hora de un canal y ese canal sea el de inicio, el sistema no se apagar&aacute;.</em><br /><br /><strong><span style="text-decoration: underline;">Activar el registro (log) en la versi&oacute;n Lite del firmware</span></strong><a name="lite_log" title="lite_log"></a><br /> En la versi&oacute;n Lite del firmware, por defecto est&aacute;n desactivados los registros del VDR y del syslog.<br /> Para activar el syslog vamos a Men&uacute; -&gt; Configurar Firmware Gigaset 7x0 -&gt; Configuraci&oacute;n general -&gt; Opciones del VDR y cambiamos "-l 0" por "-l 2".<br /> Con ese cambio s&oacute;lo se registrar&iacute;an los mensajes del sistema y para obtener los del VDR hay que ir al Men&uacute; -&gt; Configurar Firmware Gigaset 7x0 -&gt; Servicios -&gt; Activar servicio syslog y borramos la palabra <strong><em>NO</em></strong><em>.</em><br /> Finalmente apagamos el M7x0 y al iniciarlo otra vez podremos usar el plugin FileBrowser para ver el archivo /var/log/messages con la informaci&oacute;n de registro del sistema y del VDR.</p>
 <p><span style="text-decoration: underline;"><strong>Funciones de los botones del mando a distancia para la entrada de texto</strong></span><a name="TeclasDeEdicion" title="TeclasDeEdicion"></a><br />Arriba - S&iacute;mbolo siguiente<br />Abajo - S&iacute;mbolo anterior<br />Izquierda - Retroceder<br />Derecha - Avanzar<br />Ok - Aceptar<br />MENU - Salir del men&uacute;<br />EXIT - Descartar<br />Rojo - ABC/abc<br />Verde - Insertar/Sobrescribir<br />Amarillo - Borrar<br />Teclas del 0..9 - Caracteres num&eacute;ricos y alfab&eacute;ticos<br /><br /><strong><span style="text-decoration: underline;">Configurar la hora para Canarias</span></strong><a name="zona_horaria" title="zona_horaria"></a><br />Es necesario editar el archivo /etc/TZ y dejarlo as&iacute;:<br />WET0WEST,M3.5.0,M10.5.0/03:00:00</p>
@@ -20,7 +20,7 @@
 <p><span style="text-decoration: underline;"><em>Si ya hay instalado un firmware VDR :</em></span></p>
 <p>Desde Telnet:<span style="text-decoration: underline;"><em><br /></em></span></p>
 <p style="padding-left: 30px;">~ # cp /var/media/USB-HDD-1/open7x0.org-m740.ofi /var/tmp/open7x0.org-m740.ofi<br />~ # chmod 555 /var/tmp/open7x0.org-m740.ofi<br />~ # /var/tmp/open7x0.org-m740.ofi</p>
-<p>Desde Filebrowser:</p>
+<p>Desde el plugin FileBrowser:</p>
 <p style="padding-left: 30px;">Buscar el firmware, pulsar <em>Other</em> y elegir <em>Instalar firmware</em></p>
 <p><span style="text-decoration: underline;"><em>Si no hay instalado un firmware VDR se realiza desde telnet asi:</em></span></p>
 <p>Para firmwares <span style="text-decoration: underline;">Locko</span> matar el proceso wavebox:</p>
@@ -35,7 +35,7 @@
 <p style="padding-left: 30px;">Siempre se ha dicho que lo mejor es tener una &uacute;nica partici&oacute;n formateada con "mke2fs -j -N 20000 -m 0 /dev/sda1" y hasta ahora puede que funcionara m&aacute;s o menos bien, pero han subido los bitrates de algunas emisiones, queremos hacer m&uacute;ltiples grabaciones y/o reproducir otra a la vez, tenemos errores de disco que s&oacute;lo podemos arreglar en un PC, etc., por lo que el disco duro tiene que ofrecer un mayor rendimiento y hay que diferenciar entre formatear un disco para el PC en el que necesitamos fiabilidad que para un M7x0 en el que anteponemos la rapidez.</p>
 <p style="padding-left: 30px;">El objetivo es dar unos cuantos consejos que permitan tener un disco duro (o varios) con el mayor rendimiento posible y que pueda autorepararse en caso de tener errores. Aunque pueden servir para cualquier firmware, est&aacute; enfocado en el VDR porque es el &uacute;nico que permite tener varias carpetas de grabaci&oacute;n (pueden ser particiones o discos duros distintos) y realiza comprobaciones de disco de manera gr&aacute;fica corrigiendo los posibles errores que pudiera haber.</p>
 <p style="padding-left: 30px;">Para seguirlo se requieren unos m&iacute;nimos conocimientos sobre particiones y Linux.</p>
-<p><br /><em>Consejos</em></p>
+<p><em>Consejos</em></p>
 <p style="padding-left: 30px;">Los puntos a tener en cuenta son:</p>
 <ol>
 <li>
