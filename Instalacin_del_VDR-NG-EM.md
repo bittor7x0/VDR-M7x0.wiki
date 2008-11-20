@@ -4,7 +4,9 @@
 <li><a href="/wiki/edit/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux"></a><span style="font-size: small;"><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux">Linux </a></span> </li>
 </ul>
 <p><a name="instalacion_windows" title="instalacion_windows"></a><span style="color: #ff0000;"><strong>Windows: <br /></strong></span></p>
+<blockquote>
 <p>Antes de nada, dar las gracias a <em>gambler</em> del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ISC</a>.</p>
+</blockquote>
 <p>Para generar el firmware en Windows, se puede hacer de dos maneras:</p>
 <ul>
 <li>Probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuraci&oacute;n b&aacute;sica para Windows</a>:</strong> Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo y ejecuta el fichero "install.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. No obstante, es necesario leer el m&eacute;todo tradicional de descarga, para entender bien el proceso.</li>
