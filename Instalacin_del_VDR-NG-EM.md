@@ -1,6 +1,6 @@
 <p>Para poder instalar el firmware vdr-ng-em hay que seguir dos pasos principales:</p>
-<p><a href="#generar">1. Generar el firmware.</a></p>
-<p><a href="#instalar">2. Instalar el firmware en el equipo.</a></p>
+<p><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#generar">1. Generar el firmware.</a></p>
+<p><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalar">2. Instalar el firmware en el equipo.</a></p>
 <h1><span style="color: #800000;"><a name="generar"></a>1. Generar el firmware.</span></h1>
 <p>&nbsp;</p>
 <p>El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
