@@ -1,3 +1,7 @@
+<p>Para poder instalar el firmware vdr-ng-em hay que seguir dos pasos principales:</p>
+<p><a href="#generar">1. Generar el firmware.</a></p>
+<p><a href="#instalar">2. Instalar el firmware en el equipo.</a></p>
+<h1><span style="color: #800000;"><a name="generar"></a>1. Generar el firmware.</span></h1>
 <p>&nbsp;</p>
 <p>El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
 <ul>
@@ -8,7 +12,7 @@
 <p>Antes de nada, dar las gracias a gambler del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ISC</a>.</p>
 <p><br />Para generar el firmware en Windows, puedes hacerlo de dos maneras:</p>
 <ul>
-<li>Puedes probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuracin&oacute;n b&aacute;sica para Windows</a>:&nbsp;</strong> Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo, por ejemplo con <a href="http://www.winzip.com/es/downwz.htm">winzip</a> o <a href="http://www.winrar.es/">winrar</a>, y ejecuta el fichero "install.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. Al final del proceso tendr&aacute;s un archivo <strong>.wsw</strong> en el mismo directorio en el que est&aacute; el install.bat. Para instalar el firmware generado, sigue las instrucciones que aparecen en la FAQ, "<a href="/wiki/show/duJCj4MTur3kiaabIlDkbG/FAQ#4enchufados">Instalaci&oacute;n del firm mediante el men&uacute; de los 4 enchufados</a>".</li>
+<li>Puedes probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuraci&oacute;n b&aacute;sica para Windows</a>:&nbsp;</strong> Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo, por ejemplo con <a href="http://www.winzip.com/es/downwz.htm">winzip</a> o <a href="http://www.winrar.es/">winrar</a>, y ejecuta el fichero "install.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. Al final del proceso tendr&aacute;s un archivo <strong>.wsw</strong> en el mismo directorio en el que est&aacute; el install.bat. Para instalar el firmware generado, sigue las instrucciones que aparecen en la FAQ, "<a href="/wiki/show/duJCj4MTur3kiaabIlDkbG/FAQ#4enchufados">Instalaci&oacute;n del firm mediante el men&uacute; de los 4 enchufados</a>".</li>
 </ul>
 <p>&nbsp;</p>
 <ul>
@@ -44,7 +48,7 @@
 </ul>
 </blockquote>
 <blockquote>
-<pre><span><span style="font-family: courier new,courier; font-size: x-small;"># svn checkout -q http://svn.assembla.com/svn/VDR-M7x0/unstable ./VDR-NG-EM</span></span></pre>
+<pre><span style="font-family: courier new,courier; font-size: x-small;"># svn checkout -q http://svn.assembla.com/svn/VDR-M7x0/unstable ./VDR-NG-EM</span></pre>
 </blockquote>
 <p>&nbsp;5. Elegir que versi&oacute;n queremos compilar, la <em>Lite</em> o la <em>Pro</em>.La versi&oacute;n por defecto es la <em>Pro</em></p>
 <blockquote>
@@ -90,6 +94,26 @@
 <blockquote>
 <p><strong>VDR-NG-EM/VDR-NG-FW/open7x0.org-m740.wsw </strong></p>
 </blockquote>
+<p>&nbsp;</p>
+<h1><span style="color: #800000;"><a name="instalar"></a>2. Instalar el firmware en el equipo.</span></h1>
+<p><!-- 	 	 --></p>
+<h1>Instalaci&oacute;n del firmware tipo .wsw (men&uacute; de los 4 enchufados)</h1>
+<p>1. Para instalar el firm desde el men&uacute; de los 4 enchufados, necesitas primero haber descargado y generado el fichero <strong>.wsw</strong>. Para ello sigue las instrucciones de <a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_windows">descarga para Windows</a> o <a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux">descarga para Linux</a> comentados con anterioridad.</p>
+<p>2. Copias el archivo <strong>.wsw</strong> en una memoria stick-usb y lo conectas al Giga.</p>
+<p>3. Desconectas el giga de la red el&eacute;ctrica.</p>
+<p>4. Conectas el giga a la red el&eacute;ctrica y cuando el LED central se enciende del todo (1 segundo aproximadamente) lo desconectas y as&iacute; hasta un total de 4 veces. Con ello accedes al denominado men&uacute; de los 4 enchufados.</p>
+<p>5. Seleccionas la opci&oacute;n "Unpdate from usb disk" y eliges "open7x0.org-fecha", donde en "fecha" te aparece la fecha de cuando has creado el fichero <strong>.wsw</strong>.</p>
+<p>6. Aparece el mensaje en pantalla "Please wait while updating the system...". Este proceso dura unos minutos.</p>
+<p>7. Cuando termina, aparece una pantalla en negro. tienes que volver al men&uacute; de los 4 enchufados, seleccionar primero "factory reset" y cuando termine "reboot".</p>
+<p>8. Despu&eacute;s de unos 30 segundos, vuelve a aparecer otra pantalla en negro, pero no hay que preocuparse, el firm ya est&aacute; instalado. Pulsa MENU en tu mando a distancia para comenzar la configuraci&oacute;n del sistema. Puedes encontrar m&aacute;s informaci&oacute;n de este proceso en <a href="/wiki/show/VDR-M7x0/#ahoraque">Acabo de instalar el firmware VDR, &iquest;y ahora que?</a></p>
+<p>Este proceso est&aacute; ilustrado en el siguiente <a href="http://www.youtube.com/watch?v=i3juCHQyGUI">v&iacute;deo</a>.</p>
+<h1>Instalaci&oacute;n del firmware tipo .ofi <br /></h1>
+<p>En primer lugar copia el archivo .ofi en una localizaci&oacute;n accesible del giga, por ejemplo en el disco duro del giga. Ahora tienes dos posibilidades:</p>
+<p>1. Mediante el plugin filebrowser navegas por el sistema de archivos del giga, hasta localizar el fichero <strong>.ofi</strong>. Pulsas en "Instalar al apagar", y cuando apagues el equipo, se instalar&aacute; el firm, y se ejecutar&aacute;&lt;!-- 		@page { margin: 2cm } 		P { margin-bottom: 0.21cm } 	--&gt; un factory reset.</p>
+<p>2. Te conectas al giga por telnet, y ejecutas el fichero <strong>.ofi</strong> que es un fichero ejecutable, escribiendo <strong>./open7x0.org-m740.ofi</strong></p>
+<p><!-- 		@page { margin: 2cm } 		P { margin-bottom: 0.21cm } --></p>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
