@@ -1,3 +1,4 @@
+<p>&nbsp;</p>
 <p>El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
 <ul>
 <li><span style="font-size: small;"><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_windows">Windows</a></span> </li>
@@ -7,16 +8,8 @@
 <p>Antes de nada, dar las gracias a gambler del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ISC</a>.</p>
 <p><br />Para generar el firmware en Windows, puedes hacerlo de dos maneras:</p>
 <ul>
-<li>Puedes probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuraci&oacute;n b sica para Windows</a>:</strong></li>
+<li>Puedes probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuracin&oacute;n b&aacute;sica para Windows</a>:&nbsp;</strong> Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo, por ejemplo con <a href="http://www.winzip.com/es/downwz.htm">winzip</a> o <a href="http://www.winrar.es/">winrar</a>, y ejecuta el fichero "install.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. Al final del proceso tendr&aacute;s un archivo <strong>.wsw</strong> en el mismo directorio en el que est&aacute; el install.bat. Para instalar el firmware generado, sigue las instrucciones que aparecen en la FAQ, "Instalaci&oacute;n del firm mediante el men&uacute; de los 4 enchufados".</li>
 </ul>
-<p>1. Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo, por ejemplo con winzip o winrar, y ejecuta el fichero "install.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. Al final del proceso tendr&aacute;s un archivo <strong>.wsw</strong> en el mismo directorio en el que est&aacute; el install.bat</p>
-<p>2. Copias ese archivo en una memoria stick-usb y lo conectas al Giga.</p>
-<p>3. Desconectas el giga de la red el&eacute;ctrica.</p>
-<p>4. Conectas el giga a la red el&eacute;ctrica y cuando el LED central se enciende del todo (1 segundo aproximadamente) lo desconectas y as&iacute; hasta un total de 4 veces. Con ello accedes al denominado men&uacute; de los 4 enchufados.</p>
-<p>5. Seleccionas la opci&oacute;n "Unpdate from usb disk" y eliges "open7x0.org-fecha", donde en "fecha" te aparece la fecha de cuando has creado el fichero <strong>.wsw</strong>.</p>
-<p>6. Aparece el mensaje en pantalla "Please wait while updating the system...". Este proceso dura unos minutos.</p>
-<p>7. Cuando termina, aparece una pantalla en negro. tienes que volver al men&uacute; de los 4 enchufados, seleccionar primero "factory reset" y cuando termine "reboot".</p>
-<p>8. Despu&eacute;s de unos 30 segundos, vuelve a aparecer otra pantalla en negro, pero no hay que preocuparse, el firm ya est&aacute; instalado. Pulsa MENU en tu mando a distancia para comenzar la configuraci&oacute;n del sistema. Puedes encontrar m&aacute;s informaci&oacute;n de este proceso en ...</p>
 <p>&nbsp;</p>
 <ul>
 <li><strong>M&eacute;todo tradicional de descarga</strong>, que consiste en los pasos que se enumeran a continuaci&oacute;n:</li>
