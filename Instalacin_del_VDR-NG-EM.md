@@ -112,5 +112,4 @@
 <p>1. Mediante el plugin filebrowser navegas por el sistema de archivos del giga, hasta localizar el fichero <strong>.ofi</strong>. Pulsas en "Instalar al apagar", y cuando apagues el equipo, se instalar&aacute; el firm, y se ejecutar&aacute; un factory reset.</p>
 <p>2. Te conectas al giga por telnet, y ejecutas el fichero <strong>.ofi</strong> que es un fichero ejecutable, escribiendo <strong>./open7x0.org-m740.ofi</strong></p>
 <p><!-- 		@page { margin: 2cm } 		P { margin-bottom: 0.21cm } --></p>
-<p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
