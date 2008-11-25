@@ -106,7 +106,7 @@
 <p>6. Aparece el mensaje en pantalla "Please wait while updating the system...". Este proceso dura unos minutos.</p>
 <p>7. Cuando termina, aparece una pantalla en negro. tienes que volver al men&uacute; de los 4 enchufados, seleccionar primero "factory reset" y cuando termine "reboot".</p>
 <p>8. Despu&eacute;s de unos 30 segundos, vuelve a aparecer otra pantalla en negro, pero no hay que preocuparse, el firm ya est&aacute; instalado. Pulsa MENU en tu mando a distancia para comenzar la configuraci&oacute;n del sistema. Puedes encontrar m&aacute;s informaci&oacute;n de este proceso en <a href="/wiki/show/VDR-M7x0/#ahoraque">Acabo de instalar el firmware VDR, &iquest;y ahora que?</a></p>
-<p>Este proceso est&aacute; ilustrado en el siguiente <a href="http://www.youtube.com/watch?v=i3juCHQyGUI">v&iacute;deo</a>.</p>
+<p>Este proceso est&aacute; ilustrado en el siguiente <a href="http://www.youtube.com/watch?v=PBogRBvHL0w">v&iacute;deo</a>.</p>
 <h1>Instalaci&oacute;n del firmware tipo .ofi <br /></h1>
 <p>En primer lugar copia el archivo .ofi en una localizaci&oacute;n accesible del giga, por ejemplo en el disco duro del giga. Ahora tienes dos posibilidades:</p>
 <p>1. Mediante el plugin filebrowser navegas por el sistema de archivos del giga, hasta localizar el fichero <strong>.ofi</strong>. Pulsas en "Instalar al apagar", y cuando apagues el equipo, se instalar&aacute; el firm, y se ejecutar&aacute; un factory reset.</p>
