@@ -121,6 +121,7 @@ NOTA para los usuarios m&aacute;s avanzados: si quieres ver una ventana ms-dos, 
 <p>mkdir /data/SI (esto hace que no haga falta hacer un FR despues de instalar el firm)</p>
 <p>umount -l /data</p>
 <p>cp /var/media/USB-HDD-1/open7x0.org-m740.ofi /var/tmp/open7x0.org-m740.ofi (con esto copiamos el firm al directorio temporal del giga)</p>
+<p>chmod 555 /var/tmp/open7x0.org-m740.ofi</p>
 <p>Si venimos de firms LOCKO ejecutar stop-wbx.sh para matar el wavebox, y si venimos de firms Lemmi kill-wavebox</p>
 <p>Y luego ejecutamos el fichero <strong>.ofi </strong>directamente desde telnet con: /var/tmp/open7x0.org-m740.ofi</p>
 <p><span class="corners-top"><span></span></span></p>
