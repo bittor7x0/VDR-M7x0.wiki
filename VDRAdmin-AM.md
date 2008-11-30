@@ -1,6 +1,6 @@
 <p>El VDRAdmin-AM es una colecci&oacute;n de scripts realizado en lenguaje Perl que nos permite gestionar y administrar remotamente el VDR mediante una interfaz web.</p>
 <p><img src="/spaces/VDR-M7x0/documents/aMKEeIRqmr3y0wab7jnrAJ/download/VDRAdmin1.jpg" border="0" alt="VDRAdmin-AM" /></p>
-<p>La comunicaci&oacute;n entre el PC y el VDR se realiza mediante el protocolo SVDRP.</p>
+<p>La comunicaci&oacute;n entre el PC y el VDR se realiza mediante el protocolo <a href="http://www.linuxtv.org/vdrwiki/index.php/SVDRP" target="_blank">SVDRP</a>.</p>
 <p><strong>VDRAdmin-AM sobre Windows</strong></p>
 <p>Para poder ejecutar el perl sobre entornos Windows podemos utilizar el cygwin (<a href="http://www.cygwin.com" target="_blank">www.cygwin.com</a>), que es un grupo de herramientas (GPL) que proporcionan un comportamiento "similar" a los sistemas Unix sobre entornos Windows. <strong></strong></p>
 <p><strong>1. Instalaci&oacute;n del CYGWIN</strong></p>
@@ -8,36 +8,36 @@
 <p><a href="http://www.cygwin.com/setup.exe"></a><img src="/spaces/VDR-M7x0/documents/a-z2FYRqur3ALwab7jnrAJ/download/Cygwin1.jpg" border="0" alt="Cygwin1" /></p>
 <p>Seleccionamos el tipo de Instalaci&oacute;n "<em>Install from internet</em>"</p>
 <p><img src="/spaces/VDR-M7x0/documents/c1v3XIRqur3BpQab7jnrAJ/download/Cygwin2.jpg" border="0" alt="cygwin2" /></p>
-<p>Especificamos la carpeta donde se instalara el programa.</p>
+<p>Especificamos la carpeta donde se instalar&aacute; el programa.</p>
 <p><img src="/spaces/VDR-M7x0/documents/dAjRVeRqyr3yPqab7jnrAJ/download/Cygwin3.jpg" border="0" alt="cygwin3" /></p>
-<p>Y la carpeta donde se guardaran los "Package" del cygwin.</p>
+<p>Y la carpeta donde se guardar&aacute;n los "Package" del cygwin.</p>
 <p><img src="/spaces/VDR-M7x0/documents/a3i_l2RqCr3BpQab7jnrAJ/download/Cygwin4.jpg" border="0" alt="cygwin4" /></p>
-<p>Elegimos el m&eacute;todo que se utilizara para conectarse a Internet.</p>
+<p>Elegimos el m&eacute;todo que se utilizar&aacute; para conectarse a Internet.</p>
 <p><img src="/spaces/VDR-M7x0/documents/c5pOkMRqCr3yfzab7jnrAJ/download/Cygwin5.jpg" border="0" alt="Cygwin5" /></p>
-<p>Ubicaci&oacute;n de donde se bajara el software.</p>
+<p>Ubicaci&oacute;n de donde se bajar&aacute; el software.</p>
 <p><img src="/spaces/VDR-M7x0/documents/bQBDNCRqGr3ALwab7jnrAJ/download/Cygwin6.jpg" border="0" alt="Cygwin6" /></p>
 <p>Seleccionamos los "Package" a instalar (por defecto + 3 adicionales).</p>
 <p><img src="/spaces/VDR-M7x0/documents/cnD7-sRqGr3ALwab7jnrAJ/download/Cygwin7.jpg" border="0" alt="Cygwin7" /></p>
-<p>"Package" que se deben instalar, solo es necesario selecionar el "Bin" de cada uno.</p>
+<p>"Package" que se deben instalar, s&oacute;lo es necesario selecionar el "Bin" de cada uno.</p>
 <ul>
 <li>Devel: make</li>
 <li>Perl:Perl</li>
 <li>Net: openssh </li>
 </ul>
 <p><img src="/spaces/VDR-M7x0/documents/dWADEIRqGr3yfzab7jnrAJ/download/Cygwin8.jpg" border="0" alt="Cygwin8" /></p>
-<p>Pulsamos siguiente y autom&aacute;ticamente empezara a bajar los "package" que est&aacute;n seleccionados por defecto m&aacute;s los tres adicionales que hemos seleccionado.</p>
+<p>Pulsamos siguiente y autom&aacute;ticamente empezar&aacute; a bajar los "package" que est&aacute;n seleccionados por defecto m&aacute;s los tres adicionales que hemos seleccionado.</p>
 <p><img src="/spaces/VDR-M7x0/documents/d4zXfIRqKr3ALwab7jnrAJ/download/Cygwin11.jpg" border="0" alt="Cygwin11" /></p>
-<p>Una vez terminado de bajar los" packages", nos preguntara si deseamos crear iconos en el escritorio y/o el Men&uacute; de inicio.</p>
+<p>Una vez terminado de bajar los" packages", nos preguntar&aacute; si deseamos crear iconos en el escritorio y/o el Men&uacute; de inicio.</p>
 <p><strong>2. M&oacute;dulo Locate::Messages</strong></p>
 <p>Adicionalmente para poder ejecutar el VDRAdmin, es necesario disponer de un modulo especial en Perl, el "<em>libintl-perl-1.16</em>. Este no se encuentra disponible en el cygwin y hay que instalarlo aparte.</p>
 <p>Download : <a href="http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz">http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz</a></p>
 <p>Copiamos el fichero <em>libintl-perl-1.16.tar.gz</em> a la carpeta .<em>.. /cygwin /lib/perl5/5.10</em>. En este punto debemos iniciar una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos los sig&uuml;ientes commandos.</p>
 <p><em>tar xzvf libintl-perl-1.16.tar.gz<br />cd libintl-perl-1.16<br />perl Makefile.PL <br />make<br />make install</em></p>
-<p><strong>3.Instalaci&oacute;n del VDRAdmin-AM</strong></p>
-<p>Versi&oacute;n actual&nbsp;: <a href="http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2">http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2</a> Copiamos el fichero vdradmin-am-3.6.2.tar a la carpeta "home" del usuario actual y ejecutamos los sig&uuml;ientes commandos.</p>
+<p><strong>3. Instalaci&oacute;n del VDRAdmin-AM</strong></p>
+<p>Versi&oacute;n actual: <a href="http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2">http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2</a> Copiamos el fichero vdradmin-am-3.6.2.tar a la carpeta "home" del usuario actual y ejecutamos los siguientes commandos.</p>
 <p><em>tar xjvf vdradmin-am-3.6.2.tar.bz2<br />cd vdradmin-am-3.6.2<br />./make.sh install</em></p>
 <p><img src="/spaces/VDR-M7x0/documents/bwLNoIRqWr3yfzab7jnrAJ/download/VDRAdmin3.jpg" border="0" alt="VDRAdmin-AM3" /></p>
-<p>Si todo ha ido, bien nos preguntar&aacute; si queremos habilitar dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
+<p>Si todo ha ido bien nos preguntar&aacute; si queremos habilitar dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
 <p>Si ya se ha instalado alguna vez el programa, nos dar&aacute; el siguiente error, "<em>/usr/share/vdradmin exists. Please remove it before calling install.sh! Aborting...</em>" En este caso es tan sencillo como eliminar el directorio <em>/usr/share/vdradmin</em> y volver a ejecutar el comando "<em>make.sh install</em>".</p>
 <p style="padding-left: 30px;"><strong>3.1 Configuraci&oacute;n VDRAdmin-AM</strong></p>
 <ul>
@@ -50,16 +50,18 @@
 <li>"<em>Where are your recordings stored?</em>" Ruta donde est&aacute;n las grabaciones del VDR...(Samba/NFS) </li>
 <li>"<em>Where are your VDR's configuration files located? [/etc/vdr]:</em>" Ruta a los ficheros de configuraci&oacute;n del VDR, en nuestro caso (Gigaset) est&aacute;n ubicados en /etc/vdr.</li>
 </ul>
-<p style="padding-left: 30px;">Nota : Si deseamos volver cambiar en alg&uacute;n momento alguno de los par&aacute;metros de configuraci&oacute;n, podemos volver a ejecutar las mismas preguntas con el commnado <em>vdradmind.pl -config</em>.</p>
+<p style="padding-left: 30px;">Nota: Si deseamos volver cambiar en alg&uacute;n momento alguno de los par&aacute;metros de configuraci&oacute;n, podemos volver a ejecutar las mismas preguntas con el commnado <em>vdradmind.pl -config</em>.</p>
 <p style="padding-left: 30px;"><strong>3.2 Ficheros svdrphost.conf y streamdevhost.conf</strong></p>
-<p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deveremos editar los ficheros <em>/etc/vdr/svdrphost.conf</em> y <em>/etc/vdr/plugins/streamdevhosts.conf</em> para permir las ips y/o redes que queramos&nbsp;que se conecten contra nuestro VDR.</p>
+<p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deberemos editar los ficheros <em>/etc/vdr/svdrphost.conf</em> y <em>/etc/vdr/plugins/streamdevhosts.conf</em> para permitir las ips y/o redes que queramos&nbsp;que se conecten contra nuestro VDR.</p>
 <p><strong>4.0&nbsp; Ejecutar el programa</strong></p>
 <p>Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong><em>vdradmind.pl</em></p>
-<p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrara una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado, ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
+<p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrar&aacute; una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado, ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
 <p style="padding-left: 30px;"><strong>4.1 Para instalar el VDRAdmin-AM como servicio de Windows </strong></p>
-<p style="padding-left: 30px;">Opcionalmente, podemos&nbsp;disponer&nbsp;automaticamente el VDRAdmi-AM activo al encender nuestro PC si lo&nbsp;instalamos como servicio de windows.</p>
+<p style="padding-left: 30px;">Opcionalmente, podemos&nbsp;disponer&nbsp;autom&aacute;ticamente el VDRAdmi-AM activo al encender nuestro PC si lo&nbsp;instalamos como servicio de windows.</p>
 <p style="padding-left: 30px;"><em>chmod 777 /tmp/usr/share/vdradmin/template/default<br />chmod 666 /tmp/usr/share/vdradmin/template/default/*</em></p>
 <p style="padding-left: 30px;"><em>cygrunsrv --install VDRAdmin-AM --path /usr/bin/vdradmind.pl --args --nofork</em><em><br />cygrunsrv --start VDRAdmin-AM&nbsp;</em></p>
 <p>&nbsp;<img src="/spaces/VDR-M7x0/documents/cMIGUYRrSr3ALwab7jnrAJ/download/VDRAdmin4.jpg" border="0" alt="VDRAdmin4" /></p>
-<p>&nbsp;</p>
+<p><strong>5. Instalaci&oacute;n en Linux</strong></p>
+<p>Tanto en Debian como en Ubuntu, VDRAdmin-AM es parte de la distribuci&oacute;n oficial. Para instalarlo simplemente tendremos que seleccionar el paquete vdradmin-am en nuestra herramienta de instalaci&oacute;n de paquetes preferida. En consola ser&iacute;a as&iacute;:</p>
+<pre>apt-get install vdradmin-am<br /></pre>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
