@@ -34,7 +34,7 @@
 <p>Copiamos el fichero <em>libintl-perl-1.16.tar.gz</em> a la carpeta .<em>.. /cygwin /lib/perl5/5.10</em>. En este punto debemos iniciar una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos los sig&uuml;ientes commandos.</p>
 <p><em>tar xzvf libintl-perl-1.16.tar.gz<br />cd libintl-perl-1.16<br />perl Makefile.PL <br />make<br />make install</em></p>
 <p><strong>3. Instalaci&oacute;n del VDRAdmin-AM</strong></p>
-<p>Versi&oacute;n actual: <a href="http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2">http://andreas.vdr-developer.org/vdradmin-am/download/vdradmin-am-3.6.2.tar.bz2</a> Copiamos el fichero vdradmin-am-3.6.2.tar a la carpeta "home" del usuario actual y ejecutamos los siguientes commandos.</p>
+<p>Bajamos la &uacute;ltima versi&oacute;n estable &gt;&gt; <a href="http://andreas.vdr-developer.org/vdradmin-am/download.html">LINK</a> &lt;&lt;. Copiamos el fichero vdradmin-am-X.X.X.tar (X.X.X = versi&oacute;n) a la carpeta "home" del usuario actual y ejecutamos los siguientes commandos.</p>
 <p><em>tar xjvf vdradmin-am-3.6.2.tar.bz2<br />cd vdradmin-am-3.6.2<br />./make.sh install</em></p>
 <p><img src="/spaces/VDR-M7x0/documents/bwLNoIRqWr3yfzab7jnrAJ/download/VDRAdmin3.jpg" border="0" alt="VDRAdmin-AM3" /></p>
 <p>Si todo ha ido bien nos preguntar&aacute; si queremos habilitar dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
@@ -54,13 +54,15 @@
 <p style="padding-left: 30px;"><strong>3.2 Ficheros svdrphost.conf y streamdevhost.conf</strong></p>
 <p style="padding-left: 30px;">Adicionalmente el VDR dispone de cierta "seguridad " y no permite realizar Streamming (LIVE TV) o trabajar con el protocolo SVDRP si no se permite explicitamente nuestras IP's de origen. Deberemos editar los ficheros <em>/etc/vdr/svdrphost.conf</em> y <em>/etc/vdr/plugins/streamdevhosts.conf</em> para permitir las ips y/o redes que queramos&nbsp;que se conecten contra nuestro VDR.</p>
 <p><strong>4.0&nbsp; Ejecutar el programa</strong></p>
-<p>Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong><em>vdradmind.pl</em></p>
+<p>Iniciamos una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos el siguiente comando.<strong><br /></strong><em>vdradmind</em></p>
 <p>Abrimos nuestro navegador web y escribimos <em>http://localhost:8001</em>. Autom&aacute;ticamente nos mostrar&aacute; una ventana preguntandonos por el nombre de usuario y contrase&ntilde;a de acceso. Si no lo hemos cambiado, ser&aacute; <em>linvdr</em>&nbsp;en ambos casos.</p>
-<p style="padding-left: 30px;"><strong>4.1 Para instalar el VDRAdmin-AM como servicio de Windows </strong></p>
+<p>Para parar la ejecuci&oacute;n del programa el cualquier momento. <em>vdradmind --kill</em></p>
+<p style="padding-left: 30px;"><strong>4.1 Instalar el VDRAdmin-AM como servicio de Windows (opcional)</strong></p>
 <p style="padding-left: 30px;">Opcionalmente, podemos&nbsp;disponer&nbsp;autom&aacute;ticamente el VDRAdmi-AM activo al encender nuestro PC si lo&nbsp;instalamos como servicio de windows.</p>
 <p style="padding-left: 30px;"><em>chmod 777 /tmp/usr/share/vdradmin/template/default<br />chmod 666 /tmp/usr/share/vdradmin/template/default/*</em></p>
-<p style="padding-left: 30px;"><em>cygrunsrv --install VDRAdmin-AM --path /usr/bin/vdradmind.pl --args --nofork</em><em><br />cygrunsrv --start VDRAdmin-AM&nbsp;</em></p>
+<p style="padding-left: 30px;"><em>cygrunsrv --install VDRAdmin-AM --path /usr/bin/vdradmind --args --nofork</em><em><br />cygrunsrv --start VDRAdmin-AM&nbsp;</em></p>
 <p>&nbsp;<img src="/spaces/VDR-M7x0/documents/cMIGUYRrSr3ALwab7jnrAJ/download/VDRAdmin4.jpg" border="0" alt="VDRAdmin4" /></p>
+<p style="padding-left: 30px;"><strong>4.2 Desinstalar servicio de Windows VDRAdmin-AM</strong><br /><em>cygrunsrv --remove VDRAdmin-AM </em></p>
 <p><strong>5. Instalaci&oacute;n en Linux</strong></p>
 <p>Tanto en Debian como en Ubuntu, VDRAdmin-AM es parte de la distribuci&oacute;n oficial. Para instalarlo simplemente tendremos que seleccionar el paquete vdradmin-am en nuestra herramienta de instalaci&oacute;n de paquetes preferida. En consola ser&iacute;a as&iacute;:</p>
 <pre>apt-get install vdradmin-am<br /></pre>
