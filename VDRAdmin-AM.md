@@ -30,11 +30,11 @@
 <p>Una vez terminado de bajar los" packages", nos preguntar&aacute; si deseamos crear iconos en el escritorio y/o el Men&uacute; de inicio.</p>
 <p><strong>2. M&oacute;dulo Locate::Messages</strong></p>
 <p>Adicionalmente para poder ejecutar el VDRAdmin, es necesario disponer de un modulo especial en Perl, el "<em>libintl-perl-1.16</em>. Este no se encuentra disponible en el cygwin y hay que instalarlo aparte.</p>
-<p>Download : <a href="http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz">http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz</a></p>
-<p>Copiamos el fichero <em>libintl-perl-1.16.tar.gz</em> a la carpeta .<em>.. /cygwin /lib/perl5/5.10</em>. En este punto debemos iniciar una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos los sig&uuml;ientes commandos.</p>
-<p><em>tar xzvf libintl-perl-1.16.tar.gz<br />cd libintl-perl-1.16<br />perl Makefile.PL <br />make<br />make install</em></p>
+<p>Bajamos el fichero : <a href="http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz">http://search.cpan.org/CPAN/authors/id/G/GU/GUIDO/libintl-perl-1.16.tar.gz</a></p>
+<p>Copiamos el fichero dentro de la carpeta de instalaci&oacute;n del cgywin, m&aacute;s concretamente en "/lib/perl5/5.10". En este punto debemos iniciar una sesi&oacute;n bash en el cygwin, como administrador local del equipo y ejecutamos los sig&uuml;ientes commandos.</p>
+<p><em>cd /lib/perl5/5.10<br />tar xzvf libintl-perl-1.16.tar.gz<br />cd libintl-perl-1.16<br />perl Makefile.PL<br />make<br />make install</em></p>
 <p><strong>3. Instalaci&oacute;n del VDRAdmin-AM</strong></p>
-<p>Bajamos la &uacute;ltima versi&oacute;n estable &gt;&gt; <a href="http://andreas.vdr-developer.org/vdradmin-am/download.html">LINK</a> &lt;&lt;. Copiamos el fichero vdradmin-am-X.X.X.tar (X.X.X = versi&oacute;n) a la carpeta "home" del usuario actual y ejecutamos los siguientes commandos.</p>
+<p>Bajamos la &uacute;ltima versi&oacute;n estable &gt;&gt; <a href="http://andreas.vdr-developer.org/vdradmin-am/download.html">LINK</a> &lt;&lt;. Copiamos el fichero vdradmin-am-X.X.X.tar (donde X.X.X es el n&uacute;mero de versi&oacute;n) a la carpeta "home" del usuario actual y ejecutamos los siguientes commandos.</p>
 <p><em>tar xjvf vdradmin-am-3.6.2.tar.bz2<br />cd vdradmin-am-3.6.2<br />./make.sh install</em></p>
 <p><img src="/spaces/VDR-M7x0/documents/bwLNoIRqWr3yfzab7jnrAJ/download/VDRAdmin3.jpg" border="0" alt="VDRAdmin-AM3" /></p>
 <p>Si todo ha ido bien nos preguntar&aacute; si queremos habilitar dos complementos opcionales "Authen/Digest", los podemos omitir (enter).</p>
