@@ -223,6 +223,6 @@
 <p>Para eliminar binarios.</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p>[[Wiki - &Iacute;ndice General]]</p>
+<p>[[Indice_General]]</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
