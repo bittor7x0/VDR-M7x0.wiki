@@ -11,7 +11,8 @@
 <li><a href="/wiki/show/VDR-M7x0/Crear_logotipos_de_TV_y_Radio_" target="_blank">Crear logotipos de TV y Radio</a> </li>
 <li><a href="/wiki/show/VDR-M7x0/VDRAdmin-AM">VDRAdmin-AM</a></li>
 <li><a href="/wiki/show/VDR-M7x0/BoxAmp">BoxAmp</a></li>
-<li><a href="/wiki/show/VDR-M7x0/Colaboradores_del_VDR-NG-EM">Colaboradores</a></li>
 <li><a href="/wiki/show/VDR-M7x0/FAQ" target="_blank">FAQ</a> </li>
+<li><a href="/wiki/show/VDR-M7x0/Modificación_del_Código">Modificación del Código</a></li>
+<li><a href="/wiki/show/VDR-M7x0/Colaboradores_del_VDR-NG-EM">Colaboradores</a></li>
 </ul>
 <p>&nbsp;</p>
