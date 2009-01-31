@@ -82,20 +82,20 @@
 <blockquote>
 <p><span style="font-family: courier new,courier;">#!/bin/bash</span></p>
 <p><span style="font-family: courier new,courier;">vdr=VDR-NG<br />plugins=VDR-Plugins/Source+patch<br />vdr_plugins=$vdr/PLUGINS/src<br />vdr_plugins_lib=$vdr/PLUGINS/lib<br />TC_bin=`pwd`/VDR-NG-FW/m7x0_xtc_uclibc_`uname`-`uname -m`/bin</span></p>
-<p><span style="font-family: courier new,courier;">if [[ ! -d "$TC_bin" ]]<br />then<br /> echo "ToolChain-bin dir not found: $TC_bin" 1&gt;&amp;2<br /> exit 1<br />else<br /> export PATH="$TC_bin:$PATH"<br />fi</span></p>
-<p><span style="font-family: courier new,courier;"># Patching plugins<br />for dp in `ls $plugins `; do<br /> if [ -d $plugins/$dp ] ; then<br /> for dps in `ls $plugins/$dp/`; do<br /> if [ -d $plugins/$dp/$dps ] ; then<br /> dptarget=`echo $dps | cut -d'-' -f1`</span></p>
-<p><span style="font-family: courier new,courier;"> # Clean patch<br /> rm -rf $vdr_plugins/$dptarget/<br /> mkdir $vdr_plugins/$dptarget/</span></p>
-<p><span style="font-family: courier new,courier;"> # Copy plugin<br /> cp -Trf $plugins/$dp/$dps $vdr_plugins/$dptarget<br /> find $vdr_plugins/$dptarget/ '(' -name '.svn'  ')' -exec rm -rf {} \; 2&gt; /dev/null</span></p>
-<p><span style="font-family: courier new,courier;"> # Patching plugins<br /> ./VDR-NG-FW/patches/patch-kernel.sh $vdr_plugins/$dptarget/ $plugins/$dp<br /> fi<br /> done<br /> fi<br />done;<br /></span></p>
+<p><span style="font-family: courier new,courier;">if [[ ! -d "$TC_bin" ]]<br />then<br />&nbsp;&nbsp; echo "ToolChain-bin dir not found: $TC_bin" 1&gt;&amp;2<br />&nbsp;&nbsp; exit 1<br />else<br />&nbsp;&nbsp; export PATH="$TC_bin:$PATH"<br />fi</span></p>
+<p><span style="font-family: courier new,courier;"># Patching plugins<br />for dp in `ls $plugins `; do<br />&nbsp; if [ -d $plugins/$dp ] ; then<br />&nbsp;&nbsp;&nbsp; for dps in `ls $plugins/$dp/`; do<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if [ -d $plugins/$dp/$dps ] ; then<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; dptarget=`echo $dps | cut -d'-' -f1`</span></p>
+<p><span style="font-family: courier new,courier;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Clean patch<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; rm -rf $vdr_plugins/$dptarget/<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; mkdir $vdr_plugins/$dptarget/</span></p>
+<p><span style="font-family: courier new,courier;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Copy plugin<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; cp -Trf $plugins/$dp/$dps $vdr_plugins/$dptarget<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; find $vdr_plugins/$dptarget/ '(' -name '.svn'  ')' -exec rm -rf {} \; 2&gt; /dev/null</span></p>
+<p><span style="font-family: courier new,courier;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; # Patching plugins<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ./VDR-NG-FW/patches/patch-kernel.sh $vdr_plugins/$dptarget/ $plugins/$dp<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; fi<br />&nbsp;&nbsp;&nbsp; done<br />&nbsp; fi<br />done;<br /></span></p>
 </blockquote>
 <p><br />que usar&iacute;amos para preparar los plugins antes de hacer nuestras modificaciones.</p>
 <p>Y un segundo que lanza la compilaci&oacute;n en s&iacute;:</p>
 <blockquote>
 <p><span style="font-family: courier new,courier;">#!/bin/bash</span></p>
 <p><span style="font-family: courier new,courier;">vdr=VDR-NG<br />plugins=VDR-Plugins/Source+patch<br />vdr_plugins=$vdr/PLUGINS/src<br />vdr_plugins_lib=$vdr/PLUGINS/lib<br />TC_bin=`pwd`/VDR-NG-FW/m7x0_xtc_uclibc_`uname`-`uname -m`/bin</span></p>
-<p><span style="font-family: courier new,courier;">if [[ ! -d "$TC_bin" ]]<br />then<br /> echo "ToolChain-bin dir not found: $TC_bin" 1&gt;&amp;2<br /> exit 1<br />else<br /> export PATH="$TC_bin:$PATH"<br />fi</span></p>
+<p><span style="font-family: courier new,courier;">if [[ ! -d "$TC_bin" ]]<br />then<br />&nbsp;&nbsp; echo "ToolChain-bin dir not found: $TC_bin" 1&gt;&amp;2<br />&nbsp;&nbsp; exit 1<br />else<br />&nbsp;&nbsp; export PATH="$TC_bin:$PATH"<br />fi</span></p>
 <p><span style="font-family: courier new,courier;"># Compiling plugins<br />( cd $vdr; make plugins )</span></p>
-<p><span style="font-family: courier new,courier;"># Stripping plugins<br />for libvdr in `ls $vdr_plugins_lib ` ; do <br /> mips-linux-uclibc-strip $vdr_plugins_lib/$libvdr<br />done;<br /></span></p>
+<p><span style="font-family: courier new,courier;"># Stripping plugins<br />for libvdr in `ls $vdr_plugins_lib ` ; do <br />&nbsp;&nbsp; mips-linux-uclibc-strip $vdr_plugins_lib/$libvdr<br />done;<br /></span></p>
 </blockquote>
 <p><span style="font-family: courier new,courier;"><br /></span></p>
 <p>que emplearemos cada vez que queramos probar un cambio.</p>
