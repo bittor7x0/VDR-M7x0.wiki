@@ -209,7 +209,7 @@
 <p>Esos plugins son los contenidos en el par&aacute;metro vdr_pluginopts del mismo fichero.</p>
 <p>&nbsp;</p>
 <h1>Modificaci&oacute;n de VDR en s&iacute;.</h1>
-<p>El procedimiento es an&aacute;logo al de los plugins. Se ejecuta el make-vdr y se hacen cambios en el c&oacute;digo del directorio VDR-NG hasta que ya tengamos lo que queremos. Se renombra el directorio a VDR-NG-mod y se vuelve a ejecutar el make-vdr para tener el c&oacute;digo original del VDR con nuestros parches y se hace un diff entre estos dos directorios.</p>
+<p>El procedimiento es an&aacute;logo al de los plugins (opci&oacute;n 2, ejecutando <span style="font-family: courier new,courier;">make </span>en lugar de <span style="font-family: courier new,courier;">make plugins</span>). Se ejecuta el make-vdr y se hacen cambios en el c&oacute;digo del directorio VDR-NG hasta que ya tengamos lo que queremos. Se renombra el directorio a VDR-NG-mod y se vuelve a ejecutar el make-vdr para tener el c&oacute;digo original del VDR con nuestros parches y se hace un diff entre estos dos directorios.</p>
 <p>El parche se coloca en</p>
 <blockquote>
 <p><span style="font-family: courier new,courier;">VDR-NG-EM/Addons/Files/common/patches/vdr-m7x0/</span></p>
@@ -221,8 +221,11 @@
 <p><span style="font-family: courier new,courier;">$ make clean</span></p>
 </blockquote>
 <p>Para eliminar binarios.</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<p>NOTA: Para probar el VDR es conveniente situar nuestra versi&oacute;n modificada en alg&uacute;n directorio del disco duro y en el fichero /etc/rc.local.conf modificar el par&aacute;metro vdr_bin para que apunte a la veris&oacute;n modificada. Por ejemplo:</p>
+<blockquote>
+<p><span style="font-family: courier new,courier;">vdr_bin="/media/ruta/donde/lo/hemos/puesto/vdr"</span></p>
+</blockquote>
+<p>de manera que ya se puede comprobar su funcionamiento.</p>
 <p>[[Indice_General]]</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
