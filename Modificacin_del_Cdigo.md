@@ -141,7 +141,7 @@
 <p>De forma que se genera un nuevo fichero vdr-m7x0.patch con todos los cambios. Este fichero es el que hay que subir al SVN.</p>
 <p>Para ello, una posibilidad es usar un cliente SVN como RapidSVN. A trav&eacute;s de l&iacute;nea de comandos ser&iacute;a</p>
 <blockquote>
-<p><span style="font-family: courier new,courier;">$ svn commit vdr-m7x0.patch</span></p>
+<p><span style="font-family: courier new,courier;">$ svn commit -m "comentario que se quiera poner" vdr-m7x0.patch</span></p>
 </blockquote>
 <p>Que desencadena el proceso de subida del fichero.</p>
 <p>NOTA: si por lo que fuese en lugar de disponer de los ficheros fuente nuevos, dispusi&eacute;semos de un parche (por ejemplo, que alguien public&oacute; en el foro), para aplicar un parche a unos ficheros fuente dados, desde</p>
