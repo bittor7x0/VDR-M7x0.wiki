@@ -12,15 +12,14 @@
 <p>Donde, puertoacceso ser&aacute; el 17XXX que hayamos configurado y que el router redirigir&aacute; al 22 del VDR o al que hayamos definido en /etc/services. direccionipdeaccesoalVDRporinternetroutercasa ser&aacute; la ip externa que tiene asignada el router de nuestra casa.</p>
 <p>Desde windows se puede usar el programa putty.exe (lo descargamos por internet), configurando la conexi&oacute;n como ssh, en hostname poner direccionipdeaccesoalVDRporinternetroutercasa y en port poner el puertoacceso (17XXX). En el men&uacute; category de la izquierda, elegir y desplegar ssh y luego tunnels y dentro de la ventana que aparece, en source port poner 2001 y en destination escribir 127.0.0.1:2001 . A continuaci&oacute;n pulsar el bot&oacute;n add. Con esto veremos en la ventana forwarded ports algo as&iacute; como "L2001 127.0.0.1:2001". Pulsamos el bot&oacute;n OPEN para conectar, y nos pedir&aacute; la contrase&ntilde;a de root de nuestro VDR cuando acceda al mismo.</p>
 <p>Incluyo las im&aacute;genes cortes&iacute;a de Posix para que quede m&aacute;s claro:</p>
-<p><img src="http://img12.imageshack.us/my.php?image=putty1km9.gif" border="0" alt="Putty1" /></p>
-<p><a href="http://img12.imageshack.us/my.php?image=putty1km9.gif">http://img12.imageshack.us/my.php?image=putty1km9.gif</a></p>
-<p><img src="http://img12.imageshack.us/my.php?image=putty2jm8.gif" border="0" alt="Putty2" /><br /><a href="http://img12.imageshack.us/my.php?image=putty2jm8.gif">http://img12.imageshack.us/my.php?image=putty2jm8.gif</a></p>
+<p><img src="/spaces/VDR-M7x0/documents/aDMLA6868r3BU6ab7jnrAJ/download?filename=putty1.gif" border="0" /></p>
+<p><img src="/spaces/VDR-M7x0/documents/aN4O6a868r3Axsab7jnrAJ/download?filename=putty2.gif" border="0" /></p>
 <p>Como es interesante haber cambiado la contrase&ntilde;a de root antes de dejar los puertos abiertos del VDR y accesibles por internet os indico como hacerlo en este punto:</p>
 <p><span style="font-size: large;"><strong>3.a.- </strong></span>Para cambiar la contrase&ntilde;a de root del VDR, podemos acceder por telnet y escribir:</p>
 <p>passwd root</p>
 <p>Y nos pedir&aacute; dos veces la nueva contrase&ntilde;a de root.</p>
 <p><span style="font-size: large;"><strong>3.b.-</strong></span> Tambi&eacute;n es interesante haber eliminado el usuario ftp que tiene por defecto el VDR, para hacerlo editamos el archivo /etc/passwd y eliminamos la linea del usuario "ftp".</p>
 <p><span style="font-size: large;"><strong>4.- </strong></span>Ya podemos acceder con VDRAdmin a nuestro VDR escribiendo en nuestro navegador de internet:</p>
-<p>http://localhost:8001/</p>
+<p><a href="http://localhost:8001/">http://localhost:8001/</a></p>
 <p>No es necesario que pongamos la ip de internet de nuestro router ya que como bien indicaba Posix, mediante la conexi&oacute;n ssh que se ha realizado en el punto 3, el protocolo del ssh redirige la informaci&oacute;n del puerto 2001 desde nuestra ip hasta el VDR. Tampoco es necesario modificar ning&uacute;n fichero interno del VDR ya que con la instrucci&oacute;n ssh de conexi&oacute;n indicada, se supone que todo funciona correctamente sin mayor complicaci&oacute;n.</p>
 <p>&nbsp;</p>
