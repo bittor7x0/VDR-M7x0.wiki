@@ -13,8 +13,8 @@
 <p>Desde windows se puede usar el programa putty.exe (lo descargamos por internet), configurando la conexi&oacute;n como ssh, en hostname poner direccionipdeaccesoalVDRporinternetroutercasa y en port poner el puertoacceso (17XXX). En el men&uacute; category de la izquierda, elegir y desplegar ssh y luego tunnels y dentro de la ventana que aparece, en source port poner 2001 y en destination escribir 127.0.0.1:2001 . A continuaci&oacute;n pulsar el bot&oacute;n add. Con esto veremos en la ventana forwarded ports algo as&iacute; como "L2001 127.0.0.1:2001". Pulsamos el bot&oacute;n OPEN para conectar, y nos pedir&aacute; la contrase&ntilde;a de root de nuestro VDR cuando acceda al mismo.</p>
 <p>Incluyo las im&aacute;genes cortes&iacute;a de Posix para que quede m&aacute;s claro:</p>
 <p><img src="http://img12.imageshack.us/my.php?image=putty1km9.gif" border="0" alt="Putty1" /></p>
-<p>http://img12.imageshack.us/my.php?image=putty1km9.gif</p>
-<p><img src="http://img12.imageshack.us/my.php?image=putty2jm8.gif" border="0" alt="Putty2" /><br />http://img12.imageshack.us/my.php?image=putty2jm8.gif</p>
+<p><a href="http://img12.imageshack.us/my.php?image=putty1km9.gif">http://img12.imageshack.us/my.php?image=putty1km9.gif</a></p>
+<p><img src="http://img12.imageshack.us/my.php?image=putty2jm8.gif" border="0" alt="Putty2" /><br /><a href="http://img12.imageshack.us/my.php?image=putty2jm8.gif">http://img12.imageshack.us/my.php?image=putty2jm8.gif</a></p>
 <p>Como es interesante haber cambiado la contrase&ntilde;a de root antes de dejar los puertos abiertos del VDR y accesibles por internet os indico como hacerlo en este punto:</p>
 <p><span style="font-size: large;"><strong>3.a.- </strong></span>Para cambiar la contrase&ntilde;a de root del VDR, podemos acceder por telnet y escribir:</p>
 <p>passwd root</p>
