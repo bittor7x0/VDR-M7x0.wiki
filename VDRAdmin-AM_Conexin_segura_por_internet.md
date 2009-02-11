@@ -23,3 +23,4 @@
 <p><a href="http://localhost:8001/">http://localhost:8001/</a></p>
 <p>No es necesario que pongamos la ip de internet de nuestro router ya que como bien indicaba Posix, mediante la conexi&oacute;n ssh que se ha realizado en el punto 3, el protocolo del ssh redirige la informaci&oacute;n del puerto 2001 desde nuestra ip hasta el VDR. Tampoco es necesario modificar ning&uacute;n fichero interno del VDR ya que con la instrucci&oacute;n ssh de conexi&oacute;n indicada, se supone que todo funciona correctamente sin mayor complicaci&oacute;n (como mucho, ya se ha visto que hay que modificar el /etc/services).</p>
 <p>&nbsp;</p>
+<p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
