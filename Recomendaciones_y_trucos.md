@@ -3,9 +3,9 @@
 <p><br /><strong><span style="text-decoration: underline;">Instalaci&oacute;n de plugins externos</span></strong><a name="instalar_plugins_externos" title="instalar_plugins_externos"></a></p>
 <p>Todos los plugins que no se encuentran por defecto en los firmwares,&nbsp; est&aacute;n contenidos en el fichero VDR-RootFS_y_Plugins_para_el_FW_VDR-NG-EM.zip</p>
 <ul>
-<li>Bajar el fichero de plugins <span>de </span><a href="/spaces/VDR-M7x0/documents/tag/VDR-NG-EM" target="_blank" title="Files - VDR-NG-EM">Files - VDR-NG-EM</a><span><br /></span></li>
-<li><span></span>Descomprimir y copiar los ficheros binarios (.bin) a /etc/plugins-lib. </li>
-<li>Activar los plugins que queramos <span>&nbsp;</span>desde el Menu Setup. De esta manera indicamos al VDR que active el plugin en el siguiente arranque.</li>
+<li>Bajar el fichero de plugins de <a href="/spaces/VDR-M7x0/documents/tag/VDR-NG-EM" target="_blank" title="Files - VDR-NG-EM">Files - VDR-NG-EM</a></li>
+<li>Descomprimir y copiar los ficheros binarios (.bin) a /etc/plugins-lib. </li>
+<li>Activar los plugins que queramos &nbsp;desde el Menu Setup. De esta manera indicamos al VDR que active el plugin en el siguiente arranque.</li>
 </ul>
 <p class="MsoNormal">Notas :</p>
 <ul>
@@ -56,5 +56,26 @@
 <p>Finalmente, tendr&iacute;amos que configurar las nuevas particiones en el directorio de grabaci&oacute;n.<br />Podemos ir a <span style="text-decoration: underline;">Men&uacute;</span> -&gt; <span style="text-decoration: underline;">Configuraci&oacute;n de directorios</span> -&gt; <span style="text-decoration: underline;">Directorio de grabaciones</span> y escribir por ejemplo "<em>/media/vdr1 /media/vdr2 /media/vdr3 /media/vdr4</em>" (rutas separadas por <em>espacios</em> y si en la ruta original hubiera alg&uacute;n espacio se admiten enlaces simb&oacute;licos) o editar el archivo <em>/etc/rc.local.conf</em> y establecer el par&aacute;metro <em>vdr_videodirs="/media/vdr1 /media/vdr2 /media/vdr3 /media/vdr4"</em></p>
 <p>La soluci&oacute;n definitiva para obtener el m&aacute;ximo rendimiento posible ser&iacute;a a&ntilde;adir otro disco duro o tantos como se desee.</p>
 <p>Esta lista est&aacute; abierta a nuevos consejos que quer&aacute;is a&ntilde;adir y para cualquier tipo de duda, s&oacute;lo ten&eacute;is que preguntarla en el <a href="http://vdr-m7x0.foroactivo.com.es/manuales-y-otros-documentos-de-ayuda-f7/consejos-para-un-rendimiento-optimo-en-discos-duros-m7x0-t181.htm?sid=f013418ec9eda9173ae7242688c440f3">Foro</a>.</p>
+<p>&nbsp;</p>
+<p><span style="text-decoration: underline;"><strong>Personalizar el men&uacute;</strong></span><a name="personalizar_menu" title="personalizar_menu"></a></p>
+<p>El men&uacute; del VDR se puede personalizar mediante el archivo: /etc/vdr/plugins/MainMenu.conf<br />Ese archivo se crea autom&aacute;ticamente si no existe en el arranque del firmware.<br />Si se activa alg&uacute;n plugin posteriormente, hay que recrear el men&uacute; para que aparezcan dentro de su submen&uacute; correspondiente. Esto se puede hacer desde el men&uacute; de &oacute;rdenes (dentro del men&uacute; Configuraci&oacute;n).</p>
+<p>El men&uacute; predeterminado que crea el VDR es el siguiente:</p>
+<pre>0::Schedule<br />0::Timers<br />0::Recordings<br />0:1:Plugins<br />0:2:Configuraci&oacute;n<br />2::Channels<br />2::Setup<br />2::setup<br />2::Commands<br /><br />Despu&eacute;s se a&ntilde;aden los plugins como 1::&lt;plugin&gt;, quedando en el submen&uacute; Plugins.</pre>
+<p>Cada l&iacute;nea es una entrada del men&uacute; y tiene tres par&aacute;metros, separados por el car&aacute;cter "dos puntos":</p>
+<ul>
+<li>El primer n&uacute;mero es el identificador del men&uacute; en el que aparecer&aacute; la entrada. 0 se corresponde con el men&uacute; principal, el que se muestra nada m&aacute;s pulsar el bot&oacute;n Men&uacute; del mando.</li>
+<li>El segundo n&uacute;mero identifica el contenido de la entrada. Puede ser otro identificador interno de men&uacute;, lo que har&aacute; que se muestre un "submen&uacute;" al seleccionar esa entrada. Si el valor es 0 o no se incluye, se tratar&aacute; de una acci&oacute;n directa (no se muestra ning&uacute;n nuevo submen&uacute;). Puede ser una acci&oacute;n interna del VDR (como la lista de canales) o un plugin.</li>
+<li>El tercer par&aacute;metro es el nombre. En el caso de un submen&uacute;, es el nombre que aparecer&aacute; en pantalla. Si es una acci&oacute;n directa, ser&aacute; el identificador de la acci&oacute;n interna del VDR o el nombre del plugin. Generalmente, las acciones internas empiezan por may&uacute;scula y los plugins se escriben con min&uacute;sculas.</li>
+</ul>
+<p>El orden de los elementos en el archivo determina el orden en pantalla.<br />NOTA: "setup", en min&uacute;sculas, es el plugin setup, que aparece en el men&uacute; como "Configuraci&oacute;n del firmware".</p>
+<p>Lista de acciones internas:</p>
+<ul>
+<li><strong>Schedule</strong>: Gu&iacute;a de programaci&oacute;n</li>
+<li><strong>Timers</strong>: Grabaciones pendientes o programadas</li>
+<li><strong>Recordings</strong>: Grabaciones realizadas</li>
+<li><strong>Channels</strong>: Lista de canales</li>
+<li><strong>Setup</strong>: Men&uacute; de configuraci&oacute;n del VDR</li>
+<li><strong>Commands</strong>: &Oacute;rdenes, comandos preestablecidos</li>
+</ul>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a>&nbsp;</p>
