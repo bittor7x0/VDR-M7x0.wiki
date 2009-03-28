@@ -1,4 +1,4 @@
-<p>El !BoxAmp es un reproductor de ficheros MP3 para el Gigaset M7x0AV desarrollado por los alemanes y dotado de caracter&iacute;sticas similares al reproductor !WinAmp para Windows.</p>
+<p>El BoxAmp es un reproductor de ficheros MP3 para el Gigaset M7x0AV desarrollado por los alemanes y dotado de caracter&iacute;sticas similares al reproductor WinAmp para Windows.</p>
 <p>BoxAmp - Car&aacute;tulas de canciones</p>
 <p><img src="/spaces/VDR-M7x0/documents/ckgwvgR2Gr3ALwab7jnrAJ/download/BoxAmp1.jpg" border="0" alt="BoxAmp - Caratulas de canciones " /></p>
 <p>BoxAmp - Radios por Internet</p>
@@ -17,10 +17,10 @@
 </ul>
 <p style="padding-left: 30px;">- Reproducci&oacute;n aleatoria <br />- Repite una canci&oacute;n o una playlist continuamente. <br />- Reproducci&oacute;n normal</p>
 <ul>
-<li>Se integra con el !BootMenu de los firmwares: Lemmi / FW-VDR / FW-VDR-NG </li>
+<li>Se integra con el BootMenu de los firmwares: Lemmi / FW-VDR / FW-VDR-NG </li>
 </ul>
 <h2><strong>2. Instalaci&oacute;n:</strong></h2>
-<p>Debemos bajar e instalar la versi&oacute;n del !BoxAmp que sea compatible con el tipo de Firmware que tengamos instalado en nuestro equipo.</p>
+<p>Debemos bajar e instalar la versi&oacute;n del BoxAmp que sea compatible con el tipo de Firmware que tengamos instalado en nuestro equipo.</p>
 <ul>
 <li><a href="http://familie-wagner.name/m7x0/boxamp_0.4.zip" target="_blank">BoxAmp 0.4 para firmware VDR-NG unstable (gcc 4.x)</a></li>
 <li><a href="http://familie-wagner.name/m7x0/boxamp_0.3.zip">BoxAmp 0.3 para firmware VDR-NG stable</a></li>
@@ -47,7 +47,7 @@
 <p>Para poder escuchar radios por Internet que apunten a URL's con nombres, debemos de disponer de la resoluci&oacute;n de nombres activada correctamente en nuestro equipo. Fichero <em>resolv.conf</em> y ponemos "<em>nameserver 80.58.0.33</em>" por ejemplo.</p>
 <h2><strong>6. Ejecuci&oacute;n del programa </strong></h2>
 <p>Arrancamos el firmware y una vez accedamos al Bootmenu seleccionamos la opci&oacute;n del Boxamp. Llegado a este punto, si no nos funciona, podemos revisar el fichero de log del propio boxamp (boxamp.log) que est&aacute; en la misma ubicaci&oacute;n donde hemos copiado el fichero binario.</p>
-<p>En versiones actuales del firmware <em>unstable</em> es posible ejecutar !BoxAmp desde el men&uacute; &Oacute;rdenes del VDR. En este caso no es necesario configurar el men&uacute; de inicio, s&oacute;lo la localizaci&oacute;n del !BoxAmp en /etc/bootmenu/bm.local.boxamp.conf. Si deseamos que al pulsar el bot&oacute;n POWER desde !BoxAmp nos vuelva a VDR en vez de apagar el equipo, es suficiente con eliminar la l&iacute;nea que hace un /etc/halt dentro del archivo runboxamp.</p>
+<p>En versiones actuales del firmware <em>unstable</em> es posible ejecutar BoxAmp desde el men&uacute; &Oacute;rdenes del VDR. En este caso no es necesario configurar el men&uacute; de inicio, s&oacute;lo la localizaci&oacute;n del BoxAmp en /etc/bootmenu/bm.local.boxamp.conf. Si deseamos que al pulsar el bot&oacute;n POWER desde BoxAmp nos vuelva a VDR en vez de apagar el equipo, es suficiente con eliminar la l&iacute;nea que hace un /etc/halt dentro del archivo runboxamp.</p>
 <h2><strong>7. Teclas:</strong></h2>
 <p style="text-align: left;">POWER - Sale del programa <br />0&nbsp; - Combina la salida entre las dos conexiones SCART<br />Arriba/Abajo - Canci&oacute;n siguiente / anterior&nbsp; <br />7 - Salta a la primera canci&oacute;n&nbsp; (Modo playlist) <br />1 - Salta a la &uacute;ltima canci&oacute;n (Modo playlist) <br />9 - Anterior elemento (Modo playlist) <br />3 - Siguiente p&aacute;gina&nbsp; (Modo playlist) <br />Izquierda/derecha - Sube / baja el volumen en el modo (Playmode). <br />MUTE - Activa / desactiva el sonido <br />OK - En modo "Playlist" cambia la lista. En modo&nbsp;"Playmode" funciona como las teclas&nbsp;de Play/pause <br />EXIT - Cambia al modo "Playlist "<br />PLAY - Reproduce o pausa la canci&oacute;n actual. <br />STOP / &lt;&lt; / &gt;&gt; -&nbsp; Botones de parar / retroceder / avanzar <br />Azul - Cambia entre los diferentes modos de repetici&oacute;n "Repite canci&oacute;n / repite playlist / Sin repetir (Normal)" <br />Amarillo - Modo Aleatorio (Random OFF) <br />Info - Muestra informaci&oacute;n sobre el fichero actual (ID3 Tags), dos pulsaciones retorna al modo playlist <br />PiP - Muestra la car&aacute;tula de la canci&oacute;n (info salir) dos pulsaciones retorna al modo playlist&nbsp;</p>
 <h2><strong>8. Ficheros .M3U</strong></h2>
