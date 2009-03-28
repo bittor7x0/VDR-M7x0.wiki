@@ -17,7 +17,7 @@
 </ul>
 <p>&nbsp;</p>
 <ul>
-<li> Grabaci&oacute;n y !TimeShift instant&aacute;neos </li>
+<li> Grabaci&oacute;n y TimeShift instant&aacute;neos </li>
 <li> Grabaciones simult&aacute;neas con el mismo sintonizador (en el mejor caso hasta 4 en total) y ver otro canal distinto </li>
 <li> Archivos de grabaci&oacute;n partidos autom&aacute;ticamente en un tama&ntilde;o configurable </li>
 <li> Soporte para varios directorios de grabaci&oacute;n (pueden ser discos distintos) y almacenamiento jer&aacute;rquico </li>
