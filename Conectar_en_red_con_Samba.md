@@ -32,6 +32,13 @@
 </li>
 </ol>
 <p>&nbsp; <span style="font-size: small;"><strong>Rendimiento del VDR con Samba instalado.</strong></span></p>
+<p>Una de las cosas que nos podr&iacute;an preocupar cuando se instala samba en el VDR, es si esto puede afectar al rendimiento de nuestro equipo a la hora de realizar varias grabaciones a la vez.</p>
+<p>El responsable de que arranque Samba cuando se recibe alguna petici&oacute;n es "inetd", como Samba permanece inactivo siempre que no haya ninguna solicitud de acceso, el rendimiento de nuestro VDR no va a verse afectado s&iacute;mplemente por el hecho de tener Samba instalado. &Uacute;nicamente se ver&iacute;a afectado si nos conectamos para operar por red con el Giga, pero claro tambi&eacute;n afectar&aacute; si nos conectamos por ftp o si hacemos cualquier otra operaci&oacute;n, por lo que, el tema del rendimiento a causa de Samba, no parece algo de lo que haya que preocuparse.</p>
+<p>Para reducir todav&iacute;a m&aacute;s el consumo de recursos de Samba, si queremos que nuestro Giga est&eacute; conectado en red, pero no aparezca como equipo en el explorador de red de nuestro sistema operativo, podemos comentar una de las l&iacute;neas del archivo "/etc/inetd.conf". La l&iacute;nea se comenta a&ntilde;adiendo el s&iacute;mbolo "#" delante de la misma por lo que, conectamos por telnet o ftp, y modificamos la l&iacute;nea correspondiente quedando como se indica a continuaci&oacute;n:</p>
+<p>&nbsp;&nbsp;&nbsp;&nbsp; #netbios-ns dgram udp wait root /etc/samba/nmbd nmbd</p>
+<p>En este caso, Samba &uacute;nicamente consumir&aacute; memoria cuando haya alg&uacute;n cliente conectado. Nuestro equipo no ser&aacute; visible en red, pero si que ser&aacute; accesible conociendo la direcci&oacute;n IP del mismo.</p>
+<p><span style="font-size: small;"><strong>Redes inalambricas</strong></span></p>
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <ol> </ol>
 <p>&nbsp;</p>
