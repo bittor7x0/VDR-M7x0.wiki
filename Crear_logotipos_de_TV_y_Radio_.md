@@ -23,7 +23,7 @@
 <p>Es vital que el nombre del&nbsp;&nbsp;fichero de imagen, coincida exactamente con el mismo nombre interno que tiene el VDR&nbsp;para cada canal.&nbsp;Podemos ayudarnos del &nbsp;fichero de configuraci&oacute;n de canales "<em>channels.conf</em>" &nbsp;o&nbsp; en Men&uacute; &gt;&gt; Canales.</p>
 <p><br /><em>laSexta;LA SEXTA:842000000</em>&nbsp;&nbsp;&gt;&gt; laSexta.xpm &nbsp;o en men&uacute; &gt;&gt; Canales</p>
 <ul>
-<li>Seleccionar el formato de archivo: <em>Imagen X !PixMapxpm</em>.</li>
+<li>Seleccionar el formato de archivo: <em>Imagen X PixMapxpm</em>.</li>
 <li>Guardar </li>
 </ul>
 <p>Si al darle al bot&oacute;n de guardar el GIMP &nbsp;nos preguntara qu&eacute; "Umbral de Alfa" aplicar,&nbsp;&nbsp;le damos directamente al bot&oacute;n de aceptar.&nbsp;</p>
