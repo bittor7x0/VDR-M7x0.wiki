@@ -1,4 +1,4 @@
-<p>Dado que es un tema, que considero de importancia, para que no se pierda el contenido del trabajo de Posix entre los contenidos del foro, voy a dejar reflejado la forma de conectar los gigas con VDR en una red que se indic&oacute; en el post correspondiente.</p>
+<p>Dado que es un tema que considero de importancia, para que no se pierda el contenido del trabajo de Posix entre los contenidos del foro, voy a dejar reflejado la forma de conectar los gigas con VDR en una red que se indic&oacute; en el post correspondiente.</p>
 <p>Samba es una utilidad de linux, que permite la conexi&oacute;n por red de los ordenadores donde est&aacute; instalado, de forma que puedan ser accesibles tanto desde ordenadores con linux, como desde ordenadores con windows.</p>
 <p><span style="font-size: small;"><strong>&iquest;Para qu&eacute;?</strong></span></p>
 <p>Las utilidades de la conexi&oacute;n por red son entre otras:</p>
