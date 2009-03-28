@@ -9,7 +9,7 @@
 <li><span style="color: red"></span>Interfaz web completamente traducida.</li>
 <li><span style="color: red"></span>Modo de TV: F-BAS y S-V&iacute;deo </li>
 <li>Cambio de formato 4:3 y 16:9 autom&aacute;tico, detectando el formato en el que emite cada canal. </li>
-<li>Selecci&oacute;n de men&uacute;s r&aacute;pida: Se puede acceder a cualquier opci&oacute;n del men&uacute; usando n&uacute;meros.        
+<li>Selecci&oacute;n de men&uacute;s r&aacute;pida: Se puede acceder a cualquier opci&oacute;n del men&uacute; usando n&uacute;meros.         
 <ul>
 <li>Si el primer d&iacute;gito est&aacute; repetido, se espera hasta dos segundos para pulsar el siguiente n&uacute;mero.</li>
 <li>No importa que la opci&oacute;n no se vea en pantalla, si sabemos el n&uacute;mero al que corresponde podemos acceder a ella pulsando su n&uacute;mero. </li>
@@ -17,7 +17,7 @@
 </li>
 <li>Cambiar posici&oacute;n de los comandos en el men&uacute; principal, por ejemplo "Detener grabaci&oacute;n" (<span style="color: midnightblue">Configuraci&oacute;n -&gt; Men&uacute;s en pantalla -&gt; Posici&oacute;n comandos men&uacute; principal</span>). </li>
 <li>Se puede filtrar por canales de TV y radio o todos (<span style="color: midnightblue">Configuraci&oacute;n -&gt; Varios -&gt; Filtrar canales</span>). </li>
-<li>Desde el men&uacute; canales podemos filtrar el tipo de canales a mostrar con         
+<li>Desde el men&uacute; canales podemos filtrar el tipo de canales a mostrar con          
 <ul>
 <li> Bot&oacute;n 1: Mostrar todos los canales de TV y radio </li>
 <li> Bot&oacute;n 2: Mostrar s&oacute;lo los canales de TV </li>
@@ -38,18 +38,18 @@
 </ul>
 <p><br /> <span style="text-decoration: underline;">Reemplazar men&uacute;s originales con plugins (<span style="color: midnightblue">configurable en las opciones del plugin</span>)</span></p>
 <ul>
-<li>Implementado el parche !MainMenuHooks 1.0 que permite, a todos los plugins que lo soporten, reemplazar los men&uacute;s originales de Gu&iacute;a de programaci&oacute;n, Canales, Programaciones y Grabaciones por un plugin. </li>
+<li>Implementado el parche MainMenuHooks 1.0 que permite, a todos los plugins que lo soporten, reemplazar los men&uacute;s originales de Gu&iacute;a de programaci&oacute;n, Canales, Programaciones y Grabaciones por un plugin. </li>
 </ul>
 <p><br /> <span style="text-decoration: underline;">Aspecto gr&aacute;fico</span></p>
 <ul>
 <li><span style="color: red"></span>Cambiados los caracteres est&aacute;ndar del tema cl&aacute;sico en la reproducci&oacute;n por s&iacute;mbolos. </li>
-<li>A&ntilde;adidos los iconos !WarEagle: en el men&uacute; Canales se muestran iconos de TV y Radio, en el men&uacute; Programaciones las programaciones activas se muestran con un despertador, las que actualmente se est&aacute;n grabando con REC, las nuevas con NUE y diversos iconos m&aacute;s. </li>
+<li>A&ntilde;adidos los iconos WarEagle: en el men&uacute; Canales se muestran iconos de TV y Radio, en el men&uacute; Programaciones las programaciones activas se muestran con un despertador, las que actualmente se est&aacute;n grabando con REC, las nuevas con NUE y diversos iconos m&aacute;s. </li>
 </ul>
-<blockquote><span style="color: midnightblue">Configurable en Configuraci&oacute;n -&gt; Men&uacute;s en pantalla -&gt; Iconos !WarEagle</span> <br /></blockquote>
+<blockquote><span style="color: midnightblue">Configurable en Configuraci&oacute;n -&gt; Men&uacute;s en pantalla -&gt; Iconos WarEagle</span> <br /></blockquote>
 <p><br /> <span style="text-decoration: underline;">Grabaciones</span></p>
 <ul>
 <li><span style="color: red"></span>Ordenar grabaciones: Pulsando el n&uacute;mero '0' en el men&uacute; de grabaciones cambia el tipo de orden mostrado. </li>
-<li>Podemos configurar el orden de las grabaciones en        
+<li>Podemos configurar el orden de las grabaciones en         
 <ul>
 <li><span style="color: midnightblue">Configuraci&oacute;n -&gt; Opciones de grabaci&oacute;n:&nbsp;</span><span style="color: midnightblue"></span></li>
 <li><span style="color: midnightblue">Ordenar grabaciones por</span></li>
@@ -138,7 +138,7 @@
 <p>El c&oacute;digo fuente para el apagado manual y autom&aacute;tico y los inicios autom&aacute;ticos para grabaciones programadas es muy complejo y propenso a errores en el VDR 1.4.x, y en algunas situaciones se comporta de forma extra&ntilde;a, por lo que se ha modificado todo este c&oacute;digo y se usa el c&oacute;digo re-implementado de la versi&oacute;n VDR 1.5.x Developer.</p>
 <p><span style="color: red"><strong>S&oacute;lo en la versi&oacute;n Pro</strong></span></p>
 <ul>
-<li>Servidor SSH !DropBear 0.50.</li>
+<li>Servidor SSH DropBear 0.50.</li>
 <li>El shell por defecto es bash en lugar de ash.</li>
 <li><span style="color: red"></span>No registrar por defecto en el syslog la informaci&oacute;n de depuraci&oacute;n generada por el VDR.</li>
 </ul>
