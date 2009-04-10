@@ -54,7 +54,7 @@
 <li>Posicionar las antenas adecuadamente. Muchas veces, mover el router 10 cent&iacute;metros a la derecha o a la izquierda mejora sensiblemente la calidad.Una forma muy sencilla de evitar los saltos en la inal&aacute;mbrica que acabo de probar.</li>
 </ul>
 <p>Una forma sencilla, de reproducir una carpeta del giga remoto sin que nos aparezcan saltos en la reproducci&oacute;n, es la siguiente:</p>
-<p style="text-align: justify;">Primero conectamos los dos gigas por red, montamos la carpeta de grabaciones del giga remoto, tal y como est&aacute; explicado en este post y en la wiki, y una vez montado, con el filebrowser, copiamos la carpeta que queremos reproducir en nuestra carpeta principal de grabaciones del giga local.</p>
+<p style="text-align: justify;">Primero conectamos los dos gigas por red, montamos la carpeta de grabaciones del giga remoto, tal y como est&aacute; explicado anteriormente, y una vez montado, con el filebrowser, copiamos la carpeta que queremos reproducir en nuestra carpeta principal de grabaciones del giga local.</p>
 <p>Lo dejamos un rato, al menos hasta que haya copiado el primer fichero de grabaci&oacute;n 001.vdr y los ficheros index.vdr, info.vdr y resume.vdr.<br />Una vez tengamos esos primeros ficheros, ejecutamos por telnet sobre el giga local un:</p>
 <p>touch /media/vdr1/.update</p>
 <p>Con esto ya podremos ver en nuestra carpeta de grabaciones local la carpeta de grabaciones que estamos copiando y ya podemos empezar a reproducir. Como a medida que estemos reproduciendo se estar&aacute;n copiando el resto de ficheros, "te&oacute;ricamente" podremos ver todo sin saltos aunque tengamos una inal&aacute;mbrica no muy buena.</p>
