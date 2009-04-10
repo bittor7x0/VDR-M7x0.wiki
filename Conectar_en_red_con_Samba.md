@@ -51,8 +51,18 @@
 <li>Fijar el bitrate a 48Mbps. Cuando aumenta el tr&aacute;fico, se producen colisiones que se intentan solventar renegociando el bitrate entre los dispositivos. Perdemos la opci&oacute;n de 54Mbps pero evitamos un corte con cada negociaci&oacute;n.</li>
 </ul>
 <ul>
-<li>Posicionar las antenas adecuadamente. Muchas veces, mover el router 10 cent&iacute;metros a la derecha o a la izquierda mejora sensiblemente la calidad.</li>
+<li>Posicionar las antenas adecuadamente. Muchas veces, mover el router 10 cent&iacute;metros a la derecha o a la izquierda mejora sensiblemente la calidad.Una forma muy sencilla de evitar los saltos en la inal&aacute;mbrica que acabo de probar.</li>
 </ul>
+<p>Una forma sencilla, de reproducir una carpeta del giga remoto sin que nos aparezcan saltos en la reproducci&oacute;n, es la siguiente:</p>
+<p style="text-align: justify;">Primero conectamos los dos gigas por red, montamos la carpeta de grabaciones del giga remoto, tal y como est&aacute; explicado en este post y en la wiki, y una vez montado, con el filebrowser, copiamos la carpeta que queremos reproducir en nuestra carpeta principal de grabaciones del giga local.</p>
+<p>Lo dejamos un rato, al menos hasta que haya copiado el primer fichero de grabaci&oacute;n 001.vdr y los ficheros index.vdr, info.vdr y resume.vdr.<br />Una vez tengamos esos primeros ficheros, ejecutamos por telnet sobre el giga local un:</p>
+<p>touch /media/vdr1/.update</p>
+<p>Con esto ya podremos ver en nuestra carpeta de grabaciones local la carpeta de grabaciones que estamos copiando y ya podemos empezar a reproducir. Como a medida que estemos reproduciendo se estar&aacute;n copiando el resto de ficheros, "te&oacute;ricamente" podremos ver todo sin saltos aunque tengamos una inal&aacute;mbrica no muy buena.</p>
+<p>De todos modos siempre habr&aacute; que dejar suficiente margen de tiempo como para que no comience la reproducci&oacute;n del fichero que est&eacute; copiando en ese momento, sobre todo si vamos a saltar los anuncios.</p>
+<p>En la prueba que he hecho en mi red, m&aacute;s o menos la velocidad de copiado es parecida a la de reproducci&oacute;n, por lo que si la grabaci&oacute;n es de 2 horas, m&aacute;s o menos es lo que tardar&aacute; en copiarse. Cada uno puede comprobar como va en su propia red para saber el margen de ficheros vdr que tiene que dejar antes de empezar a reproducir la grabaci&oacute;n.</p>
+<ul>
+</ul>
+<p>L&oacute;gicamente despu&eacute;s de terminar de ver esta grabaci&oacute;n habr&aacute; que borrarla tanto del giga local como del remoto.</p>
 <p>Espero que el manual pueda servir de ayuda. Mi agradecimiento a Posix por el trabajo realizado en la implementaci&oacute;n de Samba y en la resoluci&oacute;n de todas mis dudas, cuyas contestaciones est&aacute;n transcritas a mi manera en este manual.</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
