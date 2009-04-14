@@ -84,5 +84,5 @@
 <p><span style="font-size: large;">Errores posibles</span></p>
 <p style="padding-left: 30px;"><strong>a)</strong> Al intentar la conexi&oacute;n, aparecen en el log m&aacute;s de una l&iacute;nea diciendo "GRE: packet dropped waiting peer". Nuestro router no redirige los paquetes GRE. No conozco ninguna soluci&oacute;n.</p>
 <p style="padding-left: 30px;"><strong>b)</strong> Al intentar la conexi&oacute;n, aparece una l&iacute;nea diciendo "Could not determine local IP addres". Para resolverlo, a&ntilde;adir en el archivo <span style="color: #0000ff;">/etc/hosts</span> del giga con VPN, una nueva l&iacute;nea con la direcci&oacute;n IP local del Giga y el nombre que tenemos en <span style="color: #0000ff;">/etc/hostname</span>.</p>
-<p>&nbsp;</p>
-<p>&nbsp;</p>
+<p style="padding-left: 30px;">&nbsp;</p>
+<p><a href="/wiki/show/VDR-M7x0/Indice_General" title="Wiki - Indice General">Wiki - Indice General</a></p>
