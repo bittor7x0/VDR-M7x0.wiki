@@ -1,8 +1,8 @@
 <p>La red privada virtual (VPN, Virtual Private Network) entre otras cosas, se usa para poder conectarse desde internet a la red de nuestro giga (que har&aacute; de servidor VPN) y por lo tanto a cualquier ordenador con carpetas compartidas de la red local en la que est&aacute; ubicado. La navegaci&oacute;n por la red es totalmente transparente, igual que si estuvi&eacute;semos ubicados en la red original.</p>
 <p><span style="font-size: large;">Configurar el Giga.</span></p>
 <p><strong>1.- </strong>Para poder hacerlo, justo antes de compilar el firm con la instrucci&oacute;n "make", tendremos que editar dos ficheros de configuraci&oacute;n:</p>
-<p><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: "/VDR-NG-EM/VDR-NG-FW/.config"</p>
-<p>En este archivo modificamos las siguientes l&iacute;neas (dejando espacios a los lados del "="):</p>
+<p><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/.config</span>"</p>
+<p>En este archivo modificamos las siguientes l&iacute;neas (<span style="background-color: #ffff99;">dejando espacios a los lados del "="</span>):</p>
 <p>
 <table style="border: 0pt solid #f82d06; background-color: #ffffff; height: 69px;" border="0" width="655">
 <tbody>
@@ -22,8 +22,8 @@
 </table>
 </p>
 <p>&nbsp;</p>
-<p><strong>- Fichero 2.</strong>- Editamos: "/VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config"   (&oacute; m750s.config)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
-<p>En este archivo modificamos las l&iacute;neas (ATENCI&Oacute;N!!! NO DEJANDO espacios a los lados del "="):</p>
+<p><strong>- Fichero 2.</strong>- Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config</span>"   (&oacute; <span style="color: #0000ff;">m750s.config</span>)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
+<p>En este archivo modificamos las l&iacute;neas (<span style="background-color: #ffff99;">ATENCI&Oacute;N!!! NO DEJANDO espacios a los lados del "="</span>):</p>
 <p>
 <table style="border-color: #ff3300; border-width: 0px;" border="0">
 <tbody>
@@ -64,8 +64,8 @@
 </p>
 <p><strong>2.-</strong> En el router hay que redirigir el puerto TCP 1723 a la IP del Gigaset donde instalemos la VPN.</p>
 <p><strong>3.-</strong> Tras instalar el firm en nuestro giga, hay que modificar un par de ficheros del mismo:</p>
-<p><strong>- Fichero 1:</strong> Editamos "/etc/ppp/chap-secrets" para cambiar el usuario y el password de acceso VPN por otros m&aacute;s complejos (ser&aacute;n los utilizados para conetar a nuestra VPN).</p>
-<p><strong>- Fichero 2:</strong> Editamos  "/etc/ppp/options" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
+<p><strong>- Fichero 1:</strong> Editamos "<span style="color: #0000ff;">/etc/ppp/chap-secrets</span>" para cambiar el usuario y el password de acceso VPN por otros m&aacute;s complejos (ser&aacute;n los utilizados para conetar a nuestra VPN).</p>
+<p><strong>- Fichero 2:</strong> Editamos  "<span style="color: #0000ff;">/etc/ppp/options</span>" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
 <p><strong>4.-</strong> Reiniciamos el giga para que tome los valores correctos de la nueva configuraci&oacute;n.</p>
 <p>A partir de este momento, &uacute;nicamente queda conectarse desde cualquier punto externo de internet a nuestra red local.</p>
 <p><span style="font-size: large;">Configurar la conexi&oacute;n del ordenador remoto.</span></p>
@@ -83,6 +83,6 @@
 <p>El &uacute;nico problema que he tenido con la conexi&oacute;n desde Ubuntu 8.10, es que en la red se ven todos los ordenadores menos el que hace de servidor VPN, aunque lo he resuelto haciendo telnet a otro giga dentro de la misma red, y desde el otro giga haciendo de nuevo otro telnet al que hace de servidor VPN. Demasiadas vueltas, pero funcional.</p>
 <p><span style="font-size: large;">Errores posibles</span></p>
 <p><strong>a)</strong> Al intentar la conexi&oacute;n, aparecen en el log m&aacute;s de una l&iacute;nea diciendo "GRE: packet dropped waiting peer". Nuestro router no redirige los paquetes GRE. No conozco ninguna soluci&oacute;n.</p>
-<p><strong>b)</strong> Al intentar la conexi&oacute;n, aparece una l&iacute;nea diciendo "Could not determine local IP addres". Para resolverlo, a&ntilde;adir en el archivo /etc/hosts del giga con VPN, una nueva l&iacute;nea con la direcci&oacute;n IP local del Giga y el nombre que tenemos en /etc/hostname.</p>
+<p><strong>b)</strong> Al intentar la conexi&oacute;n, aparece una l&iacute;nea diciendo "Could not determine local IP addres". Para resolverlo, a&ntilde;adir en el archivo <span style="color: #0000ff;">/etc/hosts</span> del giga con VPN, una nueva l&iacute;nea con la direcci&oacute;n IP local del Giga y el nombre que tenemos en <span style="color: #0000ff;">/etc/hostname</span>.</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
