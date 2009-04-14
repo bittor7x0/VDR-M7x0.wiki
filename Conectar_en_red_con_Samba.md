@@ -65,4 +65,5 @@
 <p>L&oacute;gicamente despu&eacute;s de terminar de ver esta grabaci&oacute;n habr&aacute; que borrarla tanto del giga local como del remoto.</p>
 <p>Espero que el manual pueda servir de ayuda. Mi agradecimiento a Posix por el trabajo realizado en la implementaci&oacute;n de Samba y en la resoluci&oacute;n de todas mis dudas, cuyas contestaciones est&aacute;n transcritas a mi manera en este manual.</p>
 <p>&nbsp;</p>
+<p><a href="/wiki/show/VDR-M7x0/Indice_General" title="Wiki - Indice General">Wiki - Indice General</a></p>
 <p>&nbsp;</p>
