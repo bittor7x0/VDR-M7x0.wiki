@@ -11,6 +11,8 @@
 <li><a href="/wiki/show/VDR-M7x0/Crear_logotipos_de_TV_y_Radio_" target="_blank">Crear logotipos de TV y Radio</a> </li>
 <li><a href="/wiki/show/VDR-M7x0/VDRAdmin-AM">VDRAdmin-AM</a></li>
 <li><a href="/wiki/show/VDR-M7x0/VDRAdmin-AM_Conexi%C3%B3n_segura_por_internet">VDRAdmin-AM Conexi&oacute;n segura por internet</a></li>
+<li><a href="/wiki/show/VDR-M7x0/Conectar_en_red_con_VPN_(Internet)" title="Conectar en red con VPN (Internet)">Conectar en red con VPN (Internet)</a></li>
+<li><a href="/wiki/show/VDR-M7x0/Conectar_en_red_con_Samba" title="Conectar en red con Samba">Conectar en red con Samba</a></li>
 <li><a href="/wiki/show/VDR-M7x0/BoxAmp">BoxAmp</a></li>
 <li><a href="/wiki/show/VDR-M7x0/FAQ" target="_blank">FAQ</a> </li>
 <li><a href="/wiki/show/VDR-M7x0/Modificaci&oacute;n_del_C&oacute;digo">Modificaci&oacute;n del C&oacute;digo</a></li>
