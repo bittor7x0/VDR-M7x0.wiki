@@ -62,8 +62,8 @@
 </tbody>
 </table>
 </p>
-<p style="padding-left: 30px;"><strong>2.-</strong> En el router hay que redirigir el puerto TCP 1723 a la IP del Gigaset donde instalemos la VPN.</p>
-<p style="padding-left: 30px;"><strong>3.-</strong> Tras instalar el firm en nuestro giga, hay que modificar un par de ficheros del mismo:</p>
+<p style="padding-left: 30px;"><strong>2.-</strong> Mientras dejamos compilando el firmware, en el router hay que redirigir el puerto TCP 1723 a la IP del Gigaset donde instalaremos la VPN.</p>
+<p style="padding-left: 30px;"><strong>3.-</strong> Tras haber acabado la compilaci&oacute;n, instalamos el firmware que se ha generado, y despu&eacute;s de la instalaci&oacute;n en nuestro giga, hay que modificar un par de ficheros del mismo:</p>
 <p style="padding-left: 60px;"><strong>- Fichero 1:</strong> Editamos "<span style="color: #0000ff;">/etc/ppp/chap-secrets</span>" para cambiar el usuario y el password de acceso VPN por otros m&aacute;s complejos (ser&aacute;n los utilizados para conetar a nuestra VPN).</p>
 <p style="padding-left: 60px;"><strong>- Fichero 2:</strong> Editamos  "<span style="color: #0000ff;">/etc/ppp/options</span>" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
 <p style="padding-left: 30px;"><strong>4.-</strong> Reiniciamos el giga para que tome los valores correctos de la nueva configuraci&oacute;n.</p>
