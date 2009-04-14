@@ -1,11 +1,71 @@
 <p>La red privada virtual (VPN, Virtual Private Network) entre otras cosas, se usa para poder conectarse desde internet a la red de nuestro giga (que har&aacute; de servidor VPN) y por lo tanto a cualquier ordenador con carpetas compartidas de la red local en la que est&aacute; ubicado. La navegaci&oacute;n por la red es totalmente transparente, igual que si estuvi&eacute;semos ubicados en la red original.</p>
-<p>Configurar el Giga.</p>
-<p>1.- Para poder hacerlo, justo antes de compilar el firm con la instrucci&oacute;n "make" tendremos que editar dos ficheros de configuraci&oacute;n:</p>
-<p>- Fichero 1.- Editamos: /VDR-NG-EM/VDR-NG-FW/.config</p>
-<p>En este archivo modificamos las l&iacute;neas (sin las comillas y dejando espacios a los lados del "="):</p>
-<p>"#CONFIG_PPTPD is not set" y la dejamos as&iacute;:               "CONFIG_PPTPD = y"<br /> "#CONFIG_PPP is not set" y la dejamos as&iacute;:                 "CONFIG_PPP = y"</p>
-<p>- Fichero 2.- Editamos: /VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config   (&oacute; m750s.config)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
-<p>En este archivo modificamos las l&iacute;neas (sin las comillas y NO DEJANDO espacios a los lados del "="):</p>
+<p><span style="font-size: large;">Configurar el Giga.</span></p>
+<p><strong>1.- </strong>Para poder hacerlo, justo antes de compilar el firm con la instrucci&oacute;n "make" tendremos que editar dos ficheros de configuraci&oacute;n:</p>
+<p><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: /VDR-NG-EM/VDR-NG-FW/.config</p>
+<p>En este archivo modificamos las siguientes l&iacute;neas (dejando espacios a los lados del "="):</p>
+<p>
+<table style="border: 0pt solid #f82d06; background-color: #ffffff; height: 69px;" border="0" width="763">
+<tbody>
+<tr>
+<td>Valor Original</td>
+<td>Valor Modificado</td>
+</tr>
+<tr>
+<td>#CONFIG_PPTPD is not set</td>
+<td>&nbsp;CONFIG_PPTPD = y</td>
+</tr>
+<tr>
+<td>#CONFIG_PPP is not set</td>
+<td>&nbsp;CONFIG_PPP = y</td>
+</tr>
+</tbody>
+</table>
+</p>
+<p>&nbsp;</p>
+<p><strong>- Fichero 2.</strong>- Editamos: /VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config   (&oacute; m750s.config)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
+<p>En este archivo modificamos las l&iacute;neas (ATENCI&Oacute;N!!! NO DEJANDO espacios a los lados del "="):</p>
+<p>
+<table style="border-color: #ff3300; border-width: 0px;" border="0">
+<tbody>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+<tr>
+<td>&nbsp;Valor Original<br /></td>
+<td>&nbsp;Valor Modificado<br /></td>
+</tr>
+<tr>
+<td>#CONFIG_PPP is not set</td>
+<td>&nbsp;CONFIG_PPP=m</td>
+</tr>
+<tr>
+<td>#CONFIG_PPP_ASYNC is not set</td>
+<td>&nbsp;CONFIG_PPP_ASYNC=m</td>
+</tr>
+<tr>
+<td>#CONFIG_PPP_DEFLATE is not set</td>
+<td>&nbsp;CONFIG_PPP_DEFLATE=m</td>
+</tr>
+<tr>
+<td>#CONFIG_PPP_MPPE is not set <br /></td>
+<td>&nbsp;CONFIG_PPP_MPPE=m</td>
+</tr>
+<tr>
+<td>#CONFIG_CRYPTO is not set <br /></td>
+<td>&nbsp;CONFIG_CRYPTO=y</td>
+</tr>
+<tr>
+<td>#CONFIG_CRYPTO_SHA1 is not set</td>
+<td>&nbsp;CONFIG_CRYPTO_SHA1=m</td>
+</tr>
+<tr>
+<td>&nbsp;</td>
+<td>&nbsp;</td>
+</tr>
+</tbody>
+</table>
+</p>
 <p>"#CONFIG_PPP is not set" y la dejamos as&iacute;:                 "CONFIG_PPP=m"<br /> "#CONFIG_PPP_ASYNC is not set" y la dejamos as&iacute;:           "CONFIG_PPP_ASYNC=m"<br /> "#CONFIG_PPP_DEFLATE is not set" y la dejamos as&iacute;:         "CONFIG_PPP_DEFLATE=m"<br /> "#CONFIG_PPP_MPPE is not set" y la dejamos as&iacute;:            "CONFIG_PPP_MPPE=m"<br /> "#CONFIG_CRYPTO is not set" y la dejamos as&iacute;:              "CONFIG_CRYPTO=y"<br /> "#CONFIG_CRYPTO_SHA1 is not set" y la dejamos as&iacute;:         "CONFIG_CRYPTO_SHA1=m"<br /> "#CONFIG_CRYPTO_ARC4 is not set" y la dejamos as&iacute;:         "CONFIG_CRYPTO_ARC4=m"</p>
 <p>2.- En el router hay que redirigir el puerto TCP 1723 a la IP del Gigaset donde instalemos la VPN.</p>
 <p>3.- Tras instalar el firm en nuestro giga, hay que modificar un par de ficheros del mismo:</p>
