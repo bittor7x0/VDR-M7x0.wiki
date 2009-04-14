@@ -1,6 +1,6 @@
 <p>La red privada virtual (VPN, Virtual Private Network) entre otras cosas, se usa para poder conectarse desde internet a la red de nuestro giga (que har&aacute; de servidor VPN) y por lo tanto a cualquier ordenador con carpetas compartidas de la red local en la que est&aacute; ubicado. La navegaci&oacute;n por la red es totalmente transparente, igual que si estuvi&eacute;semos ubicados en la red original.</p>
 <p><span style="font-size: large;">Configurar el Giga.</span></p>
-<p style="padding-left: 30px;"><strong>1.- </strong>Para poder hacerlo, justo antes de compilar el firm con la instrucci&oacute;n "make", tendremos que editar dos ficheros de configuraci&oacute;n:</p>
+<p style="padding-left: 30px;"><strong>1.- </strong>Para poder instalar VPN, hay que preparar el firmware del VDR&nbsp; durante el proceso de generaci&oacute;n del mismo. Justo antes de compilar el firm con la instrucci&oacute;n "make", tendremos que editar dos ficheros de configuraci&oacute;n:</p>
 <p style="padding-left: 60px;"><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/.config</span>"</p>
 <p style="padding-left: 60px;">En este archivo modificamos las siguientes l&iacute;neas (<span style="background-color: #ffff99;">dejando espacios a los lados del "="</span>):</p>
 <p>
