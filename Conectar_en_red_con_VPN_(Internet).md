@@ -7,8 +7,8 @@
 <table style="border: 0pt solid #f82d06; background-color: #ffffff; height: 69px;" border="0" width="655">
 <tbody>
 <tr>
-<td style="border: 1px solid #ff0000;">Valor Original</td>
-<td style="border: 1px solid #ff0000;">Valor Modificado</td>
+<td style="border: 1px solid #ff0000; background-color: #ffff66;"><strong>Valor Original</strong></td>
+<td style="border: 1px solid #ff0000; background-color: #ffff66;"><strong>Valor Modificado</strong></td>
 </tr>
 <tr>
 <td style="border: 1px solid #ff0000;">#CONFIG_PPTPD is not set</td>
@@ -28,8 +28,8 @@
 <table style="border-color: #ff3300; border-width: 0px;" border="0">
 <tbody>
 <tr>
-<td style="border: 1px solid #ff0000;">&nbsp;Valor Original<br /></td>
-<td style="border: 1px solid #ff0000;">&nbsp;Valor Modificado<br /></td>
+<td style="border: 1px solid #ff0000; background-color: #ffff66;"><strong>&nbsp;Valor Original<br /></strong></td>
+<td style="border: 1px solid #ff0000; background-color: #ffff66;"><strong>&nbsp;Valor Modificado<br /></strong></td>
 </tr>
 <tr>
 <td style="border: 1px solid #ff0000;">#CONFIG_PPP is not set</td>
@@ -67,7 +67,7 @@
 <p><strong>- Fichero 1:</strong> Editamos "/etc/ppp/chap-secrets" para cambiar el usuario y el password de acceso VPN por otros m&aacute;s complejos (ser&aacute;n los utilizados para conetar a nuestra VPN).</p>
 <p><strong>- Fichero 2:</strong> Editamos  "/etc/ppp/options" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
 <p><strong>4.-</strong> Reiniciamos el giga para que tome los valores correctos de la nueva configuraci&oacute;n.</p>
-<p>A partir de este momento ya &uacute;nicamente queda conectarse desde cualquier punto externo de internet a nuestra red local.</p>
+<p>A partir de este momento, &uacute;nicamente queda conectarse desde cualquier punto externo de internet a nuestra red local.</p>
 <p><span style="font-size: large;">Configurar la conexi&oacute;n del ordenador remoto.</span></p>
 <p><strong>1.- Conexi&oacute;n desde Windows:</strong></p>
 <p>Vamos a "Panel de Control/Conexiones de Red" y hacemos doble click en "Asistente para conexi&oacute;n nueva". Hacemos click en siguiente y elegimos "Conectarse a la red de mi lugar de trabajo" y volvemos a hacer click en siguiente. En la ventana nueva que nos aparece, elegimos "Conexi&oacute;n de Red Privada Virtual" y click en siguiente. En el apartado de "Nombre de la organizaci&oacute;n" ponemos un nombre para nuestra conexi&oacute;n, pulsamos siguiente y elegimos "no usar la conexi&oacute;n inicial".</p>
