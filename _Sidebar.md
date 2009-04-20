@@ -13,6 +13,7 @@
   * [[Crear_logotipos_de_TV_y_Radio_]]
   * [[Conectar_en_red_con_VPN_(Internet)]]
   * [[Conectar_en_red_con_Samba]]
+  * [[Backups_automticos_con_scp]]
 * [[VDRAdmin-AM]]
   * [[VDRAdmin-AM_Conexin_segura_por_internet]]
 * [[BoxAmp]]
