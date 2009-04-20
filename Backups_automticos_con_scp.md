@@ -29,6 +29,6 @@
 <p style="text-align: justify;"><br />Tambi&eacute;n se puede ejecutar el script desde el filebrowser o desde el programador de tareas, por lo que es muy sencillo programar una tarea que se ejecute todos los d&iacute;as por la noche y tener as&iacute; actualizados todos los datos que queramos.</p>
 <p style="text-align: justify;">Lo ideal es que en el servidor remoto tengamos los datos que queramos descargar con el script comprimidos, as&iacute; la transmisi&oacute;n ser&aacute; mucho m&aacute;s r&aacute;pida.</p>
 <p style="text-align: justify;">&nbsp;</p>
-<p style="text-align: justify;">&nbsp;</p>
+<p style="text-align: justify;"><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice general</a></p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
