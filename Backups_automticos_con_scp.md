@@ -26,8 +26,8 @@
 <p style="text-align: justify;"><br />Para ejecutar el script &uacute;nicamente tendremos que conectar por telnet, situarnos en el directorio donde hayamos guardado el mismo y ejecutar:</p>
 <p style="text-align: justify; padding-left: 30px;"><span style="color: #0000ff;">ash copia_seguridad.sh &amp;</span></p>
 <p style="text-align: justify;">El s&iacute;mbolo "<span style="color: #ff0000;">&amp;</span>" del final de la orden de ejecuci&oacute;n es para que se ejecute en segundo plano, por lo que podremos cerrar nuestra ventana de telnet y apagar nuestro ordenador estando seguros de que se est&aacute; realizando la copia.</p>
-<p style="text-align: justify;"><br />Tambi&eacute;n se puede ejecutar el script desde el filebrowser o desde el programador de tareas, por lo que es muy sencillo programar una tarea que se ejecute todos los d&iacute;as por la noche y tener as&iacute; actualizados todos los datos que queramos.</p>
-<p style="text-align: justify;">Lo ideal es que en el servidor remoto tengamos los datos que queramos descargar con el script comprimidos, as&iacute; la transmisi&oacute;n ser&aacute; mucho m&aacute;s r&aacute;pida.</p>
+<p style="text-align: justify;"><br />Tambi&eacute;n se puede ejecutar el script desde el filebrowser o desde el programador de tareas, por lo que es muy sencillo programar una tarea que se ejecute todos los d&iacute;as por la noche y tener as&iacute; actualizados diariamente todos los datos que queramos.</p>
+<p style="text-align: justify;">Lo ideal es que en el servidor remoto tengamos comprimidos los datos que queramos descargar con el script, as&iacute; la transmisi&oacute;n ser&aacute; mucho m&aacute;s r&aacute;pida.</p>
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;"><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice general</a></p>
 <p>&nbsp;</p>
