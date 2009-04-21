@@ -28,6 +28,9 @@
 <p style="text-align: justify;">El s&iacute;mbolo "<span style="color: #ff0000;">&amp;</span>" del final de la orden de ejecuci&oacute;n es para que se ejecute en segundo plano, por lo que podremos cerrar nuestra ventana de telnet y apagar nuestro ordenador estando seguros de que se est&aacute; realizando la copia.</p>
 <p style="text-align: justify;"><br />Tambi&eacute;n se puede ejecutar el script desde el filebrowser o desde el programador de tareas, por lo que es muy sencillo programar una tarea que se ejecute todos los d&iacute;as por la noche y tener as&iacute; actualizados diariamente todos los datos que queramos.</p>
 <p style="text-align: justify;">Lo ideal es que en el servidor remoto tengamos comprimidos los datos que queramos descargar con el script, as&iacute; la transmisi&oacute;n ser&aacute; mucho m&aacute;s r&aacute;pida.</p>
+<p style="text-align: justify;">Por cierto, tambi&eacute;n podemos hacer una copia en sentido inverso, es decir desde nuestro giga o disco duro conectado al mismo hasta el servidor remoto, la instrucci&oacute;n de copia es similar pero modificando el orden del origen y destino de datos:</p>
+<p style="text-align: left; padding-left: 30px;"><span style="color: #0000ff;">scp -P puertod_ssh_servidor_remoto -i /root/.ssh/id_rsa_4096 /media vdr1/directorio_a_copiar/* usuario_servidor_remoto@ip_servidor_remoto:/directorio_del_servidor_remoto/</span></p>
+<p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;">&nbsp;</p>
 <p style="text-align: justify;"><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice general</a></p>
 <p>&nbsp;</p>
