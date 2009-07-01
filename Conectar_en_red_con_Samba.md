@@ -8,7 +8,7 @@
 <ol>
 <li>Copiar <a href="/spaces/VDR-M7x0/documents/d_bwYOzyWr3OaDeJe5aVNr/download/samba-VDR-NG-EM-0.5.tar.gz">samba-VDR-NG-EM-0.5.tar.gz</a> a un directorio accesible en el Gigaset.<br />Se puede usar un l&aacute;piz de memoria o conectar el disco duro a un PC, o por ftp, scp...<br /><span style="color: #ffffff;">.</span></li>
 <li>Conectar por telnet con el VDR donde se quiera instalar Samba.<br />.</li>
-<li>Desde el directorio donde est&aacute; el archivo descargado, ejecutar la instrucci&oacute;n:<br /><br />&nbsp;&nbsp;&nbsp;&nbsp; tar -xvf samba-VDR-NG-EM.tar.gz -C /etc samba<br /><span style="color: #ffffff;">.</span></li>
+<li>Desde el directorio donde est&aacute; el archivo descargado, ejecutar la instrucci&oacute;n:<br /><br />&nbsp;&nbsp;&nbsp;&nbsp; tar -xvf samba-VDR-NG-EM-0.5.tar.gz -C /etc samba<br /><span style="color: #ffffff;">.</span></li>
 <li>Despu&eacute;s ejecutar:<br /><br />&nbsp;&nbsp;&nbsp;&nbsp; /etc/samba/install<br /><span style="color: #ffffff;">.</span></li>
 <li>Confirmar en la configuraci&oacute;n del firmware que los servicios inet est&aacute;n activados:<br /><br />&nbsp;&nbsp;&nbsp;&nbsp; Configuraci&oacute;n/Configuraci&oacute;n Firmware/Servicios --&gt; Iniciar servicio inetd: s&iacute;<br /><span style="color: #ffffff;">.</span></li>
 <li>Corfirmar que la configuraci&oacute;n de red es correcta para que el Giga se vea en nuestra red local:<br /><br />&nbsp;&nbsp;&nbsp;&nbsp; Configuraci&oacute;n/Configuraci&oacute;n Firmware/Configuraci&oacute;n de red<br /><span style="color: #ffffff;"><span style="background-color: #ffffff;">.</span></span></li>
