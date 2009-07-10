@@ -1,3 +1,5 @@
+<p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.5 (30 Junio 2009)</strong></span></p>
+<p>&middot; Desarrolladores: atinar, bittor, debianjoker, Posix, Videre y zjuanma<br />&middot; Betatesters: albal, axel2, begontxu, fjgo, gigatron, jb, Krako, joseagt, Krako, Larrinbe, MaDMaN, paloke, pbr01, solrac y yeahhh.</p>
 <p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.4 (31 Enero 2009)</strong></span></p>
 <p>&middot; Desarrolladores: atinar, bittor, debianjoker, Posix, Videre y zjuanma<br />&middot; Betatesters: albal, begontxu, fjgo, gigatron, jb, joseagt, Krako, Larrinbe, MaDMaN, paloke, pbr01, solrac y yeahhh.<br />&middot; Traductores: jrabade y Krako</p>
 <p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.3 (30 Marzo 2008)</strong></span></p>
