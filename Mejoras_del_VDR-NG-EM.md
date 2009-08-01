@@ -1,6 +1,7 @@
 <p><strong>Introducci&oacute;n</strong> <br /> El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el c&oacute;digo fuente y podemos modificarlo y distribuirlo siempre que publiquemos tambi&eacute;n las modificaciones que hemos realizado. <br /> Tiene una base muy s&oacute;lida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el c&oacute;digo fuente que mejoran y a&ntilde;aden ciertas funcionalidades y en los que est&aacute; basado (gracias a sus respectivos autores) esta versi&oacute;n denominada VDR-NG Edici&oacute;n Mejorada o VDR-NG-EM.</p>
-<p><br /><strong>Mejoras implementadas en la versi&oacute;n <span style="text-decoration: underline;">VDR-NG-EM 0.4 revisi&oacute;n 461</span></strong></p>
-<p>Ver las mejoras y fallos corregidos de esta versi&oacute;n en su <a href="http://vdr-m7x0.foroactivo.com.es/anuncios-y-noticias-f11/nuevo-firmware-vdr-ng-em-04-revision-461-t398.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</p>
+<p>&nbsp;</p>
+<p><strong><br />Mejoras implementadas en la versi&oacute;n <span style="text-decoration: underline;">VDR-NG-EM 0.5 revisi&oacute;n 598<br /></span></strong>Ver las mejoras y fallos corregidos de esta versi&oacute;n en su <a href="http://vdr-m7x0.foroactivo.com.es/noticias-sobre-el-vdr-o-el-m7x0-f11/nuevo-firmware-vdr-ng-em-05-revisin-598-t645.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</p>
+<p><strong>Mejoras implementadas en la versi&oacute;n <span style="text-decoration: underline;">VDR-NG-EM 0.4 revisi&oacute;n 461<br /></span></strong>Ver las mejoras y fallos corregidos de esta versi&oacute;n en su <a href="http://vdr-m7x0.foroactivo.com.es/anuncios-y-noticias-f11/nuevo-firmware-vdr-ng-em-04-revision-461-t398.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</p>
 <p><strong>Mejoras implementadas en la versi&oacute;n <span style="text-decoration: underline;">VDR-NG-EM 0.3 BETA</span></strong><br /> <em>Las funcionalidades que hacen referencia directamente al VDR, tambi&eacute;n est&aacute;n implementadas en la versi&oacute;n <a href="/wiki/show/VDR-M7x0/Versiones_del_VDR-NG-EM">RootFS</a>.</em></p>
 <p><strong> <span style="color: red">Comunes entre los firmwares Lite y Pro </span> </strong></p>
 <p><span style="text-decoration: underline;">Generales</span></p>
@@ -9,7 +10,7 @@
 <li><span style="color: red"></span>Interfaz web completamente traducida.</li>
 <li><span style="color: red"></span>Modo de TV: F-BAS y S-V&iacute;deo </li>
 <li>Cambio de formato 4:3 y 16:9 autom&aacute;tico, detectando el formato en el que emite cada canal. </li>
-<li>Selecci&oacute;n de men&uacute;s r&aacute;pida: Se puede acceder a cualquier opci&oacute;n del men&uacute; usando n&uacute;meros.         
+<li>Selecci&oacute;n de men&uacute;s r&aacute;pida: Se puede acceder a cualquier opci&oacute;n del men&uacute; usando n&uacute;meros.           
 <ul>
 <li>Si el primer d&iacute;gito est&aacute; repetido, se espera hasta dos segundos para pulsar el siguiente n&uacute;mero.</li>
 <li>No importa que la opci&oacute;n no se vea en pantalla, si sabemos el n&uacute;mero al que corresponde podemos acceder a ella pulsando su n&uacute;mero. </li>
@@ -17,7 +18,7 @@
 </li>
 <li>Cambiar posici&oacute;n de los comandos en el men&uacute; principal, por ejemplo "Detener grabaci&oacute;n" (<span style="color: midnightblue">Configuraci&oacute;n -&gt; Men&uacute;s en pantalla -&gt; Posici&oacute;n comandos men&uacute; principal</span>). </li>
 <li>Se puede filtrar por canales de TV y radio o todos (<span style="color: midnightblue">Configuraci&oacute;n -&gt; Varios -&gt; Filtrar canales</span>). </li>
-<li>Desde el men&uacute; canales podemos filtrar el tipo de canales a mostrar con          
+<li>Desde el men&uacute; canales podemos filtrar el tipo de canales a mostrar con            
 <ul>
 <li> Bot&oacute;n 1: Mostrar todos los canales de TV y radio </li>
 <li> Bot&oacute;n 2: Mostrar s&oacute;lo los canales de TV </li>
@@ -49,7 +50,7 @@
 <p><br /> <span style="text-decoration: underline;">Grabaciones</span></p>
 <ul>
 <li><span style="color: red"></span>Ordenar grabaciones: Pulsando el n&uacute;mero '0' en el men&uacute; de grabaciones cambia el tipo de orden mostrado. </li>
-<li>Podemos configurar el orden de las grabaciones en         
+<li>Podemos configurar el orden de las grabaciones en           
 <ul>
 <li><span style="color: midnightblue">Configuraci&oacute;n -&gt; Opciones de grabaci&oacute;n:&nbsp;</span><span style="color: midnightblue"></span></li>
 <li><span style="color: midnightblue">Ordenar grabaciones por</span></li>
