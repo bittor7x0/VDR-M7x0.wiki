@@ -1,6 +1,4 @@
-<p><strong><span style="text-decoration: underline;">Instalaci&oacute;n del firmware en un M750 T EPG</span></strong> <a name="instalar_m750t_epg" title="instalar_m750t_epg"></a><br />Para poder seguir instalando posteriormente versiones para este equipo es necesario editar el archivo <br />temp/rootfs_dir_m740_versi&oacute;n/etc/rc.conf<br />y eliminar el texto <em>check-flash</em>.<br />En Linux el archivo est&aacute; en:<br />./VDR-NG-FW/buildin/base-&lt;lite o pro&gt;/common/etc/rc.conf</p>
-<p>Un ejemplo de c&oacute;mo est&aacute; por defecto:<br />pic_tool_flags="-s time pictosys reset-boot <em>check-flash</em> led middle off"<br />y c&oacute;mo tiene que quedar:<br />pic_tool_flags="-s time pictosys reset-boot led middle off"</p>
-<p><br /><strong><span style="text-decoration: underline;">Instalaci&oacute;n de plugins externos</span></strong><a name="instalar_plugins_externos" title="instalar_plugins_externos"></a></p>
+<p><strong><span style="text-decoration: underline;">Instalaci&oacute;n de plugins externos</span></strong><a name="instalar_plugins_externos" title="instalar_plugins_externos"></a></p>
 <p>Todos los plugins que no se encuentran por defecto en los firmwares,&nbsp; est&aacute;n contenidos en el fichero VDR-RootFS_y_Plugins_para_el_FW_VDR-NG-EM.zip</p>
 <ul>
 <li>Bajar el fichero de plugins de <a href="/spaces/VDR-M7x0/documents/tag/VDR-NG-EM" target="_blank" title="Files - VDR-NG-EM">Files - VDR-NG-EM</a></li>
@@ -18,7 +16,7 @@
 <p><span style="text-decoration: underline;"><strong>Como saber que versi&oacute;n de firmware est&aacute; instalada</strong></span><br />1. Entrar por telnet al Gigaset.<br />2. Ejecutar el commando <em>cat /var/log/messages | grep "VDR version" </em><br /><br /><span style="text-decoration: underline;"><strong>Enviar mensajes al televisor</strong></span><br />1. <em>telnet </em>&lt;IP Gigaset&gt; <em>2001</em><br />2. <em>MESG</em> "Texto a mostrar"&nbsp;</p>
 <p><span style="text-decoration: underline;"><strong>Instalar el firmware sin desenchufar el equipo</strong></span><a name="Instalar ofi"></a><br />Se puede instalar el firmware en formato ofi, &eacute;ste es un binario que lleva su propio flasher.<br />El archivo open7x0.org-m740.ofi (o el nombre que quieras darle .ofi) deber&aacute; estar en el disco.</p>
 <p><span style="text-decoration: underline;"><em>Si ya hay instalado un firmware VDR :</em></span></p>
-<p>Desde Telnet:<span style="text-decoration: underline;"><em></em></span></p>
+<p>Desde Telnet:<span style="text-decoration: underline;"><em>&nbsp;</em></span></p>
 <p style="padding-left: 30px;">~ # mkdir /rw-flash/SI<br />~ # cp /var/media/USB-HDD-1/open7x0.org-m740.ofi /var/tmp/open7x0.org-m740.ofi<br />~ # chmod 555 /var/tmp/open7x0.org-m740.ofi<br />~ # killall vdr<br />~ # umount /etc<br />~ # /var/tmp/open7x0.org-m740.ofi</p>
 <p>Desde el plugin FileBrowser:</p>
 <p style="padding-left: 30px;">Buscar el firmware, pulsar <em>Other</em> y elegir <em>Instalar firmware</em></p>
@@ -79,4 +77,3 @@
 </ul>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a>&nbsp;</p>
-<p>&nbsp;</p>
