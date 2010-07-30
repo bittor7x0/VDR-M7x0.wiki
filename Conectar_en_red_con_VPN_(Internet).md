@@ -3,8 +3,7 @@
 <p style="padding-left: 30px;"><strong>1.- </strong>Para poder instalar VPN, hay que preparar el firmware del VDR&nbsp; durante el proceso de generaci&oacute;n del mismo. Justo antes de compilar el firm con la instrucci&oacute;n "make", tendremos que editar dos ficheros de configuraci&oacute;n:</p>
 <p style="padding-left: 60px;"><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/.config</span>"</p>
 <p style="padding-left: 60px;">En este archivo modificamos las siguientes l&iacute;neas (<span style="background-color: #ffff99;">dejando espacios a los lados del "="</span>):</p>
-<p>
-<table style="border: 0pt solid #f82d06; background-color: #ffffff; height: 69px;" border="0" width="655">
+<table style="background-color: #ffffff; width: 655px; height: 69px; border: #f82d06 0pt solid;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #ff0000; background-color: #ffff66;"><strong>Valor Original</strong></td>
@@ -20,11 +19,9 @@
 </tr>
 </tbody>
 </table>
-</p>
 <p>&nbsp;</p>
-<p style="padding-left: 60px;"><strong>- Fichero 2.</strong>- Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config</span>"   (&oacute; <span style="color: #0000ff;">m750s.config</span>)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
+<p style="padding-left: 60px;"><strong>- Fichero 2.</strong>- Editamos: "<span style="color: #0000ff;">/VDR-NG-EM/VDR-NG-FW/configs/siemens-linux-kernel/m740.config</span>" (&oacute; <span style="color: #0000ff;">m750s.config</span>)--&gt; Particularmente editando &uacute;nicamente el m740.config a m&iacute; me ha funcionado.</p>
 <p style="padding-left: 60px;">En este archivo modificamos las l&iacute;neas (<span style="background-color: #ffff99;">ATENCI&Oacute;N!!! NO DEJANDO espacios a los lados del "="</span>):</p>
-<p>
 <table style="border-color: #ff3300; border-width: 0px;" border="0">
 <tbody>
 <tr>
@@ -38,10 +35,6 @@
 <tr>
 <td style="border: 1px solid #ff0000;">#CONFIG_PPP_ASYNC is not set</td>
 <td style="border: 1px solid #ff0000;">&nbsp;CONFIG_PPP_ASYNC=m</td>
-</tr>
-<tr>
-<td style="border: 1px solid #ff0000;">#CONFIG_PPP_DEFLATE is not set</td>
-<td style="border: 1px solid #ff0000;">&nbsp;CONFIG_PPP_DEFLATE=m</td>
 </tr>
 <tr>
 <td style="border: 1px solid #ff0000;">#CONFIG_PPP_MPPE is not set <br /></td>
@@ -61,11 +54,10 @@
 </tr>
 </tbody>
 </table>
-</p>
 <p style="padding-left: 30px;"><strong>2.-</strong> Mientras dejamos compilando el firmware, en el router hay que redirigir el puerto TCP 1723 a la IP del Gigaset donde instalaremos la VPN.</p>
 <p style="padding-left: 30px;"><strong>3.-</strong> Tras haber acabado la compilaci&oacute;n, instalamos el firmware que se ha generado, y despu&eacute;s de la instalaci&oacute;n en nuestro giga, hay que modificar un par de ficheros del mismo:</p>
 <p style="padding-left: 60px;"><strong>- Fichero 1:</strong> Editamos "<span style="color: #0000ff;">/etc/ppp/chap-secrets</span>" para cambiar el usuario y el password de acceso VPN por otros m&aacute;s complejos (ser&aacute;n los utilizados para conetar a nuestra VPN).</p>
-<p style="padding-left: 60px;"><strong>- Fichero 2:</strong> Editamos  "<span style="color: #0000ff;">/etc/ppp/options</span>" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
+<p style="padding-left: 60px;"><strong>- Fichero 2:</strong> Editamos "<span style="color: #0000ff;">/etc/ppp/options</span>" para sustituir la IP que aparece en la &uacute;ltima l&iacute;nea por la que queremos asignar a la m&aacute;quina cliente (cuidado con los dos puntos anteriores a la IP, &iexcl;no hay que borrarlos!)</p>
 <p style="padding-left: 30px;"><strong>4.-</strong> Reiniciamos el giga para que tome los valores correctos de la nueva configuraci&oacute;n.</p>
 <p style="padding-left: 30px;">A partir de este momento, &uacute;nicamente queda conectarse desde cualquier punto externo de internet a nuestra red local.</p>
 <p><span style="font-size: large;">Configurar la conexi&oacute;n del ordenador remoto.</span></p>
