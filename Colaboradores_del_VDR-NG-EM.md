@@ -1,3 +1,5 @@
+<p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.6 (26 Septiembre 2010)</strong></span></p>
+<p>&middot; Desarrolladores: atinar, bittor, debianjoker, Posix, Videre y zjuanma<br />&middot; Betatesters: albal, axel2, AzagraMac, begontxu, fjgo, garbas, gigatron, gotarron, HaRiC, homerlinux, jb, joseagt, Krako, Larrinbe, MaDMaN, paloke, pbr01, pjllaneras, solrac y yeahhh.</p>
 <p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.5 (30 Junio 2009)</strong></span></p>
 <p>&middot; Desarrolladores: atinar, bittor, debianjoker, Posix, Videre y zjuanma<br />&middot; Betatesters: albal, axel2, begontxu, fjgo, gigatron, jb, Krako, joseagt, Krako, Larrinbe, MaDMaN, paloke, pbr01, solrac y yeahhh.</p>
 <p><span style="color: #ff0000;"><strong>VDR-NG-EM 0.4 (31 Enero 2009)</strong></span></p>
@@ -10,5 +12,5 @@
 <p>&middot; Desarrolladores: bittor<br />&middot; Traductores : bittor<br />. Otros usuarios que han colaborado en esta versi&oacute;n  : krako y tackle</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
-<p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a>&nbsp;</p>
+<p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
 <p>&nbsp;</p>
