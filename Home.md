@@ -1,5 +1,5 @@
-<p style="text-align: left"><img src="/spaces/VDR-M7x0/documents/bKl2hktzyr3A0Cab7jnrAJ/download/Bandera%20inglesa" style="border: 0pt none;" border="0" alt="English" /> VDR-M7x0 is a project for porting <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
-<p style="text-align: left">As assembla lacks a forum tool, we have arranged an <a href="http://vdr-m7x0.foroactivo.com.es/" target="_blank" title="VDR-M7x0 Forum">external forum on VDR</a> (in Spanish).</p>
+<p style="text-align: left;"><img src="/spaces/VDR-M7x0/documents/bKl2hktzyr3A0Cab7jnrAJ/download/Bandera%20inglesa" style="border: 0pt none;" border="0" alt="English" /> VDR-M7x0 is a project for porting <a href="http://en.wikipedia.org/wiki/Video_Disk_Recorder">VDR</a> to Siemens Gigaset M740/M750 box. This space is a fork of <a href="http://www.open7x0.org">open7x0.org</a> with any nice patches and plugins.</p>
+<p style="text-align: left;">As assembla lacks a forum tool, we have arranged an <a href="http://vdr-m7x0.foroactivo.com.es/" target="_blank" title="VDR-M7x0 Forum">external forum on VDR</a> (in Spanish but with an <a href="http://vdr-m7x0.foroactivo.com.es/f19-international-forum" target="_blank">International Forum</a> in English).</p>
 <p>This space has a <a href="http://trac.assembla.com/VDR-M7x0">Trac Tool</a></p>
 <ul>
 <li><a href="/spaces/files/VDR-M7x0">Downloads</a></li>
