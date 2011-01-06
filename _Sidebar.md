@@ -14,6 +14,7 @@
   * [[Conectar_en_red_con_VPN_(Internet)]]
   * [[Conectar_en_red_con_Samba]]
   * [[Backups_automticos_con_scp]]
+* [[Ayuda_incluida_en_el_VDR_m7x0]]
 * [[VDRAdmin-AM]]
   * [[VDRAdmin-AM_Conexin_segura_por_internet]]
 * [[BoxAmp]]
