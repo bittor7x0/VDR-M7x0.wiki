@@ -18,5 +18,5 @@
 <li><a href="/wiki/show/VDR-M7x0/FAQ" target="_blank">FAQ</a> </li>
 <li><a href="/wiki/show/VDR-M7x0/Modificaci&oacute;n_del_C&oacute;digo">Modificaci&oacute;n del C&oacute;digo</a></li>
 <li><a href="/wiki/show/VDR-M7x0/Colaboradores_del_VDR-NG-EM">Colaboradores</a></li>
+<li><a href="/wiki/show/VDR-M7x0/Ayuda_incluida_en_el_VDR_m7x0">Ayuda incluida en el firmware</a></li>
 </ul>
-<p>&nbsp;</p>
