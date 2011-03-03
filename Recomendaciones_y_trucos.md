@@ -75,10 +75,24 @@
 <li><strong>Setup</strong>: Men&uacute; de configuraci&oacute;n del VDR</li>
 <li><strong>Commands</strong>: &Oacute;rdenes, comandos preestablecidos</li>
 </ul>
+<p>&nbsp;</p>
 <p><span style="text-decoration: underline;"><strong>Configuraci&oacute;n de EPGsearch para envio de correos en caso de conflicto</strong></span></p>
 <p>Para configurar el env&iacute;o de correos electr&oacute;nicos en el caso de que haya conflictos de programaci&oacute;n (tambi&eacute;n se puede habilitar para hacerlo en las programaciones creadas) tendremos que seguir los siguientes pasos:</p>
-<p>1.- En la configuraci&oacute;n del plugin (desde la propia televisi&oacute;n) tenemos que habilitar las notificiaciones por conflicto y si nos interesa por b&uacute;squeda, indicando la direcci&oacute;n de correo a la cual queremos enviar estos correos y el m&eacute;todo de envio es <strong>sendmail</strong></p>
-<p>2.- Configurar el fichero /etc/ssmtp/revaliases (por telnet) de la siguiente manera:</p>
+<p><strong>1.-</strong> En la configuraci&oacute;n del plugin (desde la propia televisi&oacute;n) tenemos que habilitar las notificiaciones por conflicto y si nos interesa por b&uacute;squeda, indicando la direcci&oacute;n de correo a la cual queremos enviar estos correos y el m&eacute;todo de envio es <strong>sendmail</strong></p>
+<p><strong>2.-</strong> Configurar el fichero /etc/ssmtp/revaliases (por telnet) de la siguiente manera:</p>
+<p><em>root:correo@dominio.com:smtp.dominio.com</em></p>
+<p>Donde correo@dominio.com es el correo desde el que vamos a enviar y smtp.dominio.com es nuestro servidor smtp (el que nos asigne el proveedor)</p>
+<p><strong>3.-</strong> Configurar el fichero /etc/ssmpt/ssmtp.conf (por telnet) de la siguiente manera:</p>
+<p>root=postmaster</p>
+<p>mailhub=smtp.dominio.com:25 (si no funciona con 25, usar el 587)</p>
+<p>AuthUser=usuario del buz&oacute;n<br />AuthPass=password del buz&oacute;n</p>
+<p>hostname=m740av.dominio.com (yo lo he puesto as&iacute; para evitar problemas en los nombres de envio)</p>
+<p><strong>Si tenemos problemas de envio porque nuestro proveedor pide, a parte del usuario y contrase&ntilde;a, nuestra direccci&oacute;n de correo para autenticar, modificar en el mismo fichero ssmtp.conf</strong></p>
+<p>La linea FromLineOverride=YES dejarla a #FromLineOverride=YES (poner una # delante), y luego crear una linea como esta:</p>
+<p>root=correo@dominio.com</p>
+<p>Con estas 2 modificaciones obligamos a decirle que enviamos desde esa misma cuenta.</p>
+<p><strong><br /></strong></p>
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a>&nbsp;</p>
