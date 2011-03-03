@@ -75,5 +75,10 @@
 <li><strong>Setup</strong>: Men&uacute; de configuraci&oacute;n del VDR</li>
 <li><strong>Commands</strong>: &Oacute;rdenes, comandos preestablecidos</li>
 </ul>
+<p><span style="text-decoration: underline;"><strong>Configuraci&oacute;n de EPGsearch para envio de correos en caso de conflicto</strong></span></p>
+<p>Para configurar el env&iacute;o de correos electr&oacute;nicos en el caso de que haya conflictos de programaci&oacute;n (tambi&eacute;n se puede habilitar para hacerlo en las programaciones creadas) tendremos que seguir los siguientes pasos:</p>
+<p>1.- En la configuraci&oacute;n del plugin (desde la propia televisi&oacute;n) tenemos que habilitar las notificiaciones por conflicto y si nos interesa por b&uacute;squeda, indicando la direcci&oacute;n de correo a la cual queremos enviar estos correos y el m&eacute;todo de envio es <strong>sendmail</strong></p>
+<p>2.- Configurar el fichero /etc/ssmtp/revaliases (por telnet) de la siguiente manera:</p>
+<p>&nbsp;</p>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a>&nbsp;</p>
