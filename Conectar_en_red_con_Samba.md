@@ -1,4 +1,5 @@
 
+      
       <p>Dado que es un tema que considero de importancia, para que no se pierda el contenido del trabajo de Posix con Samba entre los contenidos del foro, voy a dejar reflejado la forma de conectar los gigas con VDR en una red, tal y como se indicó en el post correspondiente.</p>
 <p>Samba es una utilidad de linux, que permite la conexión por red de los ordenadores donde está instalado, de forma que puedan ser accesibles tanto desde ordenadores con linux, como desde ordenadores con windows.</p>
 <p><span style="font-size: small;"><strong>¿Para qué?</strong></span></p>
@@ -7,7 +8,7 @@
 <p style="padding-left: 30px;">- Acceso desde un VDR a otro para poder reproducir grabaciones. Al tratarlas como grabaciones locales también se podrán borrar, renombrar (con la tecla del núm. 8) y todas las operaciones admitidas desde el menú de grabaciones.</p>
 <p><span style="font-size: small;"><strong>Instalación de Samba.</strong></span></p>
 <ol>
-<li>Copiar <a href="/spaces/VDR-M7x0/documents/aP0FveYvCr3790eJe5cbCb/download/aP0FveYvCr3790eJe5cbCb">samba-VDR-NG-EM-0.7.tar.gz</a> a un directorio accesible en el Gigaset.<br>Se puede usar un lápiz de memoria o conectar el disco duro a un PC, o por ftp, scp...<br><span style="color: #ffffff;">.</span></li>
+<li>Copiar <a href="http://www.assembla.com/spaces/VDR-M7x0/documents/dNZFQ0OD4r4zVkacwqjQWU/download/dNZFQ0OD4r4zVkacwqjQWU">samba-VDR-NG-EM-0.7.tar.gz</a> a un directorio accesible en el Gigaset.<br>Se puede usar un lápiz de memoria o conectar el disco duro a un PC, o por ftp, scp...<br><span style="color: #ffffff;">.</span></li>
 <li>Conectar por telnet con el VDR donde se quiera instalar Samba.<br>.</li>
 <li>Desde el directorio donde está el archivo descargado, ejecutar la instrucción:<br><br>&nbsp;&nbsp;&nbsp;&nbsp; tar -xvf samba-VDR-NG-EM-0.7.tar.gz -C /etc samba<br><span style="color: #ffffff;">.</span></li>
 <li>Después ejecutar:<br><br>&nbsp;&nbsp;&nbsp;&nbsp; /etc/samba/install<br><span style="color: #ffffff;">.</span></li>
@@ -68,4 +69,5 @@
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General" title="Wiki - Indice General">Wiki - Indice General</a></p>
 <p>&nbsp;</p>
+    
     
