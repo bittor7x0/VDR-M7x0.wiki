@@ -1,7 +1,11 @@
 
+      
       <h2><b>Introducción</b></h2><p>  El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el código fuente y podemos modificarlo y distribuirlo siempre que publiquemos también las modificaciones que hemos realizado. <br> Tiene una base muy sólida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el código fuente que mejoran y añaden ciertas funcionalidades y en los que está basado (gracias a sus respectivos autores) esta versión denominada VDR-NG Edición Mejorada o VDR-NG-EM.</p>
 
-<h2>Versiones anunciadas en el foro</h2><p>A partir de la versión 0.4 las nuevas versiones se anuncian en el foro. Puedes consultar sus mejoras y fallos corregidos en sus respectivos anuncios:</p><ul><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.6 revisión 833:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1027-nuevo-firmware-vdr-ng-em-06-revision-833" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.5 revisión 598:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/noticias-sobre-el-vdr-o-el-m7x0-f11/nuevo-firmware-vdr-ng-em-05-revisin-598-t645.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.4 revisión 461:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/anuncios-y-noticias-f11/nuevo-firmware-vdr-ng-em-04-revision-461-t398.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li></ul>
+<h2>Versiones anunciadas en el foro</h2><p>A partir de la versión 0.4 las nuevas versiones se anuncian en el foro. Puedes consultar sus mejoras y fallos corregidos en sus respectivos anuncios:</p><ul>
+	<li><b><span style="text-decoration: underline;">VDR-NG-EM 0.7 revisión 1227:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1321-nuevo-firmware-vdr-ng-em-07" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li>
+	
+	<li><b><span style="text-decoration: underline;">VDR-NG-EM 0.6 revisión 833:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1027-nuevo-firmware-vdr-ng-em-06-revision-833" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.5 revisión 598:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/noticias-sobre-el-vdr-o-el-m7x0-f11/nuevo-firmware-vdr-ng-em-05-revisin-598-t645.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.4 revisión 461:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/anuncios-y-noticias-f11/nuevo-firmware-vdr-ng-em-04-revision-461-t398.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li></ul>
 
 <h2><b>Mejoras implementadas en la versión <span style="text-decoration: underline;">VDR-NG-EM 0.3 BETA</span></b></h2><p> <i>Las funcionalidades que hacen referencia directamente al VDR, también están implementadas en la versión <a href="/wiki/show/VDR-M7x0/Versiones_del_VDR-NG-EM">RootFS</a>.</i></p>
 <h3><b> <span style="color: red">Comunes entre los firmwares Lite y Pro </span></b></h3><p><b> </b></p>
@@ -152,5 +156,6 @@
 </ul>
 <p>&nbsp;</p>
 <p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
+    
     
     
