@@ -5,7 +5,7 @@
 <p>El último parámetro sólo se puede usar en versiones VDR-NG (rama gambler-unstable) o VDR-NG-EM 0.3 y sirve para que no se active la salida de TV cuando el M7x0 se enciende debido a una programación.<br><br>6) Finalmente hay que ir al menú-inicio de Lemmi cuando arranca y ejecutar el archivo o7o y si no hay ningún problema ya se podrá ejecutar el VDR desde el firmware Lemmi.<br>
 Alternativamente al menú de inicio, se puede ejecutar el archivo o7o por telnet ejecutando (desde el mismo directorio donde esté el archivo o7o):
 </p><blockquote>
-<pre><span style="font-family: courier new,courier; font-size: x-small;">~ # o7o-exec rootfs-ES-2006-12-30-1540.o7o</span></pre>
+`<span style="font-family: courier new,courier; font-size: x-small;">~ # o7o-exec rootfs-ES-2006-12-30-1540.o7o</span>`
 </blockquote>
 <p></p>
 <p>7)Configuración de plugins y temas.</p>

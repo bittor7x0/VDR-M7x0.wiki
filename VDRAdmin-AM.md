@@ -66,11 +66,11 @@
 <p style="padding-left: 30px;"><strong>4.2 Desinstalar servicio de Windows VDRAdmin-AM</strong><br /><em>cygrunsrv --remove VDRAdmin-AM </em></p>
 <p><strong>5. Instalaci&oacute;n en Linux</strong></p>
 <p>Tanto en Debian como en Ubuntu, VDRAdmin-AM es parte de la distribuci&oacute;n oficial. Para instalarlo simplemente tendremos que seleccionar el paquete vdradmin-am en nuestra herramienta de instalaci&oacute;n de paquetes preferida. En consola ser&iacute;a as&iacute;:</p>
-<pre>apt-get install vdradmin-am<br /></pre>
+`apt-get install vdradmin-am<br />`
 <p><strong>6. Personalizaci&oacute;n de la interfaz</strong></p>
 <p>Idioma Espa&ntilde;ol &gt;&gt; "Configuration" &gt;&gt; "General Settings" <em>es_ES.utf-8</em></p>
 <p>Desde la propia interfaz web podemos configurar varios ajustes. Uno de ellos son los buscadores web de programas de los que podemos definir dos. Por defecto, el primero viene configurado a <a href="http://www.imdb.com" title="IMDB">IMDB</a> para poder consultar informaci&oacute;n las pel&iacute;culas. Para el resto de programas podemos configurar un buscador adicional con uno de los servicios de programaci&oacute;n de televisi&oacute;n. Tenemos que sustituir el t&eacute;rmino de b&uacute;squeda por %TITLE%, por ejemplo:</p>
-<pre>http://www.laguiatv.com/buscador/programas/?termino=%TITLE%<br />http://www.sincroguia.tv/?do=Buscador&amp;accion=verbusquedaword&amp;palabraabuscar=%TITLE%</pre>
+`http://www.laguiatv.com/buscador/programas/?termino=%TITLE%<br />http://www.sincroguia.tv/?do=Buscador&amp;accion=verbusquedaword&amp;palabraabuscar=%TITLE%`
 <p>Cuando tengamos configurado este segundo buscador nos aparecer&aacute; un nuevo bot&oacute;n en los programas de la EPG para utilizarlo.</p>
 <p>Por otro lado, si no ves correctamente los caracteres acentuados en la EPG, prueba a poner la opci&oacute;n de idioma a es_ES@euro. Para mejorar la traducci&oacute;n de la versi&oacute;n 3.6.x te recomendamos descargar esta <a href="/spaces/VDR-M7x0/documents/bPSYe26Xyr3Agiab7jnrAJ" target="_blank">nueva traducci&oacute;n</a> y seguir las instrucciones de la p&aacute;gina del archivo.</p>
 <p>&nbsp;</p>

@@ -22,7 +22,7 @@
 </table>
 <p>&nbsp;</p>
 <p style="padding-left: 60px;"><strong>- Fichero 2.</strong>- Editamos: "<span style="color: #0000ff;">configs/siemens-linux-kernel/m740.config</span>" (ó <span style="color: #0000ff;">m750s.config</span>&nbsp;si nuestro equipo es un M750S).</p>
-<p style="padding-left: 60px;">En este archivo modificamos las líneas (<span style="background-color: #ffff99;">ATENCIÓN!!! NO DEJANDO espacios a los lados del "="</span>):</p>
+<p style="padding-left: 60px;">En este archivo modificamos las líneas (<span style="background-color: #ffff99;">ATENCIÓN!! NO DEJANDO espacios a los lados del "="</span>):</p>
 <table style="border-color: #ff3300; border-width: 0px;" border="0">
 <tbody>
 <tr>

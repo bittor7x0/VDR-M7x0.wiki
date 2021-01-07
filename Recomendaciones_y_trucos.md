@@ -58,7 +58,7 @@
 <p><span style="text-decoration: underline;"><strong>Personalizar el men&uacute;</strong></span><a name="personalizar_menu" title="personalizar_menu"></a></p>
 <p>El men&uacute; del VDR se puede personalizar mediante el archivo: /etc/vdr/plugins/MainMenu.conf<br />Ese archivo se crea autom&aacute;ticamente si no existe en el arranque del firmware.<br />Si se activa alg&uacute;n plugin posteriormente, hay que recrear el men&uacute; para que aparezcan dentro de su submen&uacute; correspondiente. Esto se puede hacer desde el men&uacute; de &oacute;rdenes (dentro del men&uacute; Configuraci&oacute;n).</p>
 <p>El men&uacute; predeterminado que crea el VDR es el siguiente:</p>
-<pre>0::Schedule<br />0::Timers<br />0::Recordings<br />0:1:Plugins<br />0:2:Configuraci&oacute;n<br />2::Channels<br />2::Setup<br />2::setup<br />2::Commands<br /><br /><em>Despu&eacute;s se a&ntilde;aden los plugins como 1::&lt;plugin&gt;, quedando en el submen&uacute; Plugins.</em></pre>
+`0::Schedule<br />0::Timers<br />0::Recordings<br />0:1:Plugins<br />0:2:Configuraci&oacute;n<br />2::Channels<br />2::Setup<br />2::setup<br />2::Commands<br /><br /><em>Despu&eacute;s se a&ntilde;aden los plugins como 1::&lt;plugin&gt;, quedando en el submen&uacute; Plugins.</em>`
 <p>Cada l&iacute;nea es una entrada del men&uacute; y tiene tres par&aacute;metros, separados por el car&aacute;cter "dos puntos":</p>
 <ul>
 <li>El primer n&uacute;mero es el identificador del men&uacute; en el que aparecer&aacute; la entrada. 0 se corresponde con el men&uacute; principal, el que se muestra nada m&aacute;s pulsar el bot&oacute;n Men&uacute; del mando.</li>
