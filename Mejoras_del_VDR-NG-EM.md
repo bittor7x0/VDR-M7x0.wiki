@@ -1,6 +1,5 @@
-
-      
-      <h2><b>Introducción</b></h2><p>  El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el código fuente y podemos modificarlo y distribuirlo siempre que publiquemos también las modificaciones que hemos realizado. <br> Tiene una base muy sólida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el código fuente que mejoran y añaden ciertas funcionalidades y en los que está basado (gracias a sus respectivos autores) esta versión denominada VDR-NG Edición Mejorada o VDR-NG-EM.</p>
+<h1>Mejoras del VDR-NG-EM</h1>
+<h2><b>Introducción</b></h2><p>  El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el código fuente y podemos modificarlo y distribuirlo siempre que publiquemos también las modificaciones que hemos realizado. <br> Tiene una base muy sólida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el código fuente que mejoran y añaden ciertas funcionalidades y en los que está basado (gracias a sus respectivos autores) esta versión denominada VDR-NG Edición Mejorada o VDR-NG-EM.</p>
 
 <h2>Versiones anunciadas en el foro</h2><p>A partir de la versión 0.4 las nuevas versiones se anuncian en el foro. Puedes consultar sus mejoras y fallos corregidos en sus respectivos anuncios:</p><ul>
 	<li><b><span style="text-decoration: underline;">VDR-NG-EM 0.7 revisión 1227:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1321-nuevo-firmware-vdr-ng-em-07" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li>
@@ -154,8 +153,3 @@
 <li>Por defecto se ha desactivado el registro del VDR y del sistema (syslog).</li>
 <li>No incluye entre otras cosas el menú de inicio (bootmenu), interfaz web, servidor FTP, telnet y se usa un busybox más pequeño.</li>
 </ul>
-<p>&nbsp;</p>
-<p><a href="/wiki/show/VDR-M7x0/Indice_General">Wiki - Indice General</a></p>
-    
-    
-    
