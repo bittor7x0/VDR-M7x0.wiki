@@ -1,4 +1,4 @@
-<h1>VDRAdmin-AM</h1>
+## VDRAdmin-AM
 <p>El VDRAdmin-AM es una colecci&oacute;n de scripts realizado en lenguaje Perl que nos permite gestionar y administrar remotamente el VDR mediante una interfaz web.</p>
 <p><img src="https://raw.githubusercontent.com/wiki/bittor7x0/VDR-M7x0/images/VDRAdmin-AM_01.jpg" border="0" alt="VDRAdmin-AM" /></p>
 <p>La comunicaci&oacute;n entre el PC y el VDR se realiza mediante el protocolo <a href="http://www.linuxtv.org/vdrwiki/index.php/SVDRP" target="_blank">SVDRP</a>.</p>

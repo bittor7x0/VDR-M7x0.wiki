@@ -1,7 +1,7 @@
 # VDR-NG-EM
 
-* [[Home]]
-* [[Funcionalidades-del-VDR]]
+* [[Inicio - Home|Home]]
+* [[Funcionalidades del VDR|Funcionalidades-del-VDR]]
 * [[Mejoras del VDR-NG-EM|Mejoras_del_VDR-NG-EM]]
   * [[VDR-NG-EM 0.3|VDR-NG-EM_0.3]]
   * [[VDR-NG-EM 0.4|VDR-NG-EM_0.4]]
@@ -15,8 +15,8 @@
   * [[Recomendaciones y trucos|Recomendaciones-y-trucos]]
   * [[Manual de usuario|Manual-de-usuario]]
   * [[Crear logotipos de TV y Radio|Crear-logotipos-de-TV-y-Radio]]
-  * [[Backups automáticos con scp|Backups-con-scp]]
 * Red
+  * [[Backups automáticos con scp|Backups-con-scp]]
   * [[VDRAdmin-AM|VDRAdmin-AM]]
   * [[VDRAdmin-AM por SSH|VDRAdmin-AM-SSH]]
   * [[Samba]]

@@ -1,17 +1,13 @@
-<h1>Mejoras del VDR-NG-EM</h1>
+## Mejoras del VDR-NG-EM
+
 <h2><b>Introducción</b></h2><p>  El <a href="http://es.wikipedia.org/wiki/Video_Disk_Recorder" target="_blank">VDR</a> es Software Libre y se distribuye bajo la licencia GPL, por lo que tenemos disponible el código fuente y podemos modificarlo y distribuirlo siempre que publiquemos también las modificaciones que hemos realizado. <br> Tiene una base muy sólida y asentada en Internet debido a que se usa en PC's con Linux y existen multitud de parches sobre el código fuente que mejoran y añaden ciertas funcionalidades y en los que está basado (gracias a sus respectivos autores) esta versión denominada VDR-NG Edición Mejorada o VDR-NG-EM.</p>
 
-<h2>Versiones anunciadas en el foro</h2><p>A partir de la versión 0.4 las nuevas versiones se anuncian en el foro. Puedes consultar sus mejoras y fallos corregidos en sus respectivos anuncios:</p><ul>
-	<li><b><span style="text-decoration: underline;">VDR-NG-EM 0.7 revisión 1227:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1321-nuevo-firmware-vdr-ng-em-07" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li>
-	
-	<li><b><span style="text-decoration: underline;">VDR-NG-EM 0.6 revisión 833:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/t1027-nuevo-firmware-vdr-ng-em-06-revision-833" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.5 revisión 598:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/noticias-sobre-el-vdr-o-el-m7x0-f11/nuevo-firmware-vdr-ng-em-05-revisin-598-t645.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li><li><b><span style="text-decoration: underline;">VDR-NG-EM 0.4 revisión 461:</span></b>&nbsp;&nbsp;<a href="http://vdr-m7x0.foroactivo.com.es/anuncios-y-noticias-f11/nuevo-firmware-vdr-ng-em-04-revision-461-t398.htm" target="_blank" title="anuncio en el foro">anuncio en el foro</a>.</li></ul>
+## Mejoras implementadas en el VDR-NG-EM
+#### Estas mejoras corresponden a las versiones VDR-NG-EM 0.1 (20 Mayo 2007) y VDR-NG-EM 0.2 (7 Julio 2007), los cambios de las siguientes versiones pueden ser consultados a través del menú derecho.
 
-<h2><b>Mejoras implementadas en la versión <span style="text-decoration: underline;">VDR-NG-EM 0.3 BETA</span></b></h2><p> <i>Las funcionalidades que hacen referencia directamente al VDR, también están implementadas en la versión <a href="/wiki/show/VDR-M7x0/Versiones_del_VDR-NG-EM">RootFS</a>.</i></p>
-<h3><b> <span style="color: red">Comunes entre los firmwares Lite y Pro </span></b></h3><p><b> </b></p>
 <h4><span style="text-decoration: underline;">Generales</span></h4>
 <ul>
-<li><span style="color: red"></span>Traducidas algunas frases que faltaban y pequeñas mejoras en la traducción del VDR.</li>
-<li><span style="color: red"></span>Interfaz web completamente traducida.</li>
+<li><span style="color: red"></span>Traducidas algunas frases que faltaban en la traducción del VDR.</li>
 <li><span style="color: red"></span>Modo de TV: F-BAS y S-Vídeo </li>
 <li>Cambio de formato 4:3 y 16:9 automático, detectando el formato en el que emite cada canal. </li>
 <li>Selección de menús rápida: Se puede acceder a cualquier opción del menú usando números.           
@@ -30,15 +26,6 @@
 <li> Botón 0: Ordenar canales </li>
 </ul>
 </li>
-<li><span style="color: red"></span>Posibilidad de activar y desactivar particiones swap.</li>
-<li>Apagado de discos por inactividad con spindown y scsi-spin.</li>
-<li>El escaneo forzado de disco cada x tiempo se hace al desmontar el disco en lugar de al montarlo para evitar que lo haga al encenderse en una programación.</li>
-<li>El firmware (red, directorios, etc.) y los plugins cargados pueden configurarse desde el mando con el plugin setup.</li>
-<li>El plugin de teletexto ahora cachea en segundo plano los índices de página mientras se está viendo un canal para tener un acceso más rápido.</li>
-<li>Se pueden pasar opciones al VDR como desactivar su registro y cambiar el puerto del SVDRP (<a href="http://www.linuxtv.org/vdrwiki/index.php/VDR_options" target="_blank">posibles parámetros</a>).</li>
-<li><span style="color: red"></span>Desactivado del kernel el soporte para el puerto serie porque sólo es usado en casos muy extremos o por desarrolladores.</li>
-<li>Solucionado problema que impide ver un aparato conectado al scart-in del M7x0 en la tele cuando el M7x0 está apagado.</li>
-<li>Se pueden cambiar los tiempos de repetición del <a href="http://www.vdrwiki.com/index.php/LIRC">LIRC</a> (<i>no cambiar si no sabes para qué sirve</i>).</li>
 <li><span style="color: red"></span>Se puede continuar si falla un plugin (<span style="color: midnightblue">Configuración -&gt; Varios -&gt; Detener si un Plugin falla al cargar</span>). </li>
 </ul>
 <h4><span style="text-decoration: underline;">Reemplazar menús originales con plugins (<span style="color: midnightblue">configurable en las opciones del plugin</span>)</span></h4>
@@ -69,9 +56,6 @@
 </ul>
 <h4><span style="text-decoration: underline;">Edición de grabaciones</span></h4>
 <ul>
-<li> Para obtener un mayor rendimiento al editar grabaciones, se establece un ancho de banda máximo para este proceso de 10 MB/s y un 75 % relativo al máximo posible.</li>
-<li><span style="color: red"></span>Se puede configurar que la edición de grabaciones se haga con enlaces duros (hard links) para reusar archivos de la grabación original sin tener que copiarlos y así acelerar el proceso (sólo tiene sentido si tenemos configurado que las grabaciones se partan en trozos pequeños).</li>
-<li><span style="color: red"></span>Auto borrado de la grabación original si la grabación editada ha finalizado correctamente.</li>
 <li>Modificado el proceso de edición para que la hora de inicio de la grabación editada coincida con la hora de la edición, en vez de usar la misma hora de inicio que la grabación original. </li>
 </ul>
 <blockquote>Si una grabación empieza a las 19:55 y editando eliminamos los primeros 5 minutos, la hora de inicio de la grabación editada será las 20:00.  <br></blockquote>
@@ -97,15 +81,6 @@
 <li> Podemos establecer el periodo en minutos para buscar las entradas duplicadas, pudiendo seleccionar si eliminamos la entrada externa o ajustar con los valores que tiene el VDR de la propia EPG o mezclar los datos internos con los externos. </li>
 </ul>
 <blockquote><span style="color: midnightblue">Configurable en Configuración -&gt; Guía de programación: </span><br><span style="color: midnightblue"> Periodo buscar EPG duplicada(min) </span><br><span style="color: midnightblue"> Entrada EPG duplicada externa </span><br><span style="color: midnightblue"> Mezclar EPG interna y externa </span><br><span style="color: midnightblue"> Desactivar evento VPS en ejecución</span> <br></blockquote>
-<ul>
-<li> Distintos modos de almacenar la EPG para cada canal (EPG completa, Ahora y Después, EPG externa, Sin EPG y No guardar).</li>
-</ul>
-<ul>
-<li> Al salir de una pausa de TV en directo, se pregunta si queremos borrar esa grabación o queremos mantenerla.</li>
-</ul>
-<ul>
-<li> El comando CLRE (limpiar la EPG) del SVDRP permite borrar la EPG de un canal concreto si se lo pasamos como parámetro (número o nombre o id) y si no se le pasa ningún parámetro limpia toda la EPG como antes.</li>
-</ul>
 <h4><span style="text-decoration: underline;">Saltos de tiempo</span></h4>
 <ul>
 <li> Por defecto, en cualquier VDR podemos hacer los siguientes saltos de tiempo durante una reproducción: </li>
@@ -141,15 +116,3 @@
 <p><span style="color: midnightblue">Configurable en Menú -&gt; Bloqueo para niños </span><br><span style="color: midnightblue"> Otras opciones hay que configurarlas desde la configuración del plugin PIN</span>.</p>
 <h4><span style="text-decoration: underline;">Apagado</span></h4>
 <p>El código fuente para el apagado manual y automático y los inicios automáticos para grabaciones programadas es muy complejo y propenso a errores en el VDR 1.4.x, y en algunas situaciones se comporta de forma extraña, por lo que se ha modificado todo este código y se usa el código re-implementado de la versión VDR 1.5.x Developer.</p>
-<h3><span style="color: red"><b>Sólo en la versión Pro</b></span></h3>
-<ul>
-<li>Servidor SSH DropBear 0.50.</li>
-<li>El shell por defecto es bash en lugar de ash.</li>
-<li><span style="color: red"></span>No registrar por defecto en el syslog la información de depuración generada por el VDR.</li>
-</ul>
-<h3><span style="color: red"><b>Sólo en la versión Lite</b></span></h3>
-<ul>
-<li> Desactivado en el kernel el soporte para los protocolos de red: NFS y CIFS (sólo se permite <a href="http://es.wikipedia.org/wiki/Loopback" target="_blank">loopback</a>).</li>
-<li>Por defecto se ha desactivado el registro del VDR y del sistema (syslog).</li>
-<li>No incluye entre otras cosas el menú de inicio (bootmenu), interfaz web, servidor FTP, telnet y se usa un busybox más pequeño.</li>
-</ul>

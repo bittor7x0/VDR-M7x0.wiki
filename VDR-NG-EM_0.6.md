@@ -1,4 +1,4 @@
-## Introducción
+## VDR-NG-EM 0.6 (26 Septiembre 2010)
 Más de un año de desarrollo nos ha llevado tener disponible la nueva versión 0.6, pero la espera ha merecido la pena ya que este firmware es el que más rendimiento y funcionalidades ofrece a nuestro M7x0.  
 
 Entre las mejoras de rendimiento, destaca que los discos duros USB leen más del doble de rápido que antes y también escriben mucho más rápidos ([más info](https://vdr-m7x0.foroactivo.com.es/general-f8/aumento-considerable-en-la-velocidad-de-discos-usb-t702.htm)), se han hecho muchísimas optimizaciones para ser lo más rápido posible ([mejoras importantes en NFS](https://vdr-m7x0.foroactivo.com.es/general-f8/optimizaciones-y-correcciones-para-nfs-t748.htm#10546) y [en el JFFS2](https://vdr-m7x0.foroactivo.com.es/general-f8/mejoras-importantes-en-el-jffs2-t1003.htm)) reduciendo el tiempo de arranque/apagado y los consumos de CPU y memoria.  
@@ -13,7 +13,6 @@ Y por primera vez en el VDR, se incluye el Timeshift continuo que ya tenían el 
 En el primer arranque después de instalar el firm, el kernel hará una limpieza de todo el JFFS2 y le costará unos segundos más hasta que se vean los mensajes por pantalla del factory reset.  
 
 ## Novedades de la versión VDR-NG-EM 0.6 revisión 833 (es la revisión del SVN)
-El listado de cambios es tan grande, que aquí solo se muestran las mejoras más significativas, pero si alguien está interesado en ver todos los cambios detallados puede hacerlo [aquí](http://trac.assembla.com/VDR-M7x0/timeline?from=09%2F16%2F2010&daysback=443&changeset=on&update=Update).  
 
 **Errores corregidos**  
 - El kernel sólo detectaba discos duros SCSI y se ha detectado al menos uno que era ATAPI y no se montaba.  

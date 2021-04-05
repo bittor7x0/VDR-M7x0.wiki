@@ -1,4 +1,4 @@
-<h1>Crear logotipos de TV y Radio</h1>
+## Crear logotipos de TV y Radio
 <p>Para los skins Enigma y Soppalusikka puedes obtener logotipos de ejemplo de <a href="https://raw.githubusercontent.com/wiki/bittor7x0/VDR-M7x0/files/logos-skins.zip">aqu&iacute;</a>.</p>
 
 <p><br><strong>Obtener un logotipo</strong></p>
@@ -6,7 +6,7 @@
 <p>Podemos encontrar los logotipos en:</p>
 <ul>
 <li><a href="https://www.lyngsat-logo.com/tvcountry/Spain.html" target="_blank">Lyngsat-logo</a> Logotipos de TV y Radio a nivel mundial. La calidad es muy buena, pero no se encuentran la mayor&iacute;a de canales de &aacute;mbito local.</li>
-<li><a href="https://images.google.es/" target="_blank">images.google.es</a> Santo google (b&uacute;squeda de im&aacute;genes) </li>
+<li><a href="https://images.google.es/" target="_blank">Google Images</a>: La b&uacute;squeda de im&aacute;genes de Google</li>
 <li>Pagina web oficial del canal: Buscar una zona de la web en la que se pueda capturar/guardar el logotipo. Si no sabemos la URL de la cadena la podemos encontrar en la web <a href="http://www.tdt1.com/">http://www.tdt1.com/</a></li>
 </ul>
 
@@ -33,7 +33,7 @@
 <li>Nombre: "Nombre del canal.xpm" </li>
 </ul>
 <p>Es vital que el nombre del&nbsp;&nbsp;fichero de imagen, coincida exactamente con el mismo nombre interno que tiene el VDR&nbsp;para cada canal.&nbsp;Podemos ayudarnos del &nbsp;fichero de configuraci&oacute;n de canales "<em>channels.conf</em>" &nbsp;o&nbsp; en Men&uacute; &gt;&gt; Canales.</p>
-<p><br><em>laSexta;LA SEXTA:842000000</em>&nbsp;&nbsp;&gt;&gt; laSexta.xpm &nbsp;o en men&uacute; &gt;&gt; Canales</p>
+<p><em>laSexta;LA SEXTA:842000000</em>&nbsp;&nbsp;&gt;&gt; laSexta.xpm &nbsp;o en men&uacute; &gt;&gt; Canales</p>
 <ul>
 <li>Seleccionar el formato de archivo: <em>Imagen X PixMapxpm</em>.</li>
 <li>Guardar </li>

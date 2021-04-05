@@ -1,5 +1,5 @@
-<h1>Manual de usuario de Video Disk Recorder</h1>
-<p>Esta es la ayuda que se puede consultar desde el firmware con el bot&oacute;n [?].</p>
+## Manual de usuario de Video Disk Recorder
+<p>Esta es la ayuda que se puede consultar desde el firmware VDR-NG-EM con el bot&oacute;n [?].</p>
 <p><img src="https://raw.githubusercontent.com/wiki/bittor7x0/VDR-M7x0/images/Manual-de-usuario.jpg" border="0" />
 
 [Gu&iacute;a de referencia r&aacute;pida del mando del M740](https://github.com/bittor7x0/VDR-M7x0/tree/master/toolchain/prg-fw-configs/vdr-m7x0-plugins/common/aide/etc/vdr/plugins/help/esl/reference.txt)<br>

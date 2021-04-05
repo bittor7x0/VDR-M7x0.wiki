@@ -1,4 +1,4 @@
-<h1>Conectar en red con VPN (Internet)</h1>
+## Conectar en red con VPN (Internet)
 <p>La red privada virtual (VPN, Virtual Private Network) entre otras cosas, se usa para poder conectarse desde internet a la red de nuestro giga (que hará de servidor VPN) y por lo tanto a cualquier ordenador con carpetas compartidas de la red local en la que está ubicado. La navegación por la red es totalmente transparente, igual que si estuviésemos ubicados en la red original.</p>
 
 ### Configurar el Giga

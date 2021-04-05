@@ -1,12 +1,13 @@
-<h1>Recomendaciones y trucos</h1>
+## Recomendaciones y trucos
 <p><strong><span style="text-decoration: underline;">Instalaci&oacute;n de plugins externos</span></strong><a name="instalar_plugins_externos" title="instalar_plugins_externos"></a></p>
-<p>Todos los plugins que no se encuentran por defecto en los firmwares,&nbsp; est&aacute;n contenidos en el fichero VDR-RootFS_y_Plugins_para_el_FW_VDR-NG-EM.zip</p>
+Todos los plugins que no se encuentran por defecto en los firmwares,&nbsp; est&aacute;n contenidos en el fichero VDR-NG-EM-versión-Firmware-Plugins.rar
+
 <ul>
-    <li>Bajar el fichero de plugins de <a href="https://github.com/bittor7x0/VDR-M7x0/releases/" target="_blank" title="Releases - VDR-NG-EM">Releases - VDR-NG-EM</a></li>
-    <li>Descomprimir y copiar los ficheros binarios (.bin) a /etc/plugins-lib. </li>
+    <li>Bajar el fichero de plugins de <a href="https://github.com/bittor7x0/VDR-M7x0/releases/latest" target="_blank" title="Releases - VDR-NG-EM">Releases - VDR-NG-EM</a></li>
+    <li>Descomprimir y copiar los ficheros binarios (libvdr-*.so.1.4.5) a /etc/plugins-lib. </li>
     <li>Activar los plugins que queramos &nbsp;desde el Menu Setup. De esta manera indicamos al VDR que active el plugin en el siguiente arranque.</li>
 </ul>
-<p class="MsoNormal">Notas :</p>
+<p class="MsoNormal">Notas:</p>
 <ul>
     <li>Existen algunos plugins para los cuales es necesario disponer de ficheros adicionales para su correcto funcionamiento. En este caso es aconsejable consultar el directorio README para m&aacute;s informaci&oacute;n.</li>
     <li>Se aconseja no tener todos los plugins activos a la vez, dado que ralentiza el rendimiento del Gigaset.</li>
@@ -29,6 +30,9 @@
 <p>Una vez matado el wavebox:</p>
 <p style="padding-left: 30px;">~ # mkdir /data/SI<br>~ # umount /data<br>~ # cp /var/media/USB-HDD-1/open7x0.org-m740.ofi /var/tmp/open7x0.org-m740.ofi<br>~ # chmod 555 /var/tmp/open7x0.org-m740.ofi<br>~ # /var/tmp/open7x0.org-m740.ofi</p>
 <p><br><strong><span style="text-decoration: underline;">Consejos para un rendimiento &oacute;ptimo en discos duros M7x0<a name="optimizacion de discos"></a></span></strong></p>
+
+_Desde la versión 0.4 se pueden formatear los discos duros conectados al Giga desde el menú **Utilidades del sistema -> Discos duros -> Formatear discos duros** usando todos los comandos aquí comentados._
+
 <p><em>Introducci&oacute;n</em></p>
 <p style="padding-left: 30px;">Uno de los pilares fundamentales del M7x0 es que el disco duro funcione eficientemente, esto que puede parecer obvio no lo es para muchos usuarios o aunque lo sea no saben c&oacute;mo conseguirlo.</p>
 <p style="padding-left: 30px;">Siempre se ha dicho que lo mejor es tener una &uacute;nica partici&oacute;n formateada con "mke2fs -j -N 20000 -m 0 /dev/sda1" y hasta ahora puede que funcionara m&aacute;s o menos bien, pero han subido los bitrates de algunas emisiones, queremos hacer m&uacute;ltiples grabaciones y/o reproducir otra a la vez, tenemos errores de disco que s&oacute;lo podemos arreglar en un PC, etc., por lo que el disco duro tiene que ofrecer un mayor rendimiento y hay que diferenciar entre formatear un disco para el PC en el que necesitamos fiabilidad que para un M7x0 en el que anteponemos la rapidez.</p>

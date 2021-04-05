@@ -1,16 +1,14 @@
-<h1>Instalación del VDR-NG-EM</h1>
-<p>Para poder instalar el firmware vdr-ng-em hay que seguir dos pasos principales:</p>
-<p><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#generar">1. Generar el firmware.</a></p>
-<p><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalar">2. Instalar el firmware en el equipo.</a></p>
+## Instalación del VDR-NG-EM
+<p>Para poder instalar el firmware VDR-NG-EM hay que seguir dos pasos principales:</p>
+<p><a href="https://github.com/bittor7x0/VDR-M7x0/wiki/Instalacion-del-VDR-NG-EM#1-generar-el-firmware">1. Generar el firmware.</a></p>
+<p><a href="https://github.com/bittor7x0/VDR-M7x0/wiki/Instalacion-del-VDR-NG-EM#2-instalar-el-firmware-en-el-equipo">2. Instalar el firmware en el equipo.</a></p>
 <h1><span style="color: #800000;"><a name="generar"></a>1. Generar el firmware.</span></h1>
-<br>
 <p>El firmware puede generarse de dos formas distintas seg&uacute;n el sistema operativo que usemos.</p>
 <ul>
-<li><span style="font-size: small;"><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_windows">Windows</a></span> </li>
-<li><a href="/wiki/edit/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux"></a><span style="font-size: small;"><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux">Linux </a></span></li>
+<li><a href="#instalacion_windows">Windows</a></li>
+<li><a href="#instalacion_linux"></a><a href="/wiki/show/VDR-M7x0/Instalaci%C3%B3n_del_VDR-NG-EM#instalacion_linux">Linux</a></li>
 </ul>
-<p><a name="instalacion_windows" title="instalacion_windows"></a><span style="color: #ff0000;"><strong>Windows:</strong></span></p>
-<p>Antes de nada, dar las gracias a gambler del foro <a href="http://www.open7x0.org/arena">open7x0.org</a> que nos ha dado permiso para re-distribuir los binarios de su builder en esta versi&oacute;n bajo la <a href="http://en.wikipedia.org/wiki/ISC_license">licencia ISC</a>.</p>
+<a name="instalacion_windows" title="instalacion_windows"></a>
 <p><br>Para generar el firmware en Windows, puedes hacerlo de dos maneras:</p>
 <ul>
 <li>Puedes probar el nuevo <strong><a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">Asistente de descarga y configuraci&oacute;n b&aacute;sica para Windows</a>:&nbsp;</strong> Descarga el archivo <a href="/spaces/VDR-M7x0/documents/dYmeLESP4r3y8yab7jnrAJ/download/vdr-install-wizard.tar.gz">vdr-install-wizard.tar.gz</a>, descompr&iacute;melo, por ejemplo con <a href="http://www.winzip.com/es/downwz.htm">winzip</a> o <a href="http://www.winrar.es/">winrar</a>, y ejecuta el fichero "descarga.bat". El asistente te ir&aacute; guiando en el proceso de descarga y configuraci&oacute;n. Los valores por defecto que aparecen en las preguntas que realiza suelen ser los adecuados para la mayor&iacute;a de los casos. Al final del proceso tendr&aacute;s un archivo <strong>.wsw</strong> o <strong>.ofi</strong> en el mismo directorio en el que est&aacute; el install.bat. Para instalar el firmware generado, sigue las instrucciones que aparecen m&aacute;s abajo, seg&uacute;n el formato que hayas escogido:<br> 

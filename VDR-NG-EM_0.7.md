@@ -1,4 +1,4 @@
-## Introducción
+## VDR-NG-EM 0.7 (20 Mayo 2012)
 Me llena de orgullo y satisfacción presentar la nueva versión 0.7, justo hoy que se cumplen 5 años de la primera versión 0.1.  
 
 Destaca por la gran cantidad de correcciones realizadas, porque es aún más rápida y se incluyen nuevas funcionalidades como poder grabar canales HD, un servidor DLNA y NFS para reproducir remotamente archivos multimedia (DivX/Xvid, JPG, MP3, ...) o grabaciones del VDR desde la tele, el PC o cualquier dispositivo con un cliente DLNA o NFS.  
@@ -14,7 +14,6 @@ Sin lugar a dudas, es una versión que actualiza tecnológicamente al M7x0 para 
 A disfrutarlo.  
 
 ## Novedades de la versión VDR-NG-EM 0.7 revisión 1227 (es la revisión del SVN)
-El listado de cambios es tan grande, que aquí solo se muestran las mejoras más significativas, pero si alguien está interesado en ver todos los cambios detallados puede revisar el log del Trac [aquí](http://trac.assembla.com/VDR-M7x0/timeline?from=05%2F20%2F12&daysback=90&changeset=on&update=Update).  
 
 **Errores del firmware corregidos**  
 - En algunos pocos equipos no se podía establecer la MAC en el factory reset y no funcionaba la red.  
@@ -84,7 +83,7 @@ Normalmente, querremos activarlo según la tele:
 - Varias optimizaciones y corrección de errores.  
 - Añadido soporte para temas CSS.  
 - Actualizado a la versión 2.4.0 del [Klone](http://www.koanlogic.com/klone/).  
-- Reducir considerablemente el tamaño del binario no incrustando archivos innecesarios y usando [OptiPNG](http://optipng.sourceforge.net/) + [advpng](http://advancemame.sourceforge.net/doc-advpng.html) + [pngout](http://www.jonof.id.au/kenutils) para reducir el tamaño de los archivos png y [YUI Compressor](http://developer.yahoo.com/yui/compressor/) para reducir el tamaño de los archivos javascript y css.  
+- Reducir considerablemente el tamaño del binario no incrustando archivos innecesarios y usando [OptiPNG](http://optipng.sourceforge.net/) + [advpng](http://advancemame.sourceforge.net/doc-advpng.html) + [pngout](http://www.jonof.id.au/kenutils) para reducir el tamaño de los archivos png y [YUI Compressor](https://yui.github.io/yuicompressor/) para reducir el tamaño de los archivos javascript y css.  
 
 **Generador del firmware para Windows**  
 - Todos los binarios ha sido recompilados con cygwin 1.7.11.  

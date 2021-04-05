@@ -1,8 +1,7 @@
-## Introducción
-Han pasado 9 meses desde la publicación de la versión VDR-NG-EM 0.3 y en este momento hemos decidido lanzar una nueva versión con todas las mejoras que hemos ido desarrollando hasta ahora.  
+## VDR-NG-EM 0.4 (31 Enero 2009)
+Han pasado 9 meses desde la publicación de la versión VDR-NG-EM 0.3 y en este momento hemos decidido lanzar una nueva versión con todas las mejoras que hemos ido desarrollando hasta ahora.\
+\
 La cantidad de cambios es muy grande, pero resumiendo es una versión más rápida, más estable, más fácil y con más funcionalidad.  
-A esta versión se la conoce como unstable por ser una versión de desarrollo, aunque ese nombre no le hace justicia y se recomienda a todo el mundo que se actualice.  
-Esta versión no se va a pasar a la rama stable del SVN porque lo más probable es que esa rama desaparezca teniendo sólo una versión en el SVN, pero esto es algo que hay que pensar bien ya que requerirá unos cuantos cambios.  
 
 
 ## Novedades de la versión VDR-NG-EM 0.4 revisión 461 (es la revisión del SVN)
@@ -94,7 +93,7 @@ Se han añadido nuevos scripts al firmware:
 **Nuevos plugins**  
 · weatherng 0.0.5: Muestra el tiempo meteorológico de tu ciudad.  
 · scheduler 0.1.1: Permite programar tareas periódicas e incluso se encederá si a esa hora está apagado.  
-· pictures 0.0.7: Visor de imágenes en formato iFrame ([scripts de conversión](http://www.open7x0.org/arena/showthread.php?tid=2307)).  
+· pictures 0.0.7: Visor de imágenes en formato iFrame ([scripts de conversión](https://github.com/bittor7x0/VDR-M7x0/tree/master/vdr-m7x0-plugins/pictures-0.0.7/scripts)).  
 · streamplayer 0.1.5: Cliente de streaming que recibe y muestra streams de vídeo por red compatibles con MPEG1/2.  
 
    

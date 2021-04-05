@@ -1,4 +1,4 @@
-## Introducción
+## VDR-NG-EM 0.5 (30 Junio 2009)
 A punto de empezar el apagón analógico y después de 5 meses de desarrollo tenemos disponible la nueva VDR-NG-EM 0.5 revisión 598.  
 Como suele ser habitual con cada nueva versión, es más rápida, más estable y con más funcionalidades.  
 
