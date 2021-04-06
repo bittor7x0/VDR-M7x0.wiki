@@ -172,7 +172,7 @@ Si todo el proceso de compilaci&oacute;n ha ido correcto, nos aparece el mensaje
 	<li>Conectar el Gigaset a la red el&eacute;ctrica y cuando el LED central se encienda del todo (1 segundo aproximadamente) desconectarlo y as&iacute; hasta un total de 4 veces. Con ello se accede al denominado men&uacute; de los 4 enchufados.</li>
 	<li>Seleccionar la opci&oacute;n &quot;Update from usb disk&quot; y elegir &quot;open7x0.org-fecha&quot;, donde en &quot;fecha&quot; aparece la fecha de cuando se ha creado el fichero <strong>.wsw</strong>.</li>
 	<li>Aparecer&aacute; el mensaje en pantalla &quot;Please wait while updating the system...&quot;. Este proceso durar&aacute; unos minutos.</li>
-	<li>Despu&eacute;s de unos 30 segundos, vuelve a aparecer otra pantalla en negro, pero no hay que preocuparse, el firmware ya est&aacute; instalado. Pulsar MENU en el mando a distancia para comenzar la configuraci&oacute;n del sistema. Se puede encontrar m&aacute;s informaci&oacute;n de este proceso en <a href="FAQ#user-content-ahoraque">Acabo de instalar el firmware VDR, &iquest;y ahora que?</a></li>
+	<li>Despu&eacute;s de unos 30 segundos, vuelve a aparecer otra pantalla en negro, pero no hay que preocuparse, el firmware ya est&aacute; instalado. Pulsar MENU en el mando a distancia para comenzar la configuraci&oacute;n del sistema. Se puede encontrar m&aacute;s informaci&oacute;n de este proceso en <a href="https://github.com/bittor7x0/VDR-M7x0/wiki/FAQ#acabo-de-instalar-el-firmware-vdr-y-ahora-que">Acabo de instalar el firmware VDR, &iquest;y ahora que?</a></li>
 </ol>
 
 <p>Este proceso est&aacute; ilustrado en el siguiente <a href="http://www.youtube.com/watch?v=PBogRBvHL0w">v&iacute;deo</a>.</p>

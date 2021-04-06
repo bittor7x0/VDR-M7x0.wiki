@@ -318,7 +318,7 @@ Si deseas activar la opci&oacute;n journaling (ext3) hay que incluir la opci&oac
 
 ### Disco duro en red
 
-<p>El VDR soporta los protocolos <a href="http://es.wikipedia.org/wiki/CIFS%20">CIFS</a> y <a href="http://es.wikipedia.org/wiki/NFS">NFS</a> para montar recursos en red. Para su correcto funcionamiento solo es necesario configurar correctamente el fichero /etc/fstab.</p>
+<p>El VDR soporta los protocolos <a href="https://es.wikipedia.org/wiki/CIFS">CIFS</a> y <a href="https://es.wikipedia.org/wiki/NFS">NFS</a> para montar recursos en red. Para su correcto funcionamiento solo es necesario configurar correctamente el fichero /etc/fstab.</p>
 
 <p># Ejemplo NFS:<br />
 # 192.168.1.1:/video /var/media/video nfs nolock 0 0</p>
