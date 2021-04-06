@@ -3,7 +3,7 @@
 
 ### Configurar el Giga
 <p style="padding-left: 30px;"><strong>1.- </strong>Para poder instalar VPN, hay que preparar el firmware del VDR&nbsp; durante el proceso de generación del mismo. Justo antes de compilar el firm con la instrucción "make", tendremos que editar dos ficheros de configuración:</p>
-<p style="padding-left: 60px;"><strong><span style="color: #ffffff;">.</span>- Fichero 1.-</strong> Editamos: "<span style="color: #0000ff;">.config</span>"</p>
+<p style="padding-left: 60px;"><strong>- Fichero 1.-</strong> Editamos: "<span style="color: #0000ff;">.config</span>"</p>
 <p style="padding-left: 60px;">En este archivo modificamos las siguientes líneas (<span style="background-color: #ffff99;">dejando espacios a los lados del "="</span>):</p>
 
 | Valor Original           | Valor Modificado |

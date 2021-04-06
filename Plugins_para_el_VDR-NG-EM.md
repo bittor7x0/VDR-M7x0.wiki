@@ -1,4 +1,4 @@
-## Plugins para el VDR-NG-EM\
+## Plugins para el VDR-NG-EM
 
 ### Plugins
 

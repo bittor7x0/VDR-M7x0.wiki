@@ -14,7 +14,7 @@
 4. Desde el directorio donde está el archivo descargado, ejecutar la instrucción:<br><br>```tar -xvf samba-VDR-NG-EM-<versión>.tar.gz -C /etc samba```<br><br>
 5. Después ejecutar:<br><br>```/etc/samba/install```<br><br>
 6. Confirmar en la configuración del firmware que los servicios inet están activados:<br><br>&nbsp;&nbsp;&nbsp;&nbsp; Configuración / Configuración del sistema / Servicios --&gt; Iniciar servicio inetd: sí<br><br>
-7. Corfirmar que la configuración de red es correcta para que el Giga se vea en nuestra red local:<br><br>&nbsp;&nbsp;&nbsp;&nbsp; Configuración / Configuración del sistema / Configuración de red<br><span style="color: #ffffff;"><span style="background-color: #ffffff;">.</span></span>
+7. Corfirmar que la configuración de red es correcta para que el Giga se vea en nuestra red local:<br><br>&nbsp;&nbsp;&nbsp;&nbsp; Configuración / Configuración del sistema / Configuración de red<br><br>
 8. Reiniciar el Gigaset.
 
 <p>Siguiendo uno a uno los pasos anteriores y tras reiniciar el Gigaset, si navegamos desde cualquier ordenador por nuestra red, observaremos que aparece un nuevo equipo denominado "m7x0" y si entramos dentro del mismo, nos aparecen una serie de carpetas compartidas:</p>
@@ -41,7 +41,7 @@
     </li>
 </ol>
 
-#### Rendimiento del VDR con Samba instalado.
+#### Rendimiento del VDR con Samba instalado
 
 <p>Una de las cosas que nos podrían preocupar cuando se instala samba en el VDR, es si esto puede afectar al rendimiento de nuestro equipo a la hora de realizar varias grabaciones a la vez.</p>
 <p>El responsable de que arranque Samba cuando se recibe alguna petición es "inetd", como Samba permanece inactivo siempre que no haya ninguna solicitud de acceso, el rendimiento de nuestro VDR no va a verse afectado simplemente por el hecho de tener Samba instalado. Únicamente se vería afectado si nos conectamos para operar por red con el Giga, pero claro, también afectará si nos conectamos por ftp o si hacemos cualquier otra operación, por lo que, el tema del rendimiento a causa de Samba, no parece algo de lo que haya que preocuparse.</p>
